@@ -2,6 +2,8 @@
 Le texte des histoires est dans la liste stories plus bas : modifier ici, puis relancer.
 Règle : « e » = établi (source citée), « d » = discuté, « h » = hypothèse. Le dossier complet est data/brut/histoires_dossiers.md."""
 import os; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NAV=[("index.html","Inventaire"),("histoires.html","Histoires"),("textes.html","Textes juridiques"),("presse.html","Presse"),("methode.html","Méthode"),("contribuer.html","Contribuer")]
+ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav></div></header>\n'
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'
@@ -137,12 +139,13 @@ css=css.replace('</style>','''.story h4{font:600 13px var(--mono);text-transform
 .story ul{margin:0;padding-left:20px;max-width:68ch}.story li{margin:2px 0}
 .levels{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:8px}
 </style>''')
-out=[head,css,'</head>\n<body><main class="wrap">\n<header>\n<p><a href="index.html">← Inventaire</a> · <a href="textes.html">Textes juridiques</a> · <a href="methode.html">Méthode de collecte</a> · <a href="presse.html">Presse</a> · <a href="contribuer.html">Contribuer</a></p>\n<h1>Histoires d\'objets</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
+out=[head,css,'<link rel="stylesheet" href="site.css">\n</head>\n<body>\n'+ENTETE+'<main class="wrap">\n<header>\n<h1>Histoires d\'objets</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
 import json
 PRESSE=json.load(open('data/presse.json',encoding='utf-8'))
 for s in stories:
     s['presse']=[a for a in PRESSE if s['id'] in a['histoires']]
 json.dump([{'id':s['id'],'titre':s['t'],'fiches':s['fiches']} for s in stories],open('docs/histoires.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+out[-1]=out[-1].replace('<section class="stories">','<div class="avec-sommaire"><nav class="sommaire" aria-label="Sommaire"><b>Les histoires</b><ol>'+''.join('<li><a href="#%s">%s</a></li>'%(s['id'],s['t']) for s in stories)+'</ol></nav><section class="stories">')
 for s in stories:
     im=''
     if 'img' in s:
@@ -156,5 +159,5 @@ for s in stories:
     if s['fiches']: links+='<p class="src">Dans l\'inventaire : '+' · '.join('<a href="index.html#%s">%s</a>'%(f,f) for f in s['fiches'])+'</p>'
     if s['presse']: links+='<p class="src">Dans la presse : '+' · '.join('<a href="presse.html#%s">%s, %s</a>'%(a['id'],a['media'],a['date'][:4]) for a in s['presse'])+'</p>'
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
-out.append('</section>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées ; le dossier complet est dans <code>data/brut/histoires_dossiers.md</code>. Pour signaler une erreur, indiquez l\'histoire et la source.</p></footer>\n</main></body></html>\n')
+out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées ; le dossier complet est dans <code>data/brut/histoires_dossiers.md</code>. Pour signaler une erreur, indiquez l\'histoire et la source.</p></footer>\n</main></body></html>\n')
 open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))

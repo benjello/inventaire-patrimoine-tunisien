@@ -84,15 +84,18 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .story ul{margin:0;padding-left:20px;max-width:68ch}.story li{margin:2px 0}
 .levels{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:8px}
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
-<body><main class="wrap">
+<body>
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Inventaire</a><a href="histoires.html" aria-current="page">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html">Presse</a><a href="methode.html">Méthode</a><a href="contribuer.html">Contribuer</a></nav></div></header>
+<main class="wrap">
 <header>
-<p><a href="index.html">← Inventaire</a> · <a href="textes.html">Textes juridiques</a> · <a href="methode.html">Méthode de collecte</a> · <a href="presse.html">Presse</a> · <a href="contribuer.html">Contribuer</a></p>
 <h1>Histoires d'objets</h1>
 <p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>
 <p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>
 </header>
-<section class="stories">
+<div class="avec-sommaire"><nav class="sommaire" aria-label="Sommaire"><b>Les histoires</b><ol><li><a href="#dougga">L'inscription arrachée au mausolée de Dougga</a></li><li><a href="#magenta">Le Magenta : des stèles et une impératrice au fond de la rade de Toulon</a></li><li><a href="#davis">Nathan Davis et les mosaïques de Carthage</a></li><li><a href="#utique">Les fouilles d'Utique et les stèles venues d'ailleurs</a></li><li><a href="#khaznadar">Les dons du Khaznadar à l'empereur</a></li><li><a href="#amour-vendangeur">Une mosaïque partagée entre Paris et le Bardo</a></li><li><a href="#amours-pecheurs">Les Amours pêcheurs d'Hadrumète</a></li><li><a href="#mosquee-sabres">Les objets de la mosquée des Sabres</a></li><li><a href="#corans">Les Corans de la Grande Mosquée de Kairouan</a></li><li><a href="#tresor-carthage">Le Trésor de Carthage</a></li><li><a href="#vichy">Les lois antijuives de Vichy, prises au nom du bey</a></li><li><a href="#moncef-bey">La destitution et l'exil de Moncef Bey</a></li><li><a href="#djellouli">La vente de la collection Djellouli</a></li></ol></nav><section class="stories">
 <article class="story" id="dougga">
 <div class="kicker"><span class="tag">Monument détruit</span> Dougga, 1842 · British Museum, Londres</div><h3>L'inscription arrachée au mausolée de Dougga</h3>
 <div><h4>Établi</h4><p>Le mausolée libyco-punique de Dougga portait une inscription bilingue, en punique et en libyque, qui a servi au déchiffrement de l'écriture libyque.</p><p>En 1842, le consul général britannique Thomas Reade fait enlever le bloc inscrit par son agent Honegger. Le bloc est scié en deux pour être transporté, puis rejoint la collection personnelle de Reade à La Marsa. Le monument est laissé en ruine ; Louis Poinssot le reconstruit en 1908-1910 avec les blocs restés sur place.</p><p>Les deux morceaux sont au British Museum depuis 1852 (n° 1852,0305.1-2). La collection Reade a été vendue en 1852, après la mort du consul.</p></div>
@@ -167,6 +170,6 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <div><h4>Établi</h4><p>En juin 2020, la maison Coutau-Bégarie met en vente à Paris 114 objets ayant appartenu à la famille Djellouli, dont un Coran attribué à Moncef Bey. L'Institut national du patrimoine affirme qu'ils ont quitté la Tunisie sans autorisation, et l'ambassade intervient. La vente est suspendue.</p></div>
 <div><h4>Discuté</h4><ul><li>La maison de ventes conteste la sortie illégale.</li></ul></div>
 <p class="src">Sources : <a href="https://www.theartnewspaper.com/2020/06/05/historic-tunisian-items-withdrawn-from-paris-auction-after-heritage-body-claims-works-left-country-illegally" rel="noopener"><i>The Art Newspaper</i>, 5 juin 2020</a> · <a href="https://apollo-magazine.com/?p=954697" rel="noopener"><i>Apollo</i>, 17 novembre 2020</a></p><p class="src">Dans la presse : <a href="presse.html#P-001">The Art Newspaper, 2020</a> · <a href="presse.html#P-002">Business News, 2020</a> · <a href="presse.html#P-003">Apollo Magazine, 2020</a></p><p class="counter">Leçon : une veille des ventes, partagée avec l'INP, permet d'agir avant l'adjudication.</p></article>
-</section>
+</section></div>
 <footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées ; le dossier complet est dans <code>data/brut/histoires_dossiers.md</code>. Pour signaler une erreur, indiquez l'histoire et la source.</p></footer>
 </main></body></html>
