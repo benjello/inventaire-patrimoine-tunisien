@@ -37,7 +37,7 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 ## Histoires
 
 - [ ] Réécrire `docs/histoires.html` à partir de `data/brut/histoires_dossiers.md` en séparant faits établis, points discutés et hypothèses.
-- [ ] Corriger `data/brut/acteurs_sorties.md` : le fouilleur des années 1860 est Muhammad Khaznadar (1840-1929), fils de Mustapha, et non Mohammed Khaznadar (1810-1889).
+- [x] Corriger `data/brut/acteurs_sorties.md` (fait) : le fouilleur des années 1860 est Muhammad Khaznadar (1840-1929), fils de Mustapha, et non Mohammed Khaznadar (1810-1889).
 - [ ] Ajouter éventuellement l'histoire de Nathan Davis (1856-1859).
 - [ ] Sources non lues (blocages non contournés) : HAL, OpenEdition (dont M. Bacha), Heidelberg, Persée (Berger, Lancel), Moumni en texte intégral.
 
