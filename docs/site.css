@@ -34,8 +34,7 @@ a{color:var(--tyr);text-underline-offset:2px}
 @media (max-width:760px){
   .site{position:static}
   .site .in{padding:10px 16px 0;display:block}
-  .site nav{flex-wrap:nowrap;overflow-x:auto;gap:18px;padding:6px 0 4px;scrollbar-width:none;margin-right:-16px;padding-right:16px}
-  .site nav::-webkit-scrollbar{display:none}
+  .site nav{flex-wrap:wrap;gap:2px 16px;padding:6px 0 8px;font-size:14.5px}
 }
 
 /* Conteneurs larges */
