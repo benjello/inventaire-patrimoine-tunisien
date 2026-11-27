@@ -64,5 +64,27 @@
   "biblio": "",
   "valeur_patrimoniale": 1,
   "note": "Notice du Louvre (champ provenance : « Dougga »). Moulage en plâtre d'une inscription bilingue de Dougga, réalisé en mission : ce n'est pas l'original, valeur patrimoniale faible. La notice ne cite pas le temple de Caelestis."
+ },
+ {
+  "url": "https://collections.louvre.fr/ark:/53355/cl010277348",
+  "titre": "Dédicace de la cité de Thugga à l'empereur Hadrien",
+  "type": "Inscription (calcaire)",
+  "epoque": "Romaine impériale",
+  "datation": "Epoque / période : romain impérial  Date de création/fabrication : 1e quart IIe s. ap. J.-C. (118)",
+  "description": "Etat de l'oeuvre : il ne reste que la partie inscrite d'une base ?-moins le bord inférieur Restauration : recollé(2 morceaux)-retaillé(?,cotés et revers)",
+  "site_origine": "Dougga (Thugga)",
+  "institution": "Musée du Louvre, département des Antiquités grecques, étrusques et romaines",
+  "ville_pays": "Paris, France",
+  "num_inventaire": "MND 1590 ; Ma 3697",
+  "expose": "non exposé",
+  "date_sortie": "",
+  "mode_sortie": "don",
+  "acteurs": "",
+  "url_image": "https://collections.louvre.fr/media/cache/large/0000000021/0000277348/0000627144_OG.JPG",
+  "licence_image": "© 1969 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+  "fiabilite": "A",
+  "biblio": "",
+  "valeur_patrimoniale": 2,
+  "note": "Notice du Louvre (lieu de découverte et de création : Thugga = Dougga ; mode d'entrée : don, date non indiquée). Titre établi d'après une recherche web citant la notice (dédicace à Hadrien, 1er quart du IIe s.) : à vérifier sur la notice. Sans lien avec le temple de Caelestis."
  }
 ]
