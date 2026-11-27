@@ -48,6 +48,12 @@ export default {
         await gh("/git/refs", { method: "POST", body: JSON.stringify({ ref: `refs/heads/${BRANCHE}`, sha: main.object.sha }) });
       }
       const buf = new Uint8Array(await photo.arrayBuffer());
+      // Vérifie la signature du fichier, sans se fier au type annoncé par le navigateur
+      const h = [...buf.subarray(0, 12)], txt4 = i => String.fromCharCode(...h.slice(i, i + 4));
+      const vrai = ext === "jpg" ? h[0] === 0xFF && h[1] === 0xD8 && h[2] === 0xFF
+        : ext === "png" ? h[0] === 0x89 && txt4(1).startsWith("PNG")
+        : txt4(0) === "RIFF" && txt4(8) === "WEBP";
+      if (!vrai) return rep(400, { erreur: "le fichier n'est pas une image valide" });
       let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
       const nom = `contributions/${new Date().toISOString().slice(0, 10)}-${fiche || "sans-fiche"}-${crypto.randomUUID().slice(0, 8)}.${ext}`;
       const put = await gh(`/contents/${nom}`, { method: "PUT", body: JSON.stringify({ message: `Photo proposée ${fiche}`.trim(), content: btoa(bin), branch: BRANCHE }) });
@@ -61,9 +67,9 @@ export default {
       fiche ? `**Fiche :** ${fiche}` : "**Fiche :** nouvel objet ou non précisée",
       `**Type :** ${type}`, "", "**Message**", "", message, "",
       `**Source :** ${source || "non indiquée"}`,
-      lienPhoto ? `**Photo :** ${lienPhoto}` : "",
-      licence ? `**Licence déclarée :** ${licence}` : "",
-      credit ? `**Crédit demandé :** ${credit}` : "",
+      lienPhoto ? `**Photo :** ${lienPhoto}` : null,
+      licence ? `**Licence déclarée :** ${licence}` : null,
+      credit ? `**Crédit demandé :** ${credit}` : null,
     ].filter(l => l !== null).join("\n");
     const iss = await gh("/issues", { method: "POST", body: JSON.stringify({ title: titre, body: corps, labels: ["via-formulaire", type] }) });
     if (!iss.ok) return rep(502, { erreur: "création de l'issue impossible" });
