@@ -1,0 +1,59 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquette C · Registre</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#f3efe6;--paper:#fbf9f4;--ink:#22201c;--muted:#6b665d;--rule:#d9d2c3;--tyr:#6b1f4f;--stamp:#a3312a;--display:"Spectral",Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161412;--paper:#1f1c18;--ink:#ece6da;--muted:#a9a193;--rule:#3a352d;--tyr:#e08bbd;--stamp:#e57b6f}}
+:root[data-theme="dark"]{--bg:#161412;--paper:#1f1c18;--ink:#ece6da;--muted:#a9a193;--rule:#3a352d;--tyr:#e08bbd;--stamp:#e57b6f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
+.w{max-width:1060px;margin:0 auto;padding:0 max(16px,3vw)}
+.bar{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:2px solid var(--ink);font-size:14px;flex-wrap:wrap;gap:8px}
+.bar b{font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase}.bar nav{display:flex;gap:18px}.bar a{color:inherit}
+header h1{font:700 clamp(30px,4.5vw,52px)/1.08 var(--display);margin:40px 0 10px;max-width:20ch;text-wrap:balance}
+header p{color:var(--muted);max-width:60ch;margin:0}
+.counts{display:flex;gap:0;margin:28px 0;border:1px solid var(--rule);background:var(--paper);flex-wrap:wrap}
+.counts div{flex:1 1 140px;padding:16px 18px;border-right:1px solid var(--rule)}.counts div:last-child{border-right:0}
+.counts b{font:500 28px/1 var(--mono);display:block}.counts span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+h2{font:700 24px var(--display);margin:48px 0 16px}
+.tl{position:relative;display:grid;gap:0;border-left:2px solid var(--ink);margin-left:70px}
+.ev{position:relative;padding:10px 0 18px 22px}
+.ev::before{content:"";position:absolute;left:-7px;top:16px;width:12px;height:12px;background:var(--paper);border:2px solid var(--ink);border-radius:50%}
+.ev.key::before{background:var(--tyr);border-color:var(--tyr)}
+.ev .y{position:absolute;left:-82px;top:10px;width:70px;text-align:right;font:500 13px var(--mono);color:var(--muted)}
+.ev h3{font:600 16px var(--body);margin:0}.ev p{margin:2px 0 0;color:var(--muted);font-size:14px;max-width:70ch}
+.ev.ret h3{color:var(--tyr)}
+.card{display:grid;grid-template-columns:220px 1fr;gap:24px;background:var(--paper);border:1px solid var(--rule);padding:22px;position:relative}
+.card img,.card .ph{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--rule);display:grid;place-items:center;color:var(--muted);font-size:12px}
+.card dl{display:grid;grid-template-columns:140px 1fr;gap:6px 14px;margin:12px 0 0;font-size:14px}.card dt{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:3px}.card dd{margin:0}
+.card h3{font:700 24px/1.2 var(--display);margin:0}.id{font:500 12px var(--mono);color:var(--muted)}
+.stamp{position:absolute;right:22px;top:22px;transform:rotate(-6deg);border:2px solid var(--stamp);color:var(--stamp);font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:4px}
+footer{margin:56px 0 32px;color:var(--muted);font-size:13px}
+@media (max-width:700px){.card{grid-template-columns:1fr}.card dl{grid-template-columns:1fr}.tl{margin-left:56px}.ev .y{left:-66px;width:56px;font-size:12px}.stamp{position:static;display:inline-block;margin-bottom:8px}}
+</style></head><body><div class="w">
+<div class="bar"><b>Registre · Patrimoine tunisien à l'étranger</b><nav><a href="#">Inventaire</a><a href="#">Chronologie</a><a href="#">Sources</a><a href="#">Agir</a></nav></div>
+<header><h1>Deux siècles de sorties, objet par objet, source par source.</h1>
+<p>Chaque fiche renvoie à la notice du musée qui conserve l'objet. Chaque date de la chronologie renvoie à un document.</p></header>
+<div class="counts" id="c"></div>
+<h2>Fiche du jour</h2>
+<div id="fiche"></div>
+<h2>Chronologie</h2>
+<div class="tl">
+<div class="ev"><span class="y">1817-27</span><h3>Jean Émile Humbert envoie des stèles de Carthage à Leyde</h3><p>Premiers envois vers un musée européen.</p></div>
+<div class="ev key"><span class="y">1842</span><h3>Le consul Thomas Reade démolit le mur du mausolée de Dougga</h3><p>L'inscription bilingue part pour le British Museum.</p></div>
+<div class="ev"><span class="y">1856-59</span><h3>Fouilles de Nathan Davis à Carthage</h3><p>Financées par le Foreign Office ; 51 caisses arrivent à Londres en 1858.</p></div>
+<div class="ev key"><span class="y">1875</span><h3>Le Magenta explose en rade de Toulon</h3><p>2 080 stèles de Carthage et la statue de Sabine étaient à bord.</p></div>
+<div class="ev"><span class="y">1881</span><h3>Protectorat français</h3><p>Mosaïques d'Hadrumète et de Carthage entrent au Louvre dans les années suivantes.</p></div>
+<div class="ev"><span class="y">1942-43</span><h3>Occupation allemande</h3><p>Amendes et réquisitions imposées à la communauté juive, environ 100 millions de francs.</p></div>
+<div class="ev"><span class="y">1956</span><h3>Indépendance</h3><p>La loi de 1994 fera du patrimoine archéologique une propriété de l'État.</p></div>
+<div class="ev ret"><span class="y">2020</span><h3>Vente Djellouli bloquée à Paris</h3><p>105 objets sur 114 doivent revenir en Tunisie.</p></div>
+<div class="ev ret"><span class="y">2025</span><h3>11 795 objets rendus par l'Université de Géorgie</h3><p>Un prêt d'étude de 1990 revient à Carthage.</p></div>
+<div class="ev ret key"><span class="y">2026</span><h3>Loi française du 9 mai 2026</h3><p>Un cadre général de restitution, pour les biens pris entre 1815 et 1972.</p></div>
+</div>
+<footer>Maquette C, « Registre ». La rigueur comme style : typographie d'archive, chronologie datée, fiches à l'allure de registre d'inventaire. En pourpre : les retours déjà obtenus.</footer>
+</div>
+<script src="commun.js"></script><script>
+charger().then(d=>{const s=stats(d);
+document.getElementById('c').innerHTML=`<div><b>${s.n}</b><span>fiches</span></div><div><b>1 383</b><span>stèles listées</span></div><div><b>${s.inst}</b><span>institutions</span></div><div><b>${s.pays}</b><span>pays</span></div>`;
+const f=d.find(x=>x.id==='TN-0061')||phares(d)[0];
+document.getElementById('fiche').innerHTML=`<article class="card"><div>${img(f)}</div><div><span class="stamp">Sortie non documentée</span><div class="id">${f.id} · ${f.num_inventaire}</div><h3>${f.titre}</h3><dl><dt>Origine</dt><dd>${f.site_origine}</dd><dt>Aujourd'hui</dt><dd>${f.institution}, ${f.ville_pays}</dd><dt>Sortie</dt><dd>${f.mode_sortie||'Inconnue'}</dd><dt>Source</dt><dd><a href="${f.url_fiche}" style="color:var(--tyr)">Notice du musée</a></dd></dl></div></article>`;});
+</script></body></html>
