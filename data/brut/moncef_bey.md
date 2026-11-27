@@ -17,7 +17,7 @@ Note de recherche du 27 novembre 2026. Distinguer : travaux universitaires (à p
 
 ## La fin de règne
 **Établi (Willis 2012 et sources concordantes)**
-- Moncef Bey monte sur le trône le 19 juin 1942. Il mène une politique jugée nationaliste par les autorités françaises (gouvernement tunisien sans consultation préalable du résident général, revendications adressées à Vichy).
+- Moncef Bey monte sur le trône le 19 juin 1942 (Kazdaghli). Les autorités françaises reprochaient surtout sa politique nationaliste (source contemporaine citée dans les résultats de recherche ; détail des griefs à établir dans Willis et Mestiri).
 - Après la défaite de l'Axe en Tunisie, en mai 1943, le général Juin, agissant sur ordre du général Giraud, lui demande d'abdiquer le 13 mai ; il refuse. Il est déposé par un décret de Giraud et emmené par avion hors de Tunisie ; Lamine Bey est installé le 15 mai 1943. Les sources divergent sur la date exacte de la déposition (13, 14 ou 15 mai).
 - Motif officiel : collaboration avec l'Axe. Willis montre que la décision de le déposer a précédé la cérémonie, tant reprochée ensuite, où le bey, sous la pression d'Esteva et des Allemands, avait remis des décorations à des officiers allemands et italiens, et que cette cérémonie a servi après coup de justification principale. Juin écrit lui-même dans ses mémoires que son enquête n'a trouvé aucune collaboration avec l'Axe en dehors de cette cérémonie (cité par Willis).
 - Exil à Laghouat, dans le Sud algérien ; abdication en juillet 1943 (le 8 juillet selon la plupart des sources, le 6 selon d'autres) ; transfert à Pau (en 1945 ; date précise discutée) ; mort à Pau le 1er septembre 1948, sans avoir revu la Tunisie. Sa dépouille est rapatriée et inhumée à Tunis (cimetière du Djellaz, selon la presse tunisienne : à vérifier).
@@ -28,6 +28,7 @@ Note de recherche du 27 novembre 2026. Distinguer : travaux universitaires (à p
 - Moncef Bey n'a pas été reconnu « Juste parmi les nations » par Yad Vashem (aucune source trouvée d'une telle reconnaissance ; ne pas l'affirmer).
 
 **Discuté ou non établi**
+- Le détail de sa politique nationaliste (formation d'un gouvernement sans consultation du résident général, revendications adressées à Vichy en 1942) : souvent rapporté, non vérifié ici.
 - Le refus de signer certaines mesures (étoile jaune, travail forcé) : rapporté par Wikipedia et par la presse, non appuyé ici par un document.
 - Le rôle exact de Marcel Peyrouton et du « lobby colonial » autour de Giraud : avancé par Wikipedia, à vérifier dans Willis et Mestiri.
 
