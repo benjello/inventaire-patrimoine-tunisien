@@ -127,3 +127,7 @@ t = t.replace('</head>', rtl, 1)
 os.makedirs(R + 'docs/ar', exist_ok=True)
 open(R + 'docs/ar/contribuer.html', 'w', encoding='utf-8').write(t)
 print('docs/ar/contribuer.html écrit')
+
+# Tient à jour la liste des termes à traduire (docs/termes.json)
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)

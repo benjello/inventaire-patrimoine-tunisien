@@ -225,3 +225,7 @@ for s in stories:
 o.append('</section></div>\n<footer><p>الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. تلخّص القصص المصادر المذكورة. للإبلاغ عن خطأ، <a href="contribuer.html">راسلونا</a> مع ذكر القصة والمصدر.</p></footer>\n</main></body></html>\n')
 os.makedirs('docs/ar',exist_ok=True)
 open('docs/ar/histoires.html','w',encoding='utf-8').write('\n'.join(o))
+
+# Tient à jour la liste des termes à traduire (docs/termes.json)
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)
