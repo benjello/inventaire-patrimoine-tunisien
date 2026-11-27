@@ -167,5 +167,22 @@
    ]
   ],
   "niveau": "Lors d'une visite"
+ },
+ {
+  "id": "dougga-caelestis",
+  "titre": "Où sont passées les statues du temple de Caelestis à Dougga ?",
+  "pourquoi": "On dit parfois que des statues de ce temple sont au Louvre, mais aucune source lue par le projet ne le confirme. Le catalogue des trouvailles des sanctuaires de Dougga permettrait de trancher ; il est en ligne, mais le projet ne peut pas le lire automatiquement.",
+  "comment": [
+   "Ouvrir la Topographie religieuse de Thugga (Ausonius) sur OpenEdition Books.",
+   "Lire le chapitre consacré au sanctuaire de Caelestis : objets trouvés et lieu de conservation actuel.",
+   "Envoyer les références (page, numéro d'objet, musée) en renseignement."
+  ],
+  "liens": [
+   [
+    "Rechercher sur OpenEdition Books",
+    "https://books.openedition.org/?lang=fr"
+   ]
+  ],
+  "niveau": "Lecture d'une ou deux heures"
  }
 ]
