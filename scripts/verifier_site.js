@@ -3,9 +3,10 @@
 const {chromium} = require('playwright');
 const pages = [
   ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'], ['maquettes/a-editorial.html', 'body'], ['maquettes/a2-chefs-doeuvre.html', '.card'], ['maquettes/b-carte.html', 'svg'],
-  ['maquettes/c-registre.html', 'body'],
+  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'],
 ];
+// Texte visible interdit sur le site public : chemins internes du dépôt et jargon de travail.
+const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\.md|BACKLOG\.md|\.py\b|tableur du projet|lot de recherche)/;
 (async () => {
   const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
   let ok = true;
@@ -20,6 +21,7 @@ const pages = [
       await p.goto('http://localhost:8765/' + u, {waitUntil: 'networkidle'}).catch(e => errs.push(String(e)));
       const n = await p.$$eval(sel, x => x.length).catch(() => 0);
       const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+      const txt = await p.evaluate(() => document.body.innerText); const m = txt.match(INTERDIT); if (m) errs.push('mention interne : « ' + m[0] + ' »');
       const bad = errs.length || !n || sw > w;
       if (bad) ok = false;
       console.log(`${bad ? 'ÉCHEC' : 'ok   '} ${u} @${w}px : ${n} × ${sel}, largeur ${sw}${errs.length ? ', erreurs : ' + errs.join(' | ') : ''}`);

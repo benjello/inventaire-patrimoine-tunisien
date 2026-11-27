@@ -70,7 +70,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <div class="tess"></div>
 <header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html">Presse</a><a href="methode.html" aria-current="page">Méthode</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
 <main class="doc" data-sommaire><h1>Méthode de collecte</h1>
-<p>État au 27 novembre 2026. Ce document décrit comment les fiches de l'inventaire ont été réunies, vérifiées et classées, et ce qui reste à faire. Il est mis à jour à chaque lot.</p>
+<p>État au 27 novembre 2026. Ce document décrit comment les fiches de l'inventaire ont été réunies, vérifiées et classées, et ce qui reste à faire. Il est mis à jour au fil des recherches.</p>
 <h2>1. Principe</h2>
 <p>Chaque fiche décrit un objet sorti de Tunisie et conservé aujourd'hui hors du pays. Toute information de la fiche provient d'une source citée, en priorité la notice officielle de l'institution qui conserve l'objet. Rien n'est complété de mémoire : un champ que la source ne renseigne pas reste vide.</p>
 <p>La collecte a été conduite avec l'aide d'un assistant d'intelligence artificielle (Claude, d'Anthropic), sous la direction du porteur du projet. L'assistant cherche les notices, les lit et en extrait les champs ; les classements de valeur patrimoniale sont des propositions à faire valider par des spécialistes.</p>
@@ -110,11 +110,11 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <ol>
 <li><strong>Repérage.</strong> Recherche web limitée au domaine de chaque musée, avec des noms de sites tunisiens (Carthage, Utique, Hadrumète/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), de fouilleurs (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) et de types d'objets (stèle, mosaïque, statue, inscription).</li>
 <li><strong>Lecture des notices.</strong> Chaque notice repérée est ouverte et lue en entier. Les champs sont relevés tels que la notice les donne (citations courtes en langue originale pour la provenance).</li>
-<li><strong>Tri.</strong> Les objets dont l'origine tunisienne n'est pas indiquée par la notice sont écartés (lors du lot 3, 5 notices sur 19 concernaient l'Iran, la Turquie ou le Proche-Orient et ont été retirées). Une origine marquée « ? » par le musée est conservée avec le niveau de preuve B ou C.</li>
+<li><strong>Tri.</strong> Les objets dont l'origine tunisienne n'est pas indiquée par la notice sont écartés (dans une des séries de recherche, 5 notices sur 19 concernaient l'Iran, la Turquie ou le Proche-Orient et ont été retirées). Une origine marquée « ? » par le musée est conservée avec le niveau de preuve B ou C.</li>
 <li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>
 <li><strong>Classement.</strong> Chaque fiche reçoit une valeur patrimoniale (majeure, importante, courante) et un niveau de preuve (A à D), définis ci-dessous.</li>
-<li><strong>Archivage.</strong> Chaque notice citée est enregistrée sur la Wayback Machine d'Internet Archive (web.archive.org), pour qu'elle reste consultable si le musée modifie ou retire sa page. Une copie locale des pages est conservée hors du dépôt public.</li>
-<li><strong>Publication.</strong> Les fiches sont fusionnées dans <code>data/fiches.csv</code> et <code>data/fiches.json</code>, qui alimentent le site.</li>
+<li><strong>Archivage.</strong> Chaque notice citée est enregistrée sur la Wayback Machine d'Internet Archive (web.archive.org), pour qu'elle reste consultable si le musée modifie ou retire sa page.</li>
+<li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href="data/fiches.csv">télécharger</a>.</li>
 </ol>
 <h2>4. Niveau de preuve</h2>
 <div class="tw"><table>
@@ -155,11 +155,11 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <p>Les images appartiennent aux musées et à leurs photographes (la plupart sous « droits réservés »). Le site les affiche directement depuis le site du musée, avec leur crédit, sans en conserver de copie publique. Le fichier robots.txt du Louvre interdit aux agents d'intelligence artificielle de télécharger ses images : l'assistant ne les télécharge donc pas.</p>
 <h2>7. Limites connues</h2>
 <ul>
-<li><strong>Couverture partielle.</strong> 48 fiches détaillées et 1 383 stèles listées, essentiellement au Louvre. Les autres musées français (base POP), européens et américains restent à dépouiller.</li>
+<li><strong>Couverture partielle.</strong> 230 fiches détaillées dans une cinquantaine d'institutions, et 1 383 stèles listées au Louvre. Beaucoup de musées restent à dépouiller.</li>
 <li><strong>British Museum.</strong> Après 4 notices, le site renvoie une vérification anti-robot. Elle n'a pas été contournée ; les notices restantes doivent être relevées manuellement.</li>
 <li><strong>Stèles de Carthage.</strong> La liste des 1 383 stèles reprend la table du catalogue du Louvre ; les fiches détaillées n'existent que pour un échantillon.</li>
 <li><strong>Chiffres divergents.</strong> Les sources ne s'accordent pas toujours (par exemple 1 383 stèles dans le catalogue de 2024, 1 420 dans un article du Louvre de 2023) ; la source retenue est indiquée.</li>
 <li><strong>Vocabulaire.</strong> « Partage après fouilles », « don » ou « achat » décrivent la manière dont l'objet est entré au musée, pas sa légalité au regard du droit tunisien de l'époque. Cette question relève d'une analyse séparée.</li>
 </ul>
 <h2>8. Pour reproduire ou corriger</h2>
-<p>Chaque fiche contient l'URL de la notice source (<code>url_fiche</code>). Toute personne peut vérifier un champ en ouvrant cette notice, ou sa copie sur la Wayback Machine. Les corrections sont bienvenues : signaler l'identifiant de la fiche (TN-xxxx), le champ et la source.</p></main><script src="site.js"></script></body></html>
+<p>Chaque fiche renvoie à la notice source. Toute personne peut vérifier un champ en ouvrant cette notice, ou sa copie sur la Wayback Machine. Les corrections sont bienvenues : signaler l'identifiant de la fiche (TN-xxxx), le champ et la source.</p></main><script src="site.js"></script></body></html>

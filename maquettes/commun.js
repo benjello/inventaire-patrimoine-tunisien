@@ -1,5 +1,5 @@
-// Données communes aux maquettes : chargées depuis ../fiches.json
-async function charger(){const r=await fetch('../fiches.json');return r.json();}
+// Données communes aux maquettes : chargées depuis ../docs/fiches.json
+async function charger(){const r=await fetch('../docs/fiches.json');return r.json();}
 function stats(d){
   const villes=new Set(d.map(f=>f.ville_pays)), inst=new Set(d.map(f=>f.institution));
   const pays=new Set(d.map(f=>(f.ville_pays||'').split(',').pop().trim()));

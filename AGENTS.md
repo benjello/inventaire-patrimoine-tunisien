@@ -16,13 +16,16 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - **Données personnelles :** aucune dans le dépôt public. Coordonnées nominatives, courriers signés et suivi des envois vont dans `prive/` (ignoré par git).
 - **Droit tunisien :** à respecter en toutes circonstances (Code du patrimoine, loi 94-35).
 - **Périmètre :** le patrimoine national (œuvres, objets archéologiques, manuscrits, objets de culte, y compris le patrimoine juif tunisien), pas les biens des particuliers.
+- **Site public propre :** aucun chemin de fichier du dépôt (`data/brut/…`, `scripts/…`, `.md`), aucun jargon de travail (lot, tableur du projet, agents) dans les pages de `docs/`. On cite la source réelle, ou on renvoie à la page Contribuer. `node scripts/verifier_site.js` le contrôle. Les maquettes sont dans `maquettes/`, hors du site.
 - **Restitution :** seul l'État tunisien peut la demander ; le projet prépare les dossiers.
 
 ## Structure
 
 - `data/fiches.json`, `data/fiches.csv`, `docs/fiches.json` : les fiches (identifiants `TN-xxxx`, jamais renumérotés).
 - `data/brut/` : lots bruts avant fusion, dossiers de recherche (`histoires_dossiers.md`, `acteurs_biographies.md`, `spoliations_juifs_tunisie.md`).
-- `docs/` : le site (`index.html`, `histoires.html`, `textes.html`, `methode.html`, `maquettes/`).
+- `docs/` : le site (`index.html` accueil, `inventaire.html`, `histoires.html` généré par `scripts/histoires.py`, `presse.html`, `textes.html`, `methode.html`, `contribuer.html`, charte commune `site.css`).
+- `maquettes/` : maquettes de travail, non publiées.
+- `outils/formulaire/` : relais du formulaire de contribution sans compte (Cloudflare Worker).
 - `scripts/` : outils réutilisables (voir `scripts/README.md`).
 - `.claude/agents/` : agents spécialisés, source unique. `.opencode/agent/` en est une copie générée par `python3 -I scripts/sync_agents.py` (à relancer après toute modification d'un agent).
 - `BACKLOG.md` : ce qui reste à faire. `JOURNAL.md` : toutes les tentatives, réussies ou non. `METHODE.md` : méthode publiée.
