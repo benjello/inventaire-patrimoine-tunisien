@@ -102,6 +102,24 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 @media (max-width:900px){.hero{grid-template-columns:1fr}.hero figure{max-width:440px}.chrono{grid-template-columns:repeat(2,minmax(0,1fr))}.chiffres{grid-template-columns:repeat(3,minmax(0,1fr))}.note .cols{grid-template-columns:1fr}}
 @media (max-width:760px){.filters{position:static}.hero figure img,.hero .ph{aspect-ratio:4/3}}
 @media (max-width:560px){.chrono{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--sand-l);padding-left:18px;margin-left:6px}.chrono li{padding:0 0 22px;border-top:0}.chrono li::before{left:-25px;top:4px}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steles{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:clamp(18px,3vw,32px);display:grid;gap:20px}
+.st-tete{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.st-chiffre b{display:block;font:700 clamp(52px,7vw,88px)/.95 var(--display);color:var(--tyr);font-variant-numeric:tabular-nums}
+.st-chiffre span{display:block;color:var(--muted);font-size:14px;max-width:16ch;margin-top:6px}
+.st-tete p{margin:8px 0 0;color:var(--muted);max-width:70ch}
+.st-barre{display:flex;height:16px;border-radius:999px;overflow:hidden;gap:2px;background:var(--rule)}
+.m1{background:var(--tyr)}.m2{background:var(--sand-l)}.m3{background:color-mix(in srgb,var(--tyr) 40%,var(--surface))}.m4{background:var(--t1)}
+.st-liste{list-style:none;margin:0;padding:0;display:grid}
+.st-liste li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1.6fr) 56px;gap:14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px;max-width:none}
+.st-liste .st-entete{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:0}
+.st-liste .who{display:flex;align-items:center;gap:8px}.st-liste i{width:10px;height:10px;border-radius:3px;flex:none}
+.st-liste .when{color:var(--muted)}
+.st-liste .bar{height:8px;background:var(--bg);border-radius:999px;overflow:hidden}.st-liste .bar span{display:block;height:100%;border-radius:999px}
+.st-liste b{text-align:right;font-variant-numeric:tabular-nums}
+.st-magenta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--tyr-soft);border-radius:8px;padding:14px 18px}
+.st-magenta b{font:700 clamp(30px,4vw,42px)/1 var(--display);color:var(--tyr);white-space:nowrap}.st-magenta p{margin:0}
+.st-src{margin:0;font-size:13px;color:var(--muted)}
+@media (max-width:640px){.st-tete{grid-template-columns:1fr}.st-liste li{grid-template-columns:minmax(0,1fr) 48px;row-gap:4px}.st-liste .when{grid-column:1;grid-row:2;font-size:13px}.st-liste .bar{grid-column:1/-1;grid-row:3}.st-liste b{grid-row:1;grid-column:2}.st-liste .st-entete span:nth-child(2),.st-liste .st-entete span:nth-child(3){display:none}}
 </style>
 </head><body>
 
@@ -113,18 +131,17 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
     <p class="lede">Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante. Inventaire en cours, mis à jour à chaque lot de recherche.</p>
   </section>
 
-<div class="note"><div class="cols"><p style="margin:0"><strong>Les stèles de Carthage :</strong> le Louvre a publié en 2024 un catalogue de 1 383 stèles puniques de Carthage, sorties pour l'essentiel en 1874-1875 (mission Pricot de Sainte-Marie) et 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros (catalogue, inventaire Louvre, Corpus des inscriptions sémitiques, mission d'origine) sont désormais relevés dans le tableur du projet ; les fiches ci-dessous en détaillent un échantillon.</p>
-    <table class="lot"><thead><tr><th>Provenance</th><th>Sortie</th><th>Stèles</th></tr></thead><tbody>
-    <tr><td>Mission Pricot de Sainte-Marie</td><td>1874-1875</td><td>817</td></tr>
-    <tr><td>Mission Reinach et Babelon</td><td>1883-1884</td><td>274</td></tr>
-    <tr><td>L'une ou l'autre (incertain)</td><td>1874-1884</td><td>150</td></tr>
-    <tr><td>Comte d'Hérisson</td><td>entrée 1882</td><td>78</td></tr>
-    <tr><td>Commandant Marchant</td><td>entrée 1888-1891</td><td>38</td></tr>
-    <tr><td>Palais de la Manouba</td><td>non précisée</td><td>12</td></tr>
-    <tr><td>Héron de Villefosse</td><td>don 1874</td><td>9</td></tr>
-    <tr><td>Autres collections</td><td>diverses</td><td>5</td></tr>
-    </tbody></table></div>
-    <p style="margin:8px 0 0">Une partie des stèles de Pricot de Sainte-Marie a sombré avec le cuirassé <em>Magenta</em> en rade de Toulon en octobre 1875 ; environ 700 seraient encore sous l'eau. Source : <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener">H. Le Meaux (dir.), Les stèles puniques de Carthage au musée du Louvre, 2024</a>.</p></div>
+<section class="steles" aria-labelledby="t-steles">
+  <div class="st-tete">
+    <div class="st-chiffre"><b>1 383</b><span>stèles puniques de Carthage au Louvre</span></div>
+    <div><h2 id="t-steles">Les stèles de Carthage</h2>
+    <p>Le Louvre a publié en 2024 le catalogue de ses 1 383 stèles puniques de Carthage. La plupart sont sorties de Tunisie en 1874-1875 (mission Pricot de Sainte-Marie) et en 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros sont relevés dans le tableur du projet ; les fiches ci-dessous en détaillent un échantillon.</p></div>
+  </div>
+  <div class="st-barre" role="img" aria-label="Répartition des 1 383 stèles par provenance"><span class="m1" style="flex:817" title="Mission Pricot de Sainte-Marie : 817"></span><span class="m2" style="flex:274" title="Mission Reinach et Babelon : 274"></span><span class="m3" style="flex:150" title="L'une ou l'autre (incertain) : 150"></span><span class="m4" style="flex:78" title="Comte d'Hérisson : 78"></span><span class="m4" style="flex:38" title="Commandant Marchant : 38"></span><span class="m4" style="flex:12" title="Palais de la Manouba : 12"></span><span class="m4" style="flex:9" title="Héron de Villefosse : 9"></span><span class="m4" style="flex:5" title="Autres collections : 5"></span></div>
+  <ul class="st-liste"><li class="st-entete"><span>Provenance</span><span>Sortie</span><span></span><b>Stèles</b></li><li><span class="who"><i class="m1"></i>Mission Pricot de Sainte-Marie</span><span class="when">1874-1875</span><span class="bar"><span class="m1" style="width:100.0%"></span></span><b>817</b></li><li><span class="who"><i class="m2"></i>Mission Reinach et Babelon</span><span class="when">1883-1884</span><span class="bar"><span class="m2" style="width:33.5%"></span></span><b>274</b></li><li><span class="who"><i class="m3"></i>L'une ou l'autre (incertain)</span><span class="when">1874-1884</span><span class="bar"><span class="m3" style="width:18.4%"></span></span><b>150</b></li><li><span class="who"><i class="m4"></i>Comte d'Hérisson</span><span class="when">entrée 1882</span><span class="bar"><span class="m4" style="width:9.5%"></span></span><b>78</b></li><li><span class="who"><i class="m4"></i>Commandant Marchant</span><span class="when">entrée 1888-1891</span><span class="bar"><span class="m4" style="width:4.7%"></span></span><b>38</b></li><li><span class="who"><i class="m4"></i>Palais de la Manouba</span><span class="when">non précisée</span><span class="bar"><span class="m4" style="width:1.5%"></span></span><b>12</b></li><li><span class="who"><i class="m4"></i>Héron de Villefosse</span><span class="when">don 1874</span><span class="bar"><span class="m4" style="width:1.1%"></span></span><b>9</b></li><li><span class="who"><i class="m4"></i>Autres collections</span><span class="when">diverses</span><span class="bar"><span class="m4" style="width:0.6%"></span></span><b>5</b></li></ul>
+  <div class="st-magenta"><b>≈ 700</b><p>stèles de la mission Pricot de Sainte-Marie seraient encore au fond de la rade de Toulon, où le cuirassé <em>Magenta</em> a sombré en octobre 1875. <a href="histoires.html#magenta">Lire l'histoire</a></p></div>
+  <p class="st-src">Source : <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href="data/louvre_steles_carthage.csv">Télécharger les 1 383 lignes (CSV)</a></p>
+</section>
 
   <div class="filters">
     <label for="fv">Valeur<select id="fv"><option value="">Toutes</option><option value="3">Majeure</option><option value="2">Importante</option><option value="1">Courante</option></select></label>
