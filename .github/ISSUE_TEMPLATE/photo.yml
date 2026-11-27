@@ -1,39 +1,47 @@
-name: Proposer une photo
-description: Proposer une photo d'un objet de l'inventaire qui n'est pas illustré
-title: "Photo : TN-"
+name: Photo
+description: Proposer une photo libre de droits pour illustrer une fiche
+title: "[Photo] "
 labels: ["photo"]
 body:
+  - type: markdown
+    attributes:
+      value: "Le plus simple : déposez la photo sur Wikimedia Commons (https://commons.wikimedia.org/wiki/Special:UploadWizard) sous licence CC BY-SA 4.0 ou CC0, puis collez le lien ici. Ce ticket est public : pas de données personnelles."
   - type: input
     id: fiche
     attributes:
-      label: Identifiant de la fiche
-      description: "Par exemple TN-0012. Laisser vide si l'objet n'est pas encore dans l'inventaire."
+      label: Fiche concernée
+      placeholder: TN-0006
+    validations:
+      required: true
   - type: input
     id: lien
     attributes:
       label: Lien vers la photo
-      description: "De préférence un fichier déposé sur Wikimedia Commons (https://commons.wikimedia.org). Vous pouvez aussi joindre l'image directement dans ce formulaire."
+      description: Page Wikimedia Commons de préférence. Vous pouvez aussi joindre l'image directement dans la description ci-dessous.
+  - type: textarea
+    id: details
+    attributes:
+      label: Où et quand la photo a été prise
+      description: Musée, salle, date ; ou, pour une photo ancienne, publication d'origine.
+    validations:
+      required: true
   - type: dropdown
     id: licence
     attributes:
       label: Licence
       options:
-        - "CC BY-SA 4.0 (photo prise par moi)"
-        - "CC BY 4.0 (photo prise par moi)"
-        - "CC0 / domaine public (photo prise par moi)"
-        - "Domaine public (photo ou dessin ancien)"
-        - "Autre (préciser ci-dessous)"
+        - "Ma photo, sous CC BY-SA 4.0"
+        - "Ma photo, sous CC0 (domaine public)"
+        - "Photo ancienne du domaine public"
+        - "Autre (préciser dans la description)"
     validations:
       required: true
-  - type: textarea
-    id: details
-    attributes:
-      label: Où et quand la photo a-t-elle été prise ?
-      description: "Musée, salle, date approximative. Nom de l'auteur à créditer (un pseudonyme suffit)."
   - type: checkboxes
-    id: droits
+    id: regles
     attributes:
-      label: Droits
+      label: Engagements
       options:
-        - label: "Je suis l'auteur de la photo, ou elle est dans le domaine public, et j'accepte sa publication sous la licence indiquée."
+        - label: J'ai respecté le règlement de photographie du musée.
+          required: true
+        - label: La photo ne montre pas de personne reconnaissable.
           required: true

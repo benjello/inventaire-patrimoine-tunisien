@@ -3,7 +3,7 @@
 const {chromium} = require('playwright');
 const pages = [
   ['index.html', '.card, article'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['contribuer.html', '#manque li'], ['maquettes/a-editorial.html', 'body'], ['maquettes/b-carte.html', 'svg'],
+  ['methode.html', 'h2'], ['contribuer.html', '.todo li'], ['maquettes/a-editorial.html', 'body'], ['maquettes/b-carte.html', 'svg'],
   ['maquettes/c-registre.html', 'body'],
 ];
 (async () => {

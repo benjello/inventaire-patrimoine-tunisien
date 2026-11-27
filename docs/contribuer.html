@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contribuer</title>
+<title>Contribuer à l'inventaire</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
@@ -58,76 +58,83 @@ a{color:var(--tyr)}
 footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 @media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
 @media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
-</style><style>
-.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
-.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
-.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
-.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
-.doc .tw{overflow-x:auto}
-.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
-</style><style>
-.manque{display:grid;gap:18px;margin-top:8px}
-.manque h3{font:600 15px/1.3 var(--body);margin:0 0 6px}
-.manque ul{margin:0;padding-left:20px;display:grid;gap:4px}
-.manque li{font-size:14px}
-.manque .inv{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
-.boutons{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
-.boutons a{display:inline-block;border:1px solid var(--tyr);border-radius:6px;padding:8px 14px;text-decoration:none;font-weight:600}
-</style></head><body><main class="doc">
-<nav class="nav"><a href="index.html">← Inventaire</a><a href="methode.html">Méthode</a><a href="textes.html">Textes juridiques</a><a href="histoires.html">Histoires</a></nav>
-<h1>Contribuer</h1>
-<p>L'inventaire se construit à partir de sources publiques. Il reste des trous : objets sans image, provenances inconnues, objets non recensés. Si vous avez visité un musée, possédez une photo, connaissez une publication ou une archive, vous pouvez aider.</p>
+</style>
+<style>
+.wrap{grid-template-columns:minmax(0,1fr)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.way{background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--tyr);border-radius:6px;padding:16px;display:grid;gap:8px;align-content:start}
+.way h3{font:700 18px/1.25 var(--display);margin:0}
+.way p,.way li{margin:0;font-size:14.5px}.way ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.btn{display:inline-block;background:var(--tyr);color:var(--bg);border-radius:6px;padding:7px 12px;font-weight:600;text-decoration:none;font-size:14px;justify-self:start}
+.btn:hover{opacity:.9}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--tyr);border-color:var(--tyr);color:var(--bg)}
+.todo{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.todo li{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;min-width:0}
+.todo .id{font:600 12px var(--mono);color:var(--muted)}
+.todo .t{font-weight:600;flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
+.todo .m{font-size:13px;color:var(--muted);flex:1 1 200px;min-width:0}
+.todo a{font-size:13.5px;white-space:nowrap}
+.counts{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body><main class="wrap">
+<header>
+<p><a href="index.html">← Inventaire</a> · <a href="histoires.html">Histoires d'objets</a> · <a href="textes.html">Textes juridiques</a> · <a href="methode.html">Méthode de collecte</a></p>
+<h1>Contribuer à l'inventaire</h1>
+<p class="lede">Il manque une photo à certaines fiches, et beaucoup ne disent pas encore comment l'objet a quitté la Tunisie. Si vous avez vu l'un de ces objets, si vous connaissez une archive, un article ou une ancienne photographie, votre aide compte. Chaque contribution est vérifiée avant d'entrer dans l'inventaire, et sa source est citée.</p>
+</header>
 
-<h2>Ce que nous cherchons</h2>
-<ul>
-<li><strong>Des photos</strong> des objets sans image (liste plus bas), prises par vous dans un musée qui autorise la photographie, ou des photos et dessins anciens tombés dans le domaine public.</li>
-<li><strong>Des renseignements</strong> : un objet tunisien non recensé dans un musée ou une vente, une erreur dans une fiche, une source sur la façon dont un objet a quitté la Tunisie (inventaire, correspondance, article, livre).</li>
-<li><strong>Des pages de sites que nous ne pouvons pas consulter</strong> automatiquement (British Museum, Drouot, Millon) : une copie enregistrée de la notice ou du lot, avec son adresse.</li>
-</ul>
+<section class="ways">
+<article class="way"><h3>Un renseignement</h3>
+<p>Une date de sortie, le nom d'un fouilleur ou d'un donateur, une erreur dans une fiche, un objet absent de l'inventaire.</p>
+<ul><li>Indiquez toujours votre source : livre, article, archive, page web, avec la page ou le lien.</li>
+<li>Ce qui ne peut pas être sourcé est noté comme hypothèse, pas comme un fait.</li></ul>
+<a class="btn" href="#" data-tpl="renseignement">Envoyer un renseignement</a></article>
+<article class="way"><h3>Une photo</h3>
+<p>Une photo que vous avez prise vous-même dans un musée, ou une photographie ancienne libre de droits.</p>
+<ul><li>Respectez le règlement de photographie du musée.</li>
+<li>Le plus simple : déposez-la sur <a href="https://commons.wikimedia.org/wiki/Special:UploadWizard" rel="noopener">Wikimedia Commons</a> sous licence libre (CC BY-SA 4.0 ou CC0), puis envoyez-nous le lien.</li>
+<li>Pas d'image reprise des sites des musées ou des maisons de vente : elles sont sous droits.</li><li>Pas de photo de personnes reconnaissables.</li></ul>
+<a class="btn" href="#" data-tpl="photo">Proposer une photo</a></article>
+<article class="way"><h3>Une page que nous ne pouvons pas lire</h3>
+<p>Certains sites refusent la lecture automatique (British Museum, Drouot, Millon). Si vous consultez une de leurs notices ou un de leurs lots, enregistrez la page (Ctrl+S ou « Imprimer en PDF ») et joignez-la à un renseignement, avec son adresse.</p>
+<a class="btn" href="#" data-tpl="renseignement">Envoyer une page</a></article>
+<article class="way"><h3>Comment ça marche</h3>
+<p>Les contributions passent par les tickets du dépôt GitHub du projet, publics et horodatés : chacun peut voir ce qui a été proposé et ce qui en a été fait. Il faut un compte GitHub, gratuit.</p>
+<p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p></article>
+</section>
 
-<h2>Comment envoyer</h2>
-<p>Les contributions passent par les formulaires publics du dépôt GitHub du projet (un compte GitHub gratuit est nécessaire) :</p>
-<div class="boutons">
-<a href="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new?template=photo.yml">Proposer une photo</a>
-<a href="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new?template=renseignement.yml">Apporter un renseignement</a>
+<section>
+<h2>Ce qui manque</h2>
+<p class="counts" id="counts">Chargement des fiches…</p>
+<div class="tabs" role="group" aria-label="Type de manque">
+<button type="button" data-k="img" aria-pressed="true">Sans image</button>
+<button type="button" data-k="sortie" aria-pressed="false">Sortie non documentée</button>
+<button type="button" data-k="acteurs" aria-pressed="false">Sans acteur connu</button>
 </div>
-<p>Pour les photos, le plus simple et le plus durable est de les déposer d'abord sur <a href="https://commons.wikimedia.org/wiki/Special:UploadWizard">Wikimedia Commons</a>, sous une licence libre (CC BY-SA 4.0 par exemple), puis d'envoyer le lien.</p>
-
-<h2>Règles</h2>
-<ul>
-<li>Seules les photos dont vous êtes l'auteur, ou celles du domaine public, peuvent être publiées. Ne pas reprendre les images des sites des musées ou des maisons de vente : elles sont sous droits.</li>
-<li>Respectez le règlement du musée : certains interdisent la photographie ou le flash dans certaines salles.</li>
-<li>Toute information publiée sur le site doit avoir une source. Un renseignement sans source peut orienter les recherches, mais il ne sera pas publié tel quel.</li>
-<li>Les formulaires sont publics : n'y mettez pas de données personnelles sur des tiers (acheteurs, vendeurs particuliers). Un pseudonyme suffit pour le crédit d'une photo.</li>
-</ul>
-
-<h2>Objets sans image</h2>
-<p id="compte">Chargement de la liste…</p>
-<div class="manque" id="manque"></div>
+<p class="counts">Liste calculée à chaque ouverture de la page à partir de l'inventaire publié : elle est toujours à jour. Les fiches de valeur majeure sont en tête.</p>
+<ul class="todo" id="todo"></ul>
+</section>
+<footer><p>Les images des musées leur appartiennent ; l'inventaire n'affiche que des liens vers leurs pages ou des fichiers sous licence libre.</p></footer>
 </main>
 <script>
-const REPO = "https://github.com/benjello/inventaire-patrimoine-tunisien";
-function el(t, txt, attrs) { const e = document.createElement(t); if (txt) e.textContent = txt; for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); return e; }
-fetch("fiches.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
-  const sans = d.filter(r => !r.url_image);
-  document.getElementById("compte").textContent = sans.length + " objets sur " + d.length + " n'ont pas encore d'image. Cliquez sur un objet pour proposer une photo.";
-  const parInst = {};
-  sans.forEach(r => (parInst[r.institution || "Institution inconnue"] ||= []).push(r));
-  const box = document.getElementById("manque");
-  Object.keys(parInst).sort((a, b) => parInst[b].length - parInst[a].length).forEach(inst => {
-    const sec = el("section"); sec.appendChild(el("h3", inst + " (" + parInst[inst].length + ")"));
-    const ul = el("ul");
-    parInst[inst].forEach(r => {
-      const li = el("li");
-      const titre = "Photo : " + r.id + " " + (r.titre || "");
-      const a = el("a", r.id + " · " + (r.titre || ""), { href: REPO + "/issues/new?template=photo.yml&title=" + encodeURIComponent(titre), rel: "noopener" });
-      li.appendChild(a);
-      if (r.num_inventaire) { li.appendChild(document.createTextNode(" ")); li.appendChild(el("span", r.num_inventaire, { class: "inv" })); }
-      if (r.url_fiche) { li.appendChild(document.createTextNode(" · ")); li.appendChild(el("a", "notice", { href: r.url_fiche, rel: "noopener" })); }
-      ul.appendChild(li);
-    });
-    sec.appendChild(ul); box.appendChild(sec);
-  });
-}).catch(() => { document.getElementById("compte").textContent = "Liste indisponible."; });
+const REPO="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link=(tpl,r)=>REPO+"?"+new URLSearchParams(Object.assign({template:tpl+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{})).toString();
+document.querySelectorAll("[data-tpl]").forEach(a=>a.href=link(a.dataset.tpl));
+const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&!r.mode_sortie, acteurs:r=>!r.acteurs};
+const LABEL={img:"photo",sortie:"renseignement",acteurs:"renseignement"};
+let data=[],cur="img";
+function show(){
+  const g=data.filter(TESTS[cur]).sort((a,b)=>(b.valeur_patrimoniale-a.valeur_patrimoniale)||a.id.localeCompare(b.id));
+  document.getElementById("todo").innerHTML=g.map(r=>`<li><span class="id">${esc(r.id)}</span><span class="t">${esc(r.titre)}</span><span class="m">${esc(r.institution)}${r.site_origine?" · "+esc(r.site_origine):""}</span><a href="${esc(link(LABEL[cur],r))}" rel="noopener">${cur==="img"?"Proposer une photo":"Envoyer un renseignement"}</a> <a href="${esc(r.url_fiche)}" rel="noopener">Notice</a></li>`).join("")||"<li>Rien ne manque dans cette catégorie.</li>";
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));show()});
+fetch("fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{data=d;
+  const n=k=>d.filter(TESTS[k]).length;
+  document.getElementById("counts").textContent=`${d.length} fiches : ${n("img")} sans image, ${n("sortie")} sans date ni mode de sortie, ${n("acteurs")} sans acteur connu.`;
+  show()}).catch(()=>document.getElementById("counts").textContent="Impossible de charger les fiches.");
 </script>
 </body></html>

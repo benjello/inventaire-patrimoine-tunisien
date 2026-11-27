@@ -54,3 +54,4 @@ Une ligne par tentative : ce qui a été essayé, le résultat et la décision. 
 | 2026-11-27 | archive.org catalogueofearly00brit (Dalton 1901) | Texte OCR, `scripts/archive_texte.py` | Accessible ; Trésor de Carthage n° 242-248 et 356-375 ; 46 lampes et 5 épitaphes « From Carthage » | Lot `catalogues_anciens_lot1.json`, compléments TN-0192/0193 |
 | 2026-11-27 | archive.org catalogueofsilve00brit (Walters 1921) | Texte OCR | Accessible ; Carthage seulement en introduction | Rien à ajouter |
 | 2026-11-27 | archive.org GlyptothequeNyCarlsberg5 (Poulsen 1951) | Texte OCR | Accessible ; Br. 17 (I.N. 2796) acheté en 1930 à un capitaine de navire, à Carthage ; autres mentions = comparaisons | Complément TN-0161 |
+| 2026-11-27 | Lot `catalogues_anciens_lot1` (Dalton 1901) | Fusion | 6 fiches (TN-0225 à TN-0230) ; `fusion.py` dédoublonne désormais sur URL et titre, car une page de catalogue décrit plusieurs objets | Fait ; OCR à vérifier sur les scans |

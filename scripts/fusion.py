@@ -1,13 +1,13 @@
 """Fusionne des lots bruts (data/brut/<lot>.json) dans data/fiches.json, docs/fiches.json et data/fiches.csv.
 
 Usage : python3 -I scripts/fusion.py <lot>.json [<lot2>.json ...]
-Ne renumérote jamais : les nouvelles fiches prennent les identifiants suivants. Une URL déjà présente est ignorée.
+Ne renumérote jamais : les nouvelles fiches prennent les identifiants suivants. Une fiche de même URL et même titre qu'une fiche existante est ignorée.
 """
 import json, csv, re, sys
 import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 base=json.load(open(R+'data/fiches.json'))
-seen={f['url_fiche'] for f in base}
+seen={(f['url_fiche'],f['titre']) for f in base}  # une même page peut décrire plusieurs objets (catalogues imprimés)
 n=max(int(f['id'][3:]) for f in base)
 cols=list(csv.reader(open(R+'data/fiches.csv')))[0]
 def valeur(r):
@@ -29,8 +29,8 @@ added=0
 for f in sys.argv[1:]:
     if f.endswith('.py'): continue
     for r in json.load(open(R+'data/brut/'+f)):
-        if r['url'] in seen: continue
-        seen.add(r['url']); n+=1; added+=1
+        if (r['url'],r['titre']) in seen: continue
+        seen.add((r['url'],r['titre'])); n+=1; added+=1
         v,why=valeur(r)
         rec={k:r.get(k,'') for k in ['titre','type','epoque','datation','description','site_origine','institution','ville_pays','num_inventaire','expose','date_sortie','mode_sortie','acteurs','url_image','licence_image','fiabilite']}
         rec.update(id=f'TN-{n:04d}', url=r['url'], url_fiche=r['url'], bibliographie=r.get('biblio',''), historique=r.get('note',''),
