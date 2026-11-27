@@ -38,6 +38,8 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] Marché de l'art : élargir l'échantillon (13 lots) ; sites bloqués non contournés : Gazette Drouot, drouot.com, Millon (Cloudflare), LiveAuctioneers (Incapsula) ; Christie's exclu ; recherche interdite par robots.txt chez Invaluable et Pierre Bergé.
 - [ ] CIS I : retrouver en ligne le fascicule 1 des planches du tome II (Tab. I à XVIII) pour relier les 251 stèles du Louvre à l'image de leur planche ; Gallica refuse les requêtes automatiques.
 
+- [ ] Dougga, temple de Caelestis : une guide affirme que des statues du temple sont au Louvre. Non confirmé (statues de culte en argent selon l'inscription de fondation ; aucune notice du Louvre lue ne cite le temple). Vérifier dans *Topographie religieuse de Thugga* (Ausonius, OpenEdition) et par question au DAGER (courrier A). Ne rien publier avant.
+
 ## Histoires
 
 - [ ] Réécrire `docs/histoires.html` à partir de `data/brut/histoires_dossiers.md` en séparant faits établis, points discutés et hypothèses.
