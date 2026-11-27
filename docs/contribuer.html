@@ -1,0 +1,133 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribuer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style><style>
+.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
+.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
+.doc .tw{overflow-x:auto}
+.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
+</style><style>
+.manque{display:grid;gap:18px;margin-top:8px}
+.manque h3{font:600 15px/1.3 var(--body);margin:0 0 6px}
+.manque ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.manque li{font-size:14px}
+.manque .inv{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.boutons{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.boutons a{display:inline-block;border:1px solid var(--tyr);border-radius:6px;padding:8px 14px;text-decoration:none;font-weight:600}
+</style></head><body><main class="doc">
+<nav class="nav"><a href="index.html">← Inventaire</a><a href="methode.html">Méthode</a><a href="textes.html">Textes juridiques</a><a href="histoires.html">Histoires</a></nav>
+<h1>Contribuer</h1>
+<p>L'inventaire se construit à partir de sources publiques. Il reste des trous : objets sans image, provenances inconnues, objets non recensés. Si vous avez visité un musée, possédez une photo, connaissez une publication ou une archive, vous pouvez aider.</p>
+
+<h2>Ce que nous cherchons</h2>
+<ul>
+<li><strong>Des photos</strong> des objets sans image (liste plus bas), prises par vous dans un musée qui autorise la photographie, ou des photos et dessins anciens tombés dans le domaine public.</li>
+<li><strong>Des renseignements</strong> : un objet tunisien non recensé dans un musée ou une vente, une erreur dans une fiche, une source sur la façon dont un objet a quitté la Tunisie (inventaire, correspondance, article, livre).</li>
+<li><strong>Des pages de sites que nous ne pouvons pas consulter</strong> automatiquement (British Museum, Drouot, Millon) : une copie enregistrée de la notice ou du lot, avec son adresse.</li>
+</ul>
+
+<h2>Comment envoyer</h2>
+<p>Les contributions passent par les formulaires publics du dépôt GitHub du projet (un compte GitHub gratuit est nécessaire) :</p>
+<div class="boutons">
+<a href="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new?template=photo.yml">Proposer une photo</a>
+<a href="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new?template=renseignement.yml">Apporter un renseignement</a>
+</div>
+<p>Pour les photos, le plus simple et le plus durable est de les déposer d'abord sur <a href="https://commons.wikimedia.org/wiki/Special:UploadWizard">Wikimedia Commons</a>, sous une licence libre (CC BY-SA 4.0 par exemple), puis d'envoyer le lien.</p>
+
+<h2>Règles</h2>
+<ul>
+<li>Seules les photos dont vous êtes l'auteur, ou celles du domaine public, peuvent être publiées. Ne pas reprendre les images des sites des musées ou des maisons de vente : elles sont sous droits.</li>
+<li>Respectez le règlement du musée : certains interdisent la photographie ou le flash dans certaines salles.</li>
+<li>Toute information publiée sur le site doit avoir une source. Un renseignement sans source peut orienter les recherches, mais il ne sera pas publié tel quel.</li>
+<li>Les formulaires sont publics : n'y mettez pas de données personnelles sur des tiers (acheteurs, vendeurs particuliers). Un pseudonyme suffit pour le crédit d'une photo.</li>
+</ul>
+
+<h2>Objets sans image</h2>
+<p id="compte">Chargement de la liste…</p>
+<div class="manque" id="manque"></div>
+</main>
+<script>
+const REPO = "https://github.com/benjello/inventaire-patrimoine-tunisien";
+function el(t, txt, attrs) { const e = document.createElement(t); if (txt) e.textContent = txt; for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); return e; }
+fetch("fiches.json").then(r => r.json()).then(d => {
+  const sans = d.filter(r => !r.url_image);
+  document.getElementById("compte").textContent = sans.length + " objets sur " + d.length + " n'ont pas encore d'image. Cliquez sur un objet pour proposer une photo.";
+  const parInst = {};
+  sans.forEach(r => (parInst[r.institution || "Institution inconnue"] ||= []).push(r));
+  const box = document.getElementById("manque");
+  Object.keys(parInst).sort((a, b) => parInst[b].length - parInst[a].length).forEach(inst => {
+    const sec = el("section"); sec.appendChild(el("h3", inst + " (" + parInst[inst].length + ")"));
+    const ul = el("ul");
+    parInst[inst].forEach(r => {
+      const li = el("li");
+      const titre = "Photo : " + r.id + " " + (r.titre || "");
+      const a = el("a", r.id + " · " + (r.titre || ""), { href: REPO + "/issues/new?template=photo.yml&title=" + encodeURIComponent(titre), rel: "noopener" });
+      li.appendChild(a);
+      if (r.num_inventaire) { li.appendChild(document.createTextNode(" ")); li.appendChild(el("span", r.num_inventaire, { class: "inv" })); }
+      if (r.url_fiche) { li.appendChild(document.createTextNode(" · ")); li.appendChild(el("a", "notice", { href: r.url_fiche, rel: "noopener" })); }
+      ul.appendChild(li);
+    });
+    sec.appendChild(ul); box.appendChild(sec);
+  });
+}).catch(() => { document.getElementById("compte").textContent = "Liste indisponible."; });
+</script>
+</body></html>

@@ -1,0 +1,39 @@
+name: Proposer une photo
+description: Proposer une photo d'un objet de l'inventaire qui n'est pas illustré
+title: "Photo : TN-"
+labels: ["photo"]
+body:
+  - type: input
+    id: fiche
+    attributes:
+      label: Identifiant de la fiche
+      description: "Par exemple TN-0012. Laisser vide si l'objet n'est pas encore dans l'inventaire."
+  - type: input
+    id: lien
+    attributes:
+      label: Lien vers la photo
+      description: "De préférence un fichier déposé sur Wikimedia Commons (https://commons.wikimedia.org). Vous pouvez aussi joindre l'image directement dans ce formulaire."
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - "CC BY-SA 4.0 (photo prise par moi)"
+        - "CC BY 4.0 (photo prise par moi)"
+        - "CC0 / domaine public (photo prise par moi)"
+        - "Domaine public (photo ou dessin ancien)"
+        - "Autre (préciser ci-dessous)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Où et quand la photo a-t-elle été prise ?
+      description: "Musée, salle, date approximative. Nom de l'auteur à créditer (un pseudonyme suffit)."
+  - type: checkboxes
+    id: droits
+    attributes:
+      label: Droits
+      options:
+        - label: "Je suis l'auteur de la photo, ou elle est dans le domaine public, et j'accepte sa publication sous la licence indiquée."
+          required: true

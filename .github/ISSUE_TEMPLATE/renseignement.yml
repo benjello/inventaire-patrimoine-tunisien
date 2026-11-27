@@ -1,0 +1,27 @@
+name: Apporter un renseignement
+description: Signaler un objet, corriger une fiche, ou apporter une source sur l'histoire d'un objet
+title: "Renseignement : "
+labels: ["renseignement"]
+body:
+  - type: input
+    id: fiche
+    attributes:
+      label: Identifiant de la fiche (si elle existe)
+      description: "Par exemple TN-0045."
+  - type: textarea
+    id: info
+    attributes:
+      label: Le renseignement
+      description: "Objet non recensé, erreur, provenance, date de sortie, vente aux enchères…"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: "Lien, référence de livre ou d'archive. Une information sans source ne peut pas être publiée telle quelle, mais elle peut orienter les recherches."
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "N'indiquez pas de données personnelles sur des tiers (acheteurs, vendeurs particuliers). Ce formulaire est public."
