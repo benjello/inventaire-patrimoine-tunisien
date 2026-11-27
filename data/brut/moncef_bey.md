@@ -34,3 +34,9 @@ Note de recherche du 27 novembre 2026. Distinguer : travaux universitaires (à p
 
 ## Pourquoi c'est une histoire pour le site
 La déposition d'un souverain pour « collaboration », alors que l'enquête de l'officier qui l'a déposé n'en a rien trouvé de substantiel, montre comment la puissance protectrice a écarté un bey nationaliste. Le récit tient sur une source universitaire (Willis 2012) et sur les mémoires de Juin lui-même.
+
+## « Le seul bey nationaliste » ?
+Formule courante, contestable :
+- Naceur Bey (son père) menace d'abdiquer en avril 1922 si la France ne satisfait pas les revendications des destouriens ; Moncef, alors prince, l'aurait poussé à recevoir les représentants du Destour ; Naceur Bey y renonce après la visite du président Millerand ([Wikipedia, Muhammad V an-Nasir](https://en.wikipedia.org/wiki/Muhammad_V_an-Nasir) ; [Kapitalis](https://kapitalis.com/tunisie/?p=112247)).
+- Lamine Bey travaille discrètement avec Bourguiba et Salah Ben Youssef ; en 1952, ses ministres arrêtés, il s'appuie sur Farhat Hached ([Wikipedia, Lamine Bey](https://en.wikipedia.org/wiki/Lamine_Bey)). Le refus de sceller des décrets (« grève du sceau ») n'est pas confirmé par les sources consultées.
+- Formulation proposée : « le bey le plus ouvertement nationaliste du protectorat, déposé pour cette raison en 1943 ».
