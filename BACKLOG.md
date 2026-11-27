@@ -22,8 +22,8 @@ Les lettres complètes et les procédures (délais, recours) sont dans le docume
 ## Collecte
 
 - [ ] Fusionner les sources secondaires pour les musées bloquants (`data/brut/secondaires_lot1.json`) après dédoublonnage.
-- [ ] Fusionner le relevé Wayback du British Museum (`data/brut/british_museum_wayback.json`), avec pour chaque notice la capture utilisée et le robots.txt de la même date.
-- [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's exclu (refus explicite des agents IA) ; double référence (URL d'origine et capture datée).
+- [x] Relevé Wayback du British Museum : abandonné. Le robots.txt actuel du musée interdit nommément les agents d'Anthropic ; rien d'extrait n'est versé au dépôt.
+- [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's et British Museum exclus (leur robots.txt actuel refuse explicitement les agents IA) ; vérifier le robots.txt actuel de tout autre site avant usage ; double référence (URL d'origine et capture datée).
 - [ ] Relevé manuel : pages des sites bloquants (British Museum, Drouot, Millon) enregistrées à la main par le porteur du projet, puis dépouillées.
 - [ ] Ajouter à l'inventaire l'inscription de Dougga (BM 1852,0305.1-2), le Trésor de Carthage (BM, partie au Louvre) et le Tarif de Marseille.
 - [ ] Dédoublonner : fiches islamiques du Louvre contre les lots Louvre précédents ; stèles H1-H4 de Leyde contre les stèles CIS. Séparer les fiches de lot (lot Venturini, reliefs de Florence).
