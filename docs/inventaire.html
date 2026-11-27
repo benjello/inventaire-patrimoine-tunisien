@@ -124,7 +124,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 </head><body>
 
 <div class="tess"></div>
-<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html" aria-current="page">Inventaire</a><a href="histoires.html">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html">Presse</a><a href="methode.html">Méthode</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
+<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html" aria-current="page">Inventaire</a><a href="histoires.html">Récits de départ</a><a href="textes.html">Textes juridiques</a><a href="presse.html">On en parle</a><a href="methode.html">Nos sources</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
 <main class="wrap">
   <section class="inv-head" id="inventaire" style="border:0;padding:0">
     <h1>L'inventaire complet</h1>
@@ -185,7 +185,7 @@ function card(r){
       ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
       ${r.bibliographie?`<dt>Ouvrages</dt><dd>${esc(r.bibliographie)}</dd>`:""}
     </dl>
-    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Histoire : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">Presse : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Récit : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">On en parle : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
   </div></article>`;
 }
 function render(){

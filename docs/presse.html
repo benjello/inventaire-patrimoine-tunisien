@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dans la presse</title>
+<title>On en parle · Patrimoine tunisien à l'étranger</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
@@ -80,10 +80,10 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 </head>
 <body>
 <div class="tess"></div>
-<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html" aria-current="page">Presse</a><a href="methode.html">Méthode</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
+<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Récits de départ</a><a href="textes.html">Textes juridiques</a><a href="presse.html" aria-current="page">On en parle</a><a href="methode.html">Nos sources</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
 <main class="wrap">
 <header>
-<h1>Dans la presse</h1>
+<h1>On en parle</h1>
 <p class="lede">Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions. Chaque article renvoie, quand c'est le cas, aux objets de l'inventaire et aux histoires qu'il concerne. Les résumés sont les nôtres ; lisez l'article d'origine.</p>
 <div class="filters" role="group" aria-label="Filtrer">
 <button type="button" data-f="tout" aria-pressed="true">Tout</button>
@@ -109,7 +109,7 @@ function show(){
     const fs=[...new Set([...a.fiches,...hs.flatMap(h=>h.fiches)])];
     return `<li class="art" id="${esc(a.id)}"><span class="k">${esc(a.media)} · ${date(a.date)}</span>
     <h3${a.langue==="ar"?' dir="rtl" lang="ar"':""}><a href="${esc(a.url)}" rel="noopener">${esc(a.titre)}</a></h3><p>${esc(a.resume)}</p>
-    ${hs.length?`<p class="rel">Histoire : ${hs.map(h=>`<a href="histoires.html#${esc(h.id)}">${esc(h.titre)}</a>`).join("")}</p>`:""}
+    ${hs.length?`<p class="rel">Récit : ${hs.map(h=>`<a href="histoires.html#${esc(h.id)}">${esc(h.titre)}</a>`).join("")}</p>`:""}
     ${fs.length?`<p class="rel">Objets : ${fs.map(f=>`<a href="inventaire.html#${esc(f)}">${esc(f)}${F[f]?" · "+esc(F[f]):""}</a>`).join("")}</p>`:""}</li>`}).join("")+"</ul>").join("")||"<p>Aucun article.</p>";
   if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
 }

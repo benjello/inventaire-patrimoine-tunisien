@@ -2,12 +2,12 @@
 Le texte des histoires est dans la liste stories plus bas : modifier ici, puis relancer.
 Règle : « e » = établi (source citée), « d » = discuté, « h » = hypothèse. Le dossier complet est data/brut/histoires_dossiers.md."""
 import os; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-NAV=[("index.html","Accueil"),("inventaire.html","Inventaire"),("histoires.html","Histoires"),("textes.html","Textes juridiques"),("presse.html","Presse"),("methode.html","Méthode"),("contribuer.html","Contribuer")]
+NAV=[("index.html","Accueil"),("inventaire.html","Inventaire"),("histoires.html","Récits de départ"),("textes.html","Textes juridiques"),("presse.html","On en parle"),("methode.html","Nos sources"),("contribuer.html","Contribuer")]
 ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'
-head=head.replace('<title>Textes juridiques</title>',"<title>Histoires d'objets</title>")
+head=head.replace('<title>Textes juridiques</title>',"<title>Récits de départ · Patrimoine tunisien à l'étranger</title>")
 css='''<style>
 .stories{display:grid;gap:20px}
 .story{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--tyr);border-radius:6px;padding:18px;display:grid;gap:10px;min-width:0}
@@ -145,7 +145,7 @@ css=css.replace('</style>','''.objl{display:grid;grid-template-columns:repeat(au
 .story ul{margin:0;padding-left:20px;max-width:68ch}.story li{margin:2px 0}
 .levels{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:8px}
 </style>''')
-out=[head,css,'<link rel="stylesheet" href="site.css">\n</head>\n<body>\n'+ENTETE+'<main class="wrap">\n<header>\n<h1>Histoires d\'objets</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
+out=[head,css,'<link rel="stylesheet" href="site.css">\n</head>\n<body>\n'+ENTETE+'<main class="wrap">\n<header>\n<h1>Récits de départ</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
 import json
 PRESSE=json.load(open('data/presse.json',encoding='utf-8'))
 FICHES={f['id']:f for f in json.load(open('docs/fiches.json',encoding='utf-8'))}
@@ -170,7 +170,7 @@ for s in stories:
     if s['h']: out.append('<div><h4>Hypothèse</h4><ul>'+''.join('<li>%s</li>'%x for x in s['h'])+'</ul></div>')
     links=''
     if s['fiches']: links+='<div class="objs"><h4>Dans l\'inventaire</h4><div class="objl">'+''.join(objet(f) for f in s['fiches'])+'</div></div>'
-    if s['presse']: links+='<div class="objs"><h4>Dans la presse</h4><ul class="pr">'+''.join('<li><a href="presse.html#%s">%s</a> <small>%s, %s</small></li>'%(a['id'],_h.escape(a['titre']),_h.escape(a['media']),a['date'][:4]) for a in s['presse'])+'</ul></div>'
+    if s['presse']: links+='<div class="objs"><h4>On en parle</h4><ul class="pr">'+''.join('<li><a href="presse.html#%s">%s</a> <small>%s, %s</small></li>'%(a['id'],_h.escape(a['titre']),_h.escape(a['media']),a['date'][:4]) for a in s['presse'])+'</ul></div>'
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
 out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées. Pour signaler une erreur, <a href="contribuer.html">écrivez-nous</a> en indiquant l\'histoire et la source.</p></footer>\n</main></body></html>\n')
 open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))
