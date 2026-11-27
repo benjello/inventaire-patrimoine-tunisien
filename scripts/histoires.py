@@ -3,7 +3,7 @@ Le texte des histoires est dans la liste stories plus bas : modifier ici, puis r
 Règle : « e » = établi (source citée), « d » = discuté, « h » = hypothèse. Le dossier complet est data/brut/histoires_dossiers.md."""
 import os; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NAV=[("index.html","Accueil"),("inventaire.html","Inventaire"),("histoires.html","Récits de départ"),("textes.html","Le droit"),("presse.html","On en parle"),("methode.html","Nos sources"),("contribuer.html","Participer")]
-ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
+ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><a href="ar/index.html" lang="ar" hreflang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'

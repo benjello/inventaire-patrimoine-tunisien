@@ -3,7 +3,7 @@
 const {chromium} = require('playwright');
 const pages = [
   ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'],
+  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'], ['ar/index.html', '.pc, .chrono li'],
 ];
 // Texte visible interdit sur le site public : chemins internes du dépôt et jargon de travail.
 const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\.md|BACKLOG\.md|\.py\b|tableur du projet|lot de recherche)/;

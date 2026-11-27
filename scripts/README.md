@@ -27,3 +27,5 @@ Lancer Python avec `-I` quand le script lit des fichiers téléchargés.
 
 - `sync_agents.py` : recopie les agents de `.claude/agents/` vers `.opencode/agent/` et met à jour la liste des agents dans `AGENTS.md`. À relancer après toute modification d'un agent.
 - `images_fusion.py` : ajoute aux fiches les images d'un lot `[{id, url_image, licence_image, url_source}]`, sans jamais remplacer une image existante.
+- `accueil_ar.py` : génère `docs/ar/index.html` (accueil en arabe) à partir de `docs/index.html`. À relancer après toute modification de l'accueil.
+- `image_manuelle.py` : affecte à une fiche une image copiée à la main depuis la notice d'un musée.

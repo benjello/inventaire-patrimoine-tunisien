@@ -1,0 +1,177 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التراث التونسي في الخارج</title>
+<meta name="description" content="جرد موثّق بالمصادر للممتلكات الثقافية التي خرجت من تونس وتحتفظ بها متاحف أجنبية.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral:ital,wght@0,500;0,700;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch;overflow-x:auto}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;grid-template-columns:minmax(0,1fr);max-width:100%;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{max-width:100%;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card.cible{outline:3px solid var(--tyr);outline-offset:3px}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+<link rel="stylesheet" href="../site.css">
+<style>
+/* Accueil : chefs-d'œuvre et musées d'abord, chronologie, inventaire complet, chiffres en bas */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;padding:16px 0 8px}
+.hero h1{font-size:clamp(32px,4.6vw,60px);line-height:1.05;margin-bottom:18px}
+.hero h1 em{color:var(--tyr)}
+.hero p{color:var(--muted);font-size:clamp(16px,1.7vw,19px);max-width:48ch;margin:0 0 26px}
+.btn{display:inline-block;background:var(--tyr);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+.btn.alt{background:transparent;color:var(--tyr);border:1px solid var(--tyr)}
+.hero figure{margin:0}.hero figure img,.ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--rule);display:block}
+.hero figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.ph{display:grid;place-items:center;color:var(--muted);font-size:13px}
+.musees{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;padding-top:20px;border-top:1px solid var(--rule)}
+.musees span{font:600 clamp(17px,2vw,22px)/1.2 var(--display)}.musees small{color:var(--muted);font:500 13px var(--body);margin-left:5px}
+.musees .lab{flex-basis:100%;font:500 12px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.sec{display:grid;gap:8px}.sec .sub{color:var(--muted);margin:0}
+.carhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}
+.arrows button{font:600 18px var(--body);width:42px;height:42px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.arrows button:focus-visible,.track:focus-visible{outline:2px solid var(--tyr);outline-offset:3px}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,300px);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:thin;margin-top:12px}
+.pc{scroll-snap-align:start;display:grid;gap:8px;align-content:start;text-decoration:none;color:inherit}
+.pc img,.pc .ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--rule)}
+.pc .where{font:700 20px/1.2 var(--display);color:var(--tyr)}.pc .where small{display:block;font:500 13px var(--body);color:var(--muted)}
+.pc h3{font:500 15px/1.35 var(--body);margin:0}
+.pc:hover h3{text-decoration:underline}
+.chrono{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px}
+.chrono li{padding:16px 22px 0 0;position:relative;border-top:2px solid var(--sand-l);max-width:none}
+.chrono li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--tyr)}
+.chrono .y{font:700 30px/1 var(--display);color:var(--sand);display:block;margin:6px 0}
+.chrono b{display:block;font:600 17px/1.3 var(--display)}.chrono p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.chrono a{color:inherit}
+.inv-head{display:grid;gap:8px;padding-top:24px;border-top:1px solid var(--rule)}
+.chiffres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.chiffres div{padding:22px 12px 22px 0}.chiffres b{display:block;font:700 clamp(30px,3.4vw,42px)/1 var(--display);color:var(--tyr);font-variant-numeric:tabular-nums}.chiffres span{color:var(--muted);font-size:14px}
+.note{max-width:none}
+.note .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:12px 32px;align-items:start}
+.filters{position:sticky;top:58px;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.hero figure{max-width:440px}.chrono{grid-template-columns:repeat(2,minmax(0,1fr))}.chiffres{grid-template-columns:repeat(3,minmax(0,1fr))}.note .cols{grid-template-columns:1fr}}
+@media (max-width:760px){.filters{position:static}.hero figure img,.hero .ph{aspect-ratio:4/3}}
+@media (max-width:560px){.chrono{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--sand-l);padding-left:18px;margin-left:6px}.chrono li{padding:0 0 22px;border-top:0}.chrono li::before{left:-25px;top:4px}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* Arabe, de droite à gauche */
+body,h1,h2,h3,.site .nom,.chrono b,.chrono .y,.musees span,.pc .where{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
+h1{line-height:1.35}.hero h1 em{font-style:normal}
+.chrono li{padding:16px 0 0 22px}.chrono li::before{left:auto;right:0}
+.btn{margin:0 0 10px 10px}
+.musees small{margin-left:0;margin-right:6px}
+.fr-note{font-size:14px!important;margin:-14px 0 22px!important}
+@media (max-width:560px){.chrono{border-left:0;border-right:2px solid var(--sand-l);padding-left:0;padding-right:18px;margin-left:0;margin-right:6px}.chrono li{padding:0 0 22px}.chrono li::before{left:auto;right:-25px}}
+@media (max-width:760px){.langs{right:auto;left:16px}.site .nom{padding-right:0;padding-left:150px}}
+</style>
+</head><body>
+
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html" aria-current="page">الرئيسية</a><a href="../inventaire.html" lang="fr" title="بالفرنسية">الجرد</a><a href="../histoires.html" title="بالفرنسية">قصص الخروج</a><a href="../textes.html" title="بالفرنسية">القانون</a><a href="../presse.html" title="بالفرنسية">في الإعلام</a><a href="../methode.html" title="بالفرنسية">مصادرنا</a><a href="../contribuer.html" title="بالفرنسية">شارك</a></nav><div class="langs" aria-label="اللغة"><a href="../index.html" lang="fr">FR</a><a href="index.html" aria-current="true" lang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div><h1>روائع من تونس في <em>اللوفر</em> و<em>المتحف البريطاني</em> و<em>متحف المتروبوليتان</em>.</h1>
+    <p>إمبراطورة من قرطاج، وأوراق المصحف الأزرق من القيروان، وفسيفساء حضرموت (سوسة): جرد موثّق بالمصادر للممتلكات الثقافية التي خرجت من تونس، وللطريقة التي خرجت بها.</p><p class="fr-note">البطاقات والقصص المفصّلة متاحة بالفرنسية حاليًا.</p>
+    <a class="btn" href="../inventaire.html">شاهد القطع</a><a class="btn alt" href="../histoires.html">اقرأ القصص</a></div>
+    <figure id="hero"></figure>
+  </section>
+  <div class="musees" id="musees"></div>
+
+  <section class="sec" aria-labelledby="t-chefs">
+    <div class="carhead"><div><h2 id="t-chefs">روائع</h2><p class="sub">بعض أهمّ قطع الجرد، والمتحف الذي يحتفظ بها اليوم.</p></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="القطع السابقة">→</button><button type="button" id="next" aria-label="القطع التالية">←</button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="روائع، تمرير أفقي"></div>
+  </section>
+
+  <section class="sec" aria-labelledby="t-chrono">
+    <h2 id="t-chrono">كيف خرجت</h2><p class="sub">من عهد الإيالة إلى الحماية، ثمّ إلى سوق الفنّ: المراحل الكبرى، وكلّ منها مرويّة وموثّقة في <a href="../histoires.html">قصص الخروج</a>.</p>
+    <ol class="chrono">
+    <li><span class="y">1842</span><b><a href="../histoires.html#dougga">دقّة</a></b><p>القنصل البريطاني يأمر بانتزاع نقش الضريح الليبي البوني، وهو اليوم في المتحف البريطاني.</p></li>
+    <li><span class="y">1857</span><b><a href="../histoires.html#davis">قرطاج، البحرية الملكية</a></b><p>الفسيفساء التي نقّب عنها ناثان ديفيس تُشحن إلى لندن.</p></li>
+    <li><span class="y">1873</span><b><a href="../histoires.html#khaznadar">فيينا</a></b><p>آثار من مجموعة الخزندار تُعرض في المعرض العالمي، ثمّ تُهدى إلى الإمبراطور.</p></li>
+    <li><span class="y">1875</span><b><a href="../histoires.html#magenta">السفينة «ماجنتا»</a></b><p>أكثر من ألفي نصب وتمثال سابينا تغرق في ميناء طولون.</p></li>
+    <li><span class="y">1881</span><b><a href="../histoires.html#utique">الحماية</a></b><p>حفريات أوتيك: أنصاب جُلبت من أماكن أخرى تُقدَّم في اللوفر على أنّها لُقى من الموقع.</p></li>
+    <li><span class="y">1908</span><b><a href="../histoires.html#amour-vendangeur">فسيفساء مقسومة</a></b><p>لوحة «إيروس قاطف العنب» تدخل اللوفر، وبقيّة الأرضية في متحف باردو.</p></li>
+    <li><span class="y">1956</span><b><a href="../textes.html">الاستقلال</a></b><p>تسنّ تونس لاحقًا قوانينها الخاصة لحماية التراث.</p></li>
+    <li><span class="y">2020</span><b><a href="../histoires.html#djellouli">باريس، مزاد علني</a></b><p>تعليق بيع مجموعة الجلولي بعد تدخّل المعهد الوطني للتراث.</p></li>
+    </ol>
+  </section>
+
+  <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">بالأرقام</h2><div class="chiffres" id="stats" aria-live="polite"></div><p class="sub"><a href="../inventaire.html">تصفّح الجرد كاملًا ←</a></p></section>
+  <footer><p>جرد موثّق: كلّ بطاقة تحيل إلى البطاقة الرسمية للمتحف الذي يحتفظ بالقطعة. الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. <a href="../methode.html">مصادرنا</a> · <a href="../contribuer.html">شارك</a>.</p></footer>
+</main>
+<script>
+// Anciens liens index.html#TN-xxxx : renvoyer vers la fiche dans l'inventaire
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const MUSEES=[[/Louvre/,"اللوفر","باريس"],[/British Museum/,"المتحف البريطاني","لندن"],[/Metropolitan/,"متحف المتروبوليتان","نيويورك"],[/Getty/,"متحف غيتي","لوس أنجلس"],[/Kunsthistorisches/,"متحف تاريخ الفن","فيينا"],[/Rijksmuseum van Oudheden/,"المتحف الوطني للآثار","لايدن"],[/Victoria and Albert/,"متحف فيكتوريا وألبرت","لندن"],[/Islamic Art \(Qatar/,"متحف الفن الإسلامي","الدوحة"],[/Penn Museum/,"متحف بن","فيلادلفيا"],[/Uffizi/,"معرض أوفيزي","فلورنسا"]];
+const court=f=>{for(const [re,n,v] of MUSEES) if(re.test(f.institution)) return [n,v]; return [f.institution,(f.ville_pays||"").split(",")[0]]};
+const vignette=f=>f&&f.url_image?`<img src="${esc(f.url_image)}" alt="${esc(f.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'صورة المتحف'}))">`:'<div class="ph">صورة المتحف</div>';
+const PHARES=["TN-0006","TN-0049","TN-0136","TN-0150","TN-0011","TN-0058","TN-0139","TN-0114","TN-0138","TN-0005"];
+function accueil(d){
+  const c=MUSEES.map(([re,n,v])=>[n,v,d.filter(f=>re.test(f.institution)).length]).filter(x=>x[2]);
+  $("musees").innerHTML='<span class="lab">أين هي اليوم</span>'+c.map(([n,v,k])=>`<span>${esc(n)}<small>${esc(v)} · ${k}</small></span>`).join("");
+  const sab=d.find(f=>f.id==="TN-0010");
+  if(sab)$("hero").innerHTML=`<a href="../inventaire.html#TN-0010">${vignette(sab)}</a><figcaption>تمثال الإمبراطورة سابينا، قرطاج، القرن الثاني. ${esc(sab.institution)}. ${esc(sab.licence_image||"")}</figcaption>`;
+  $("track").innerHTML=PHARES.map(i=>d.find(f=>f.id===i)).filter(Boolean).map(f=>{const [n,v]=court(f);return `<a class="pc" href="../inventaire.html#${esc(f.id)}">${vignette(f)}<span class="where">${esc(n)}<small>${esc(v)}</small></span><h3>${esc(f.titre)}</h3></a>`}).join("");
+}
+const tr=$("track"),pas=()=>tr.clientWidth*.8;
+$("prev").onclick=()=>tr.scrollBy({left:pas(),behavior:"smooth"});
+$("next").onclick=()=>tr.scrollBy({left:-pas(),behavior:"smooth"});
+fetch("../fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{accueil(d);
+  const insts=new Set(d.map(r=>r.institution)),pays=new Set(d.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
+  $("stats").innerHTML=`<div><b>${d.length}</b><span>قطعة موصوفة</span></div><div><b>${insts.size}</b><span>مؤسسة</span></div><div><b>${pays.size}</b><span>بلدًا</span></div><div><b>${d.filter(r=>r.valeur_patrimoniale===3).length}</b><span>قطعة ذات قيمة كبرى</span></div><div><b>${d.filter(r=>r.valeur_patrimoniale===2).length}</b><span>قطعة ذات قيمة مهمّة</span></div>`;
+});
+</script>
+</body></html>
