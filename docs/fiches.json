@@ -287,7 +287,9 @@
   "valeur_historique": "Colonne votive à niches avec inscription punique de 5 lignes, publiée au Corpus des inscriptions sémitiques.",
   "periode_sortie": "Avant 1881",
   "url_fiche": "https://www.britishmuseum.org/collection/object/W_1857-1218-37",
-  "id": "TN-0012"
+  "id": "TN-0012",
+  "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Nathan_Davis_Phoenician_Inscriptions_from_Carthage_in_the_British_Museum_%281856-58%29_51.jpg/960px-Nathan_Davis_Phoenician_Inscriptions_from_Carthage_in_the_British_Museum_%281856-58%29_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence_image": "Dessin : Davis 1863, pl. XXVI, n° 73 (domaine public, Wikimedia Commons)"
  },
  {
   "url": "https://www.britishmuseum.org/collection/object/W_1860-1002-14",
@@ -311,7 +313,9 @@
   "valeur_historique": "Stèle votive inscrite du tophet, publiée au CIS et au catalogue du Louvre (2024).",
   "periode_sortie": "Avant 1881",
   "url_fiche": "https://www.britishmuseum.org/collection/object/W_1860-1002-14",
-  "id": "TN-0013"
+  "id": "TN-0013",
+  "url_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Nathan_Davis_Phoenician_Inscriptions_from_Carthage_in_the_British_Museum_%281856-58%29_61.jpg/960px-Nathan_Davis_Phoenician_Inscriptions_from_Carthage_in_the_British_Museum_%281856-58%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence_image": "Dessin : Davis 1863, pl. XXXI, n° 89 (domaine public, Wikimedia Commons)"
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010260380",
@@ -1058,7 +1062,7 @@
   "date_sortie": "1927",
   "mode_sortie": "Don",
   "acteurs": "Collection Sophie Goetschy",
-  "url_image": "",
+  "url_image": "https://collections.louvre.fr/media/cache/medium/0000000021/0000260425/0000411152_OG.JPG",
   "institution": "Musée du Louvre",
   "ville_pays": "Paris, France",
   "valeur_patrimoniale": 1,
@@ -1067,7 +1071,8 @@
   "fiabilite": "A",
   "bibliographie": "Bailey 1980",
   "url_fiche": "https://collections.louvre.fr/ark:/53355/cl010260425",
-  "id": "TN-0044"
+  "id": "TN-0044",
+  "licence_image": "© 1994 Musée du Louvre, Dist. GrandPalaisRmn / Patrick Lebaube"
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010262718",
@@ -1081,7 +1086,7 @@
   "expose": "Réserve",
   "mode_sortie": "Ancien fonds",
   "acteurs": "",
-  "url_image": "",
+  "url_image": "https://collections.louvre.fr/media/cache/medium/0000000021/0000262718/0000412318_OG.JPG",
   "institution": "Musée du Louvre",
   "ville_pays": "Paris, France",
   "valeur_patrimoniale": 1,
@@ -1090,7 +1095,8 @@
   "fiabilite": "A",
   "bibliographie": "",
   "url_fiche": "https://collections.louvre.fr/ark:/53355/cl010262718",
-  "id": "TN-0045"
+  "id": "TN-0045",
+  "licence_image": "© 1977 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville"
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010358205",

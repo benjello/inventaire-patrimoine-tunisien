@@ -1,0 +1,4 @@
+# Copies locales des notices et images des musées : non publiées (droits des institutions)
+pages/
+images/
+*.partial.csv
