@@ -30,3 +30,22 @@ Une ligne par tentative : ce qui a été essayé, le résultat et la décision. 
 | 2026-11-27 | JORT local (PDFs-legislation-tunisie) | Recherche des textes patrimoniaux et des ratifications | Textes trouvés (loi 94-35, décret-loi 2011-43, ratifications) ; adhésion à UNIDROIT 1995 non trouvée | Page « Textes juridiques » |
 | 2026-11-27 | JORT 1940-1943 (édition arabe) | OCR tesseract ara+fra des sommaires (`scripts/ocr_jort.sh`) | En cours ; premiers textes visant les Juifs repérés | Suite dans `data/brut/jort_1940_1943_juifs.csv` |
 | 2026-11-27 | gh repo create | Création du dépôt public | Refusée deux fois par les permissions, puis créée sur demande explicite | Fait |
+
+### Tentatives depuis l'environnement en ligne (lecture de pages par agent, recherche web)
+
+| Date | Cible | Méthode | Résultat | Décision |
+|---|---|---|---|---|
+| 2026-11-27 | collections.louvre.fr (recherche) | Recherche par mots-clés | HTTP 429 puis vérification anti-robot | Arrêté, non contourné ; notices lues une à une |
+| 2026-11-27 | britishmuseum.org (notices, page Gouvernance) | Lecture de page | Erreur client (Cloudflare) ; 4 notices lues au début, puis blocage | Arrêté ; demande FOI préparée |
+| 2026-11-27 | web.archive.org (robots.txt du BM, 2025) | Lecture de la capture | « SITE_BLOCKED » | Arrêté |
+| 2026-11-27 | gallica.bnf.fr | Lecture de page | HTTP 403 | Arrêté |
+| 2026-11-27 | rmo.nl (Leyde) | Lecture des notices | Erreurs | Sources secondaires (Europeana, publications) |
+| 2026-11-27 | catalogo.beniculturali.it, catalogue du Vatican | Lecture des notices | Erreurs | Sources secondaires |
+| 2026-11-27 | KHM objektdb, Smithsonian (recherche), MFA Boston (recherche) | robots.txt | Chemins interdits | Notices individuelles seulement, quand autorisées (khm.at/kunstwerke) |
+| 2026-11-27 | Persée, HAL, OpenEdition, Heidelberg | Lecture d'articles | Anti-robot (Anubis) ou robots.txt | Non lus ; listés comme pistes dans `data/brut/histoires_dossiers.md` |
+| 2026-11-27 | Gazette Drouot, Millon, LiveAuctioneers | Lecture de page | Anti-robot | Arrêté |
+| 2026-11-27 | christies.com | Lecture de page | Refus des agents d'IA | Exclu, y compris les copies archivées |
+| 2026-11-27 | Moumni (*Muqarnas* 2020-2021) | Texte intégral | Payant | Résumés seulement |
+| 2026-11-27 | Le Meaux 2024 (PDF intégral) | Téléchargement | Erreur | Édition en ligne chapitre par chapitre, accessible |
+| 2026-11-27 | ico.org.uk, legislation.gov.uk, service-public.gouv.fr, culture.gouv.fr, louvre.fr (contacts, archives) | Lecture de page | Accessibles | Procédures FOI et CRPA documentées ; adresses relevées |
+| 2026-11-27 | Hespéris-Tamuda, BMCR, RMG, National Archives (catalogue), KHM (notices), MAK, Met, Getty, IFAO, MAVCOR | Lecture de page | Accessibles | Sources des histoires (`docs/histoires.html`) |
