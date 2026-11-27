@@ -4,7 +4,7 @@
 
 ## Démarches auprès des institutions
 
-Les lettres complètes et les procédures (délais, recours) sont dans le document de travail du projet.
+Les lettres complètes et les procédures (délais, recours) sont dans `prive/courriers.md` (non publié).
 
 - [ ] **British Museum, demande FOI** (Freedom of Information Act 2000). Liste des objets de provenance tunisienne, dossiers d'acquisition de l'inscription de Dougga (1852,0305.1-2), du Trésor de Carthage (legs Franks 1897) et du matériel Davis (1857-1860), correspondance sur les restitutions depuis 2000.
   - Envoi : formulaire https://www.britishmuseum.org/contact, objet « Freedom of Information request » (vérifier si https://www.britishmuseum.org/governance donne une adresse FOI dédiée), ou courrier à Great Russell Street, London WC1B 3DG. Option publique : WhatDoTheyKnow.
@@ -22,12 +22,17 @@ Les lettres complètes et les procédures (délais, recours) sont dans le docume
 ## Collecte
 
 - [ ] Fusionner les sources secondaires pour les musées bloquants (`data/brut/secondaires_lot1.json`) après dédoublonnage.
-- [x] Relevé Wayback du British Museum : abandonné. Le robots.txt actuel du musée interdit nommément les agents d'Anthropic ; rien d'extrait n'est versé au dépôt.
+- [x] Relevé Wayback du British Museum : abandonné. Le robots.txt actuel du British Museum interdit nommément les agents d'Anthropic (ClaudeBot, anthropic-ai, Claude-Web : `Disallow: /`, capture du 15 novembre 2026). Rien d'extrait n'est versé au dépôt.
+- [ ] British Museum : passer par le relevé manuel (pages enregistrées par le porteur du projet) et par la demande FOI.
 - [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's et British Museum exclus (leur robots.txt actuel refuse explicitement les agents IA) ; vérifier le robots.txt actuel de tout autre site avant usage ; double référence (URL d'origine et capture datée).
 - [ ] Relevé manuel : pages des sites bloquants (British Museum, Drouot, Millon) enregistrées à la main par le porteur du projet, puis dépouillées.
 - [ ] Ajouter à l'inventaire l'inscription de Dougga (BM 1852,0305.1-2), le Trésor de Carthage (BM, partie au Louvre) et le Tarif de Marseille.
 - [ ] Dédoublonner : fiches islamiques du Louvre contre les lots Louvre précédents ; stèles H1-H4 de Leyde contre les stèles CIS. Séparer les fiches de lot (lot Venturini, reliefs de Florence).
-- [ ] Résultat de l'OCR du JORT 1940-1943 (biens des Juifs de Tunisie) : `data/brut/jort_1940_1943_juifs.csv`.
+- [ ] OCR du JORT 1940-1943 (textes visant les Juifs de Tunisie) : en cours. Édition arabe seulement (OCR tesseract `ara`), sommaires d'abord puis numéros concernés ; premiers résultats : statut des Juifs (JORT 1940, n° 145), mesures de 1941. Sortie : `data/brut/jort_1940_1943_juifs.csv`, chaque ligne à vérifier sur le scan.
+- [ ] Louvre, Arts de l'Islam : la page de recherche de collections.louvre.fr affiche une vérification anti-robot (non contournée). Relevé possible seulement à partir de numéros d'ark connus.
+- [ ] Wayback : relancer l'archivage des deux pages Commons des planches Davis (échec HTTP 520). Les pages archive.org ne s'archivent pas (HTTP 523), c'est normal.
+- [ ] Marché de l'art : élargir l'échantillon (13 lots) ; sites bloqués non contournés : Gazette Drouot, drouot.com, Millon (Cloudflare), LiveAuctioneers (Incapsula) ; Christie's exclu ; recherche interdite par robots.txt chez Invaluable et Pierre Bergé.
+- [ ] CIS I : retrouver en ligne le fascicule 1 des planches du tome II (Tab. I à XVIII) pour relier les 251 stèles du Louvre à l'image de leur planche ; Gallica refuse les requêtes automatiques.
 
 ## Histoires
 

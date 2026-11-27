@@ -31,8 +31,8 @@ Relevé du 27 novembre 2026. Chaque point renvoie à sa source. Quand les source
 
 ## Attention : deux Khaznadar
 
-- Mohammed Khaznadar (1810-1889), autre dignitaire, a mené une politique archéologique à Carthage dans les années 1860. Une statue de Bacchus de Vienne est rattachée à sa collection (R. Moumni, *Muqarnas*, 2020, cité sur Wikimedia Commons). Source : [Wikipedia](https://en.wikipedia.org/wiki/Mohammed_Khaznadar).
-- Mohammed Khaznadar a constitué une collection d'antiquités et a été le premier à proposer un musée (futur Bardo) dans les années 1860, selon R. Moumni, « Archaeology and Cultural Policy in Ottoman Tunisia », [partie I (1865-1870), *Muqarnas* 37, 2020](https://brill.com/view/journals/muqj/37/1/article-p265_10.xml) et partie II (1871-1899), *Muqarnas* 38, 2021.
+- Muhammad Khaznadar (1840-1929), fils de Mustapha, a mené une politique archéologique à Carthage dans les années 1860. Une statue de Bacchus de Vienne est rattachée à sa collection (R. Moumni, *Muqarnas*, 2020, cité sur Wikimedia Commons). Source : [Wikipedia](https://en.wikipedia.org/wiki/Muhammad_Khaznadar). Ne pas le confondre avec Mohammed Khaznadar (1810-1889), autre dignitaire.
+- Muhammad Khaznadar a constitué une collection d'antiquités et a été le premier à proposer un musée (futur Bardo) dans les années 1860, selon R. Moumni, « Archaeology and Cultural Policy in Ottoman Tunisia », [partie I (1865-1870), *Muqarnas* 37, 2020](https://brill.com/view/journals/muqj/37/1/article-p265_10.xml) et partie II (1871-1899), *Muqarnas* 38, 2021.
 - La mention « Khaznadar von Tunis » des fiches de Vienne ne précise pas lequel des deux. Les sources consultées ne disent pas comment la statue de Bacchus est arrivée à Vienne. Avant d'attribuer les dons de 1874 à Mustapha, il faut lire l'article de Moumni (non consulté : accès payant).
 
 ## Autres histoires : ce qui est établi et ce qui ne l'est pas
