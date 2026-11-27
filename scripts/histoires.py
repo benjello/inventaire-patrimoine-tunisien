@@ -7,7 +7,7 @@ ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class=
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'
-head=head.replace('<title>Le droit · Patrimoine tunisien à l'étranger</title>',"<title>Récits de départ · Patrimoine tunisien à l'étranger</title>")
+head=head.replace("<title>Le droit · Patrimoine tunisien à l'étranger</title>","<title>Récits de départ · Patrimoine tunisien à l'étranger</title>")
 css='''<style>
 .stories{display:grid;gap:20px}
 .story{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--tyr);border-radius:6px;padding:18px;display:grid;gap:10px;min-width:0}
