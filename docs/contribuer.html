@@ -86,6 +86,21 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .mission .in{padding:0 14px 14px;display:grid;gap:8px}
 .mission ol,.mission ul{margin:0;padding-left:20px;display:grid;gap:3px;font-size:14.5px}
 .mission p{margin:0;font-size:14.5px}
+.form-box{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 40px;align-items:start}
+.form-box .sub{color:var(--muted);margin:8px 0 0}
+.form-off{background:var(--tyr-soft);border-radius:8px;padding:10px 14px;font-size:14.5px}
+#form{display:grid;gap:14px}#form[hidden]{display:none}
+#form label{display:grid;gap:4px;font-weight:500;font-size:14.5px}
+#form small{font-weight:400;color:var(--muted)}
+#form input:not([type=radio]):not([type=checkbox]),#form textarea,#form select{font:inherit;font-weight:400;padding:9px 11px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+#form input:focus-visible,#form textarea:focus-visible,#form select:focus-visible{outline:2px solid var(--tyr);outline-offset:1px}
+.types{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px}.types legend{font-weight:500;font-size:14.5px;margin-bottom:6px;padding:0}
+#form .types label,#form label.ok{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+.photo-only{display:none;gap:14px}#form.is-photo .photo-only{display:grid}
+.hp{position:absolute;left:-9999px}
+#form .btn{font-size:15px;padding:10px 20px;border:0;cursor:pointer}
+#form-msg{margin:0;font-size:14.5px}
+@media (max-width:860px){.form-box{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -97,6 +112,31 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <h1>Contribuer à l'inventaire</h1>
 <p class="lede">Il manque une photo à certaines fiches, et beaucoup ne disent pas encore comment l'objet a quitté la Tunisie. Si vous avez vu l'un de ces objets, si vous connaissez une archive, un article ou une ancienne photographie, votre aide compte. Chaque contribution est vérifiée avant d'entrer dans l'inventaire, et sa source est citée.</p>
 </header>
+
+<section id="formulaire" class="form-box" aria-labelledby="t-form">
+<div><h2 id="t-form">Envoyer sans compte</h2>
+<p class="sub">Remplissez ce formulaire : votre envoi devient un ticket public sur le dépôt du projet, où chacun peut suivre ce qui en est fait. Aucune adresse électronique n'est demandée.</p>
+<p class="form-off" id="form-off">Ce formulaire sera ouvert très prochainement. En attendant, les boutons ci-dessous passent par GitHub (compte gratuit).</p></div>
+<form id="form" hidden>
+<fieldset class="types"><legend>Vous envoyez</legend>
+<label><input type="radio" name="type" value="renseignement" checked> Un renseignement</label>
+<label><input type="radio" name="type" value="photo"> Une photo</label>
+<label><input type="radio" name="type" value="page"> Une page que le projet ne peut pas lire</label></fieldset>
+<label>Fiche concernée <small>(facultatif, ex. TN-0010)</small><input name="fiche" pattern="TN-[0-9]{4}" placeholder="TN-0000" autocomplete="off"></label>
+<label>Votre message<textarea name="message" rows="5" required minlength="10" placeholder="Ce que vous savez, ce que vous avez vu, l'erreur à corriger…"></textarea></label>
+<label>Source <small>(livre et page, article, archive, lien)</small><input name="source" placeholder="Auteur, titre, année, page, ou une adresse web"></label>
+<div class="photo-only">
+<label>Photo <small>(JPEG, PNG ou WebP, 6 Mo au plus ; ou un lien Wikimedia Commons dans « Source »)</small><input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label>
+<label>Licence<select name="licence"><option value="">Choisir</option><option>CC BY-SA 4.0</option><option>CC BY 4.0</option><option>CC0 (domaine public)</option><option>Photo ancienne du domaine public</option></select></label>
+<label>Crédit à afficher <small>(facultatif, public : un pseudonyme suffit)</small><input name="credit" maxlength="120"></label>
+</div>
+<label class="hp" aria-hidden="true">Site web<input name="site_web" tabindex="-1" autocomplete="off"></label>
+<label class="ok"><input type="checkbox" required> J'ai compris que mon envoi sera public, et je n'y mets pas de données personnelles (les miennes ou celles d'autrui).</label>
+<div id="ts"></div>
+<button class="btn" type="submit">Envoyer</button>
+<p id="form-msg" role="status"></p>
+</form>
+</section>
 
 <section class="ways">
 <article class="way"><h3>Un renseignement</h3>
@@ -112,9 +152,9 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <a class="btn" href="#" data-tpl="photo">Proposer une photo</a></article>
 <article class="way"><h3>Une page que nous ne pouvons pas lire</h3>
 <p>Certains sites refusent la lecture automatique (British Museum, Drouot, Millon). Si vous consultez une de leurs notices ou un de leurs lots, enregistrez la page (Ctrl+S ou « Imprimer en PDF ») et joignez-la à un renseignement, avec son adresse.</p>
-<a class="btn" href="#" data-tpl="renseignement">Envoyer une page</a></article>
+<a class="btn" href="#" data-tpl="page">Envoyer une page</a></article>
 <article class="way"><h3>Comment ça marche</h3>
-<p>Les contributions passent par les tickets du dépôt GitHub du projet, publics et horodatés : chacun peut voir ce qui a été proposé et ce qui en a été fait. Il faut un compte GitHub, gratuit.</p>
+<p>Chaque contribution devient un ticket public et horodaté du dépôt GitHub du projet : chacun peut voir ce qui a été proposé et ce qui en a été fait. Vous pouvez l'envoyer avec le formulaire, sans compte, ou directement sur GitHub si vous en avez un.</p>
 <p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p></article>
 </section>
 
@@ -137,10 +177,30 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 </section>
 <footer><p>Les images des musées leur appartiennent ; l'inventaire n'affiche que des liens vers leurs pages ou des fichiers sous licence libre.</p></footer>
 </main>
+<script src="config.js"></script>
+<script>
+const C=window.CONFIG||{},ACTIF=!!(C.relais&&C.turnstile);
+const fm=document.getElementById("form");
+if(ACTIF){
+  fm.hidden=false;document.getElementById("form-off").hidden=true;
+  const s=document.createElement("script");s.src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=tsPret";s.async=true;document.head.appendChild(s);
+  window.tsPret=()=>turnstile.render("#ts",{sitekey:C.turnstile,language:"fr"});
+  const maj=()=>fm.classList.toggle("is-photo",fm.type.value==="photo");
+  fm.addEventListener("change",maj);
+  const pre=()=>{const q=new URLSearchParams(location.search);if(q.get("type"))fm.type.value=q.get("type");if(q.get("fiche"))fm.fiche.value=q.get("fiche");maj()};pre();
+  fm.addEventListener("submit",async e=>{e.preventDefault();const msg=document.getElementById("form-msg"),b=fm.querySelector("button");
+    b.disabled=true;msg.textContent="Envoi en cours…";
+    try{const r=await fetch(C.relais,{method:"POST",body:new FormData(fm)});const j=await r.json();
+      if(j.ok){fm.reset();maj();msg.innerHTML=j.url?`Merci ! Votre envoi est en ligne : <a href="${j.url}" rel="noopener">ticket n° ${j.numero}</a>.`:"Merci !"}
+      else msg.textContent="Envoi refusé : "+(j.erreur||"erreur inconnue")+".";
+    }catch{msg.textContent="L'envoi n'a pas abouti. Réessayez dans un moment."}
+    b.disabled=false;if(window.turnstile)turnstile.reset("#ts")});
+}
+</script>
 <script>
 const REPO="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const link=(tpl,r)=>REPO+"?"+new URLSearchParams(Object.assign({template:tpl+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{})).toString();
+const link=(tpl,r)=>ACTIF?"?"+new URLSearchParams(Object.assign({type:tpl},r?{fiche:r.id}:{})).toString()+"#formulaire":REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{})).toString();
 document.querySelectorAll("[data-tpl]").forEach(a=>a.href=link(a.dataset.tpl));
 const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&!r.mode_sortie, acteurs:r=>!r.acteurs};
 const LABEL={img:"photo",sortie:"renseignement",acteurs:"renseignement"};
