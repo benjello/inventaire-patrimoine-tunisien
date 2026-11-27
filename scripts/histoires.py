@@ -31,7 +31,8 @@ L='https://collections.louvre.fr/media/cache/medium/0000000021/'
 def A(u,t): return '<a href="%s" rel="noopener">%s</a>'%(u,t)
 LM=A('https://livres.louvre.fr/steles-puniques-carthage/essai/2/','Le Meaux, <i>Les stèles puniques de Carthage</i>, Louvre éditions, 2024')
 stories=[
-dict(id='dougga',fiches=['TN-0191'],tag='Monument détruit',k='Dougga, 1842 · British Museum, Londres',t="L'inscription arrachée au mausolée de Dougga",
+dict(id='dougga',fiches=['TN-0191'],
+ img="'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Dougga_Libyan-Punic_inscription_in_Gesenius%27s_1837_Scripturae_Linguaeque_Phoeniciae_Monumenta.jpg/960px-Dougga_Libyan-Punic_inscription_in_Gesenius%27s_1837_Scripturae_Linguaeque_Phoeniciae_Monumenta.jpg'|Relevé de l'inscription encore en place, publié par W. Gesenius en 1837, cinq ans avant son enlèvement (domaine public, Wikimedia Commons)|Relevé de l'inscription bilingue de Dougga",tag='Monument détruit',k='Dougga, 1842 · British Museum, Londres',t="L'inscription arrachée au mausolée de Dougga",
  e=["Le mausolée libyco-punique de Dougga portait une inscription bilingue, en punique et en libyque, qui a servi au déchiffrement de l'écriture libyque.",
     "En 1842, le consul général britannique Thomas Reade fait enlever le bloc inscrit par son agent Honegger. Le bloc est scié en deux pour être transporté, puis rejoint la collection personnelle de Reade à La Marsa. Le monument est laissé en ruine ; Louis Poinssot le reconstruit en 1908-1910 avec les blocs restés sur place.",
     "Les deux morceaux sont au British Museum depuis 1852 (n° 1852,0305.1-2). La collection Reade a été vendue en 1852, après la mort du consul."],
