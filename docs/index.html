@@ -1,0 +1,138 @@
+<title>Biens tunisiens dispersés</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+
+<div class="wrap">
+  <section>
+    <h1>Biens culturels tunisiens dispersés à l'étranger</h1>
+    <p class="lede"><a href="methode.html">Méthode de collecte</a> · Inventaire en cours, mis à jour à chaque lot de recherche. Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante.</p>
+  </section>
+
+  <div class="stats" id="stats" aria-live="polite"></div>
+
+  <div class="note"><strong>Repère pour la suite :</strong> le Louvre a publié en 2024 un catalogue de 1 383 stèles puniques de Carthage, sorties pour l'essentiel en 1874-1875 (mission Pricot de Sainte-Marie) et 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros (catalogue, inventaire Louvre, Corpus des inscriptions sémitiques, mission d'origine) sont désormais relevés dans le tableur du projet ; les fiches ci-dessous en détaillent un échantillon.
+    <table class="lot"><thead><tr><th>Provenance</th><th>Sortie</th><th>Stèles</th></tr></thead><tbody>
+    <tr><td>Mission Pricot de Sainte-Marie</td><td>1874-1875</td><td>817</td></tr>
+    <tr><td>Mission Reinach et Babelon</td><td>1883-1884</td><td>274</td></tr>
+    <tr><td>L'une ou l'autre (incertain)</td><td>1874-1884</td><td>150</td></tr>
+    <tr><td>Comte d'Hérisson</td><td>entrée 1882</td><td>78</td></tr>
+    <tr><td>Commandant Marchant</td><td>entrée 1888-1891</td><td>38</td></tr>
+    <tr><td>Palais de la Manouba</td><td>non précisée</td><td>12</td></tr>
+    <tr><td>Héron de Villefosse</td><td>don 1874</td><td>9</td></tr>
+    <tr><td>Autres collections</td><td>diverses</td><td>5</td></tr>
+    </tbody></table>
+    <p style="margin:8px 0 0">Une partie des stèles de Pricot de Sainte-Marie a sombré avec le cuirassé <em>Magenta</em> en rade de Toulon en octobre 1875 ; environ 700 seraient encore sous l'eau. Source : <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener">H. Le Meaux (dir.), Les stèles puniques de Carthage au musée du Louvre, 2024</a>.</p></div>
+
+  <div class="filters">
+    <label for="fv">Valeur<select id="fv"><option value="">Toutes</option><option value="3">Majeure</option><option value="2">Importante</option><option value="1">Courante</option></select></label>
+    <label for="fi">Institution<select id="fi"><option value="">Toutes</option></select></label>
+    <label for="fp">Sortie de Tunisie<select id="fp"><option value="">Toutes périodes</option></select></label>
+    <label for="ft">Type<select id="ft"><option value="">Tous</option></select></label>
+  </div>
+
+  <div id="list" style="display:grid;gap:32px"><p class="empty">Chargement des fiches…</p></div>
+
+  <footer>
+    <p><strong>Valeur patrimoniale.</strong> Évaluation provisoire faite à partir des notices : rareté, taille et état, importance des inscriptions, nombre de publications et d'expositions, intégrité d'un ensemble dispersé. Elle sera revue avec des spécialistes.</p>
+    <p><strong>Images.</strong> Les images appartiennent aux musées (droits réservés pour la plupart) ; les vignettes sont affichées directement depuis le site du musée, sans copie, avec leur crédit.</p>
+    <p><strong>Données.</strong> Télécharger : <a href="data/fiches.csv">fiches.csv</a> · <a href="data/louvre_steles_carthage.csv">stèles de Carthage au Louvre (1 383 lignes)</a> · <a href="fiches.json">fiches.json</a>.</p>
+    <p><strong>Niveau de preuve.</strong> A : origine et mode de sortie attestés par la notice du musée. B : origine attestée, sortie déduite. C : origine probable.</p>
+  </footer>
+</div>
+
+<script>
+const TIERS={3:["Valeur majeure","pièces rares, monumentales ou de référence"],2:["Valeur importante","pièces inscrites, publiées ou exposées"],1:["Valeur courante","témoins d'une série"]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA=[];
+function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
+function card(r){
+  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"non précisée";
+  const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">Voir l'image</a>`:"";
+  const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image : '+r.institution))}</figcaption></figure>`:"";
+  return `<article class="card${r.url_image?' has-img':''}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
+    <div class="top"><h3>${esc(r.titre)}</h3><span class="id">${esc(r.id)} <span class="chip">preuve ${esc(r.fiabilite)}</span></span></div>
+    <div class="meta">${esc([r.type,r.epoque,r.datation].filter(Boolean).join(" · "))}${r.description?" — "+esc(r.description):""}</div>
+    <p class="why">${esc(r.valeur_historique)}</p>
+    <dl class="route">
+      <dt>Origine</dt><dd>${esc(r.site_origine)}</dd>
+      <dt>Aujourd'hui</dt><dd>${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
+      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
+      ${r.acteurs?`<dt>Acteurs</dt><dd>${esc(r.acteurs)}</dd>`:""}
+      ${r.historique?`<dt>Historique</dt><dd>${esc(r.historique)}</dd>`:""}
+      ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
+      ${r.bibliographie?`<dt>Ouvrages</dt><dd>${esc(r.bibliographie)}</dd>`:""}
+    </dl>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}</div>
+  </div></article>`;
+}
+function render(){
+  const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};
+  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t));
+  const insts=new Set(DATA.map(r=>r.institution));
+  $("stats").innerHTML=`<div class="stat"><b>${DATA.length}</b><span>fiches</span></div>`+[3,2,1].map(v=>`<div class="stat"><b>${DATA.filter(r=>r.valeur_patrimoniale===v).length}</b><span>${TIERS[v][0].replace("Valeur ","valeur ")}</span></div>`).join("")+`<div class="stat"><b>${insts.size}</b><span>institutions</span></div>`;
+  if(!rows.length){$("list").innerHTML='<p class="empty">Aucune fiche ne correspond à ces filtres.</p>';return}
+  $("list").innerHTML=[3,2,1].map(v=>{const g=rows.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";
+    return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${g.length} fiche${g.length>1?"s":""} · ${TIERS[v][1]}</small></header>${g.map(card).join("")}</section>`}).join("");
+}
+fetch("fiches.json").then(r=>r.json()).then(d=>{DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
+  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));render()})
+ .catch(()=>{$("list").innerHTML='<p class="empty">Les fiches n\'ont pas pu être chargées. Rechargez la page.</p>'});
+</script>
