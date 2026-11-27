@@ -6,7 +6,7 @@ Tous les scripts passent par `commun.py` : User-Agent générique, une requête 
 |---|---|
 | `verifier_acces.py URL...` | Teste l'accès à des sites et ajoute le résultat à `JOURNAL.md` |
 | `louvre_notice.py ark...` | Lit des notices du Louvre par identifiant ark, sortie au format des fiches |
-| `commons.py "requête"` | Cherche sur Wikimedia Commons, avec licence et auteur |
+| `commons_pages.py fichier|categorie …` | Lit les pages de fichiers et de catégories de Wikimedia Commons (licence, auteur, vignette) ; remplace `commons.py` (API interdite par robots.txt) |
 | `wayback.py urls.txt sortie.tsv` | Demande l'archivage sur la Wayback Machine (une demande / 10 s) |
 | `ocr_jort.sh liste.txt sortie/` | OCR des fascicules anciens du JORT (arabe), avec cache |
 | `jort_cherche.py dossier "motif"` | Cherche des mots-clés dans l'OCR du JORT |
