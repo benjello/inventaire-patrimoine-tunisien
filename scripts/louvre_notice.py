@@ -20,7 +20,8 @@ for ark in sys.argv[1:]:
     fiches.append({
         "url": url, "titre": d.get("title", ""), "num_inventaire": " ; ".join(o.get("value", "") for o in d.get("objectNumber", [])),
         "datation": d.get("displayDateCreated", ""), "description": d.get("description", ""),
-        "site_origine": d.get("placeOfDiscovery", ""), "institution": "Musée du Louvre",
+        "site_origine": d.get("placeOfDiscovery", "") or d.get("provenance", ""),
+        "provenance": d.get("provenance", ""), "lieu_creation": d.get("placeOfCreation", ""), "institution": "Musée du Louvre",
         "departement": d.get("collection", ""), "expose": d.get("currentLocation", ""),
         "mode_sortie": acq.get("mode", ""), "date_sortie": " ".join(x.get("value", "") for x in acq.get("dates", [])),
         "url_image": img.get("urlImage", ""), "licence_image": img.get("copyright", ""),
