@@ -3,7 +3,7 @@ Le texte des histoires est dans la liste stories plus bas : modifier ici, puis r
 Règle : « e » = établi (source citée), « d » = discuté, « h » = hypothèse. Le dossier complet est data/brut/histoires_dossiers.md."""
 import os; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NAV=[("index.html","Accueil"),("inventaire.html","Inventaire"),("histoires.html","Récits de départ"),("textes.html","Le droit"),("presse.html","On en parle"),("methode.html","Nos sources"),("contribuer.html","Participer")]
-ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><a href="ar/index.html" lang="ar" hreflang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
+ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><a href="ar/histoires.html" lang="ar" hreflang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'
@@ -180,3 +180,48 @@ for s in stories:
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
 out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées. Pour signaler une erreur, <a href="contribuer.html">écrivez-nous</a> en indiquant l\'histoire et la source.</p></footer>\n</main></body></html>\n')
 open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))
+
+# ---- Version arabe : docs/ar/histoires.html, texte dans data/histoires_ar.json (sources et titres d'objets en français)
+AR={x['id']:x for x in json.load(open('data/histoires_ar.json',encoding='utf-8'))}
+manque=[s['id'] for s in stories if s['id'] not in AR]
+if manque: raise SystemExit('Traduction arabe manquante : '+', '.join(manque))
+NAV_AR=[("index.html","الرئيسية",''),("../inventaire.html","الجرد",'fr'),("histoires.html","قصص الخروج",''),("../textes.html","القانون",'fr'),("../presse.html","في الإعلام",'fr'),("../methode.html","مصادرنا",'fr'),("../contribuer.html","شارك",'fr')]
+ENTETE_AR=('<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب">'
+ +''.join('<a href="%s"%s%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',' title="بالفرنسية"' if f else '',n) for h,n,f in NAV_AR)
+ +'</nav><div class="langs" aria-label="اللغة"><a href="../histoires.html" lang="fr" hreflang="fr">FR</a><a href="histoires.html" aria-current="true" lang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n')
+hd=head.replace('<html lang="fr">','<html lang="ar" dir="rtl">').replace('family=Spectral','family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral')
+hd=hd.replace("<title>Récits de départ · Patrimoine tunisien à l'étranger</title>",'<title>قصص الخروج · التراث التونسي في الخارج</title>')
+assert 'dir="rtl"' in hd and 'Noto+Naskh' in hd and 'قصص الخروج' in hd
+css_ar=css.replace('border-left:4px solid var(--tyr)','border-right:4px solid var(--tyr)')
+rtl='''<style>
+body,h1,h2,h3,h4,.site .nom,.story .kicker,.tag,.sommaire b{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
+h1{line-height:1.35}main .story h4,main .story .kicker{text-transform:none;letter-spacing:0;font-size:14px;font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
+.story ul,.pr{padding-left:0;padding-right:20px}
+.sommaire{border-left:0;border-right:2px solid var(--rule);padding-left:0;padding-right:14px}
+[lang="fr"]{font-family:var(--body)}
+@media (max-width:760px){.langs{right:auto;left:16px}.site .nom{padding-right:0;padding-left:150px}}
+</style>'''
+def fr(x,tag='span'): return '<%s lang="fr" dir="ltr">%s</%s>'%(tag,x,tag)
+def objet_ar(fid):
+    return objet(fid).replace('href="inventaire.html','href="../inventaire.html').replace('<span><b>','<span lang="fr" dir="ltr"><b>',1)
+o=[hd,css_ar,'<link rel="stylesheet" href="../site.css">\n'+rtl+'\n</head>\n<body>\n'+ENTETE_AR+'<main class="wrap">\n<header>\n<h1>قصص الخروج</h1>\n<p class="lede">إحدى عشرة قطعة أو مجموعة والطريقة التي غادرت بها تونس (معلم هُدم، سفينة غرقت، مصادر منشأ غير دقيقة، أعمال قُسمت إلى نصفين)، وقصّتان من فترة 1940-1943. كلّ قصة تفصل بين الثابت وما لا يزال محلّ نقاش، وتحيل إلى مصادرها.</p>\n<p class="levels"><span><b>ثابت</b>: يشهد عليه مصدر مذكور</span><span><b>محلّ نقاش</b>: مصادر متعارضة</span><span><b>فرضية</b>: تحتاج إلى تحقّق</span></p>\n<p class="levels">المصادر وعناوين القطع وأسماء المقالات بالفرنسية، كما وردت في أصلها.</p>\n</header>\n'
+ +'<div class="avec-sommaire"><nav class="sommaire" aria-label="الفهرس"><b>القصص</b><ol>'+''.join('<li><a href="#%s">%s</a></li>'%(s['id'],AR[s['id']]['t']) for s in stories)+'</ol></nav><section class="stories">']
+for s in stories:
+    a=AR[s['id']]; im=''
+    if 'img' in s:
+        u,cap,alt=s['img'].split('|'); im=img(eval(u),fr(cap),alt).replace('<figure>','<figure lang="fr">',1)
+    o.append('<article class="story%s" id="%s">%s'%(' has-img' if im else '',s['id'],im))
+    o.append('<div class="kicker"><span class="tag">%s</span> %s</div><h3>%s</h3>'%(a['tag'],a['k'],a['t']))
+    o.append('<div><h4>ثابت</h4>'+''.join('<p>%s</p>'%p for p in a['e'])+'</div>')
+    if a['d']: o.append('<div><h4>محلّ نقاش</h4><ul>'+''.join('<li>%s</li>'%x for x in a['d'])+'</ul></div>')
+    if a['h']: o.append('<div><h4>فرضية</h4><ul>'+''.join('<li>%s</li>'%x for x in a['h'])+'</ul></div>')
+    links=''
+    if s['fiches']: links+='<div class="objs"><h4>في الجرد</h4><div class="objl">'+''.join(objet_ar(f) for f in s['fiches'])+'</div></div>'
+    if s['presse']: links+='<div class="objs"><h4>في الإعلام</h4><ul class="pr">'+''.join('<li lang="fr" dir="ltr"><a href="../presse.html#%s">%s</a> <small>%s, %s</small></li>'%(p['id'],_h.escape(p['titre']),_h.escape(p['media']),p['date'][:4]) for p in s['presse'])+'</ul></div>'
+    texte=' '.join([s['k'],s['t']]+s['e']+s['d']+s['h'])
+    w=[x for x in WIKI if _re.search(x['motif'],texte,_re.I)][:8]
+    if w: links+='<p class="src">للتعمّق، على ويكيبيديا: '+' · '.join('<a href="%s" target="_blank" rel="noopener" lang="%s">%s</a>'%(x['url'],x['langue'],_h.escape(x['terme'])) for x in w)+'</p>'
+    o.append('<p class="src">المصادر: %s</p>%s<p class="counter">%s</p></article>'%(fr(s['s']),links,a['c']))
+o.append('</section></div>\n<footer><p>الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. تلخّص القصص المصادر المذكورة. للإبلاغ عن خطأ، <a href="../contribuer.html">راسلونا</a> مع ذكر القصة والمصدر.</p></footer>\n</main></body></html>\n')
+os.makedirs('docs/ar',exist_ok=True)
+open('docs/ar/histoires.html','w',encoding='utf-8').write('\n'.join(o))
