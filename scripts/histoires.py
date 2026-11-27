@@ -40,7 +40,7 @@ dict(id='dougga',fiches=['TN-0191'],tag='Monument détruit',k='Dougga, 1842 · B
  h=["Aucune source ouverte ne mentionne une autorisation du bey pour la dépose."],
  s=A('https://www.hesperis-tamuda.com/Downloads/2022/fascicule-2/11.pdf','D. Casajus, <i>Hespéris-Tamuda</i> LVII-2, 2022')+' · '+A('https://www.hesperis-tamuda.com/Downloads/2022/fascicule-2/12.pdf','H. Drissi, <i>Hespéris-Tamuda</i> LVII-2, 2022')+' · '+A('https://en.wikipedia.org/wiki/Libyco-Punic_Mausoleum_of_Dougga','Mausolée de Dougga (Wikipedia)'),
  c="Argument possible : un fragment arraché à un monument qui existe encore, sur un site inscrit au patrimoine mondial. Le British Museum Act de 1963 interdit la cession : la voie est politique, ou passe par le Comité intergouvernemental de l'UNESCO."),
-dict(id='magenta',fiches=['TN-0010'],tag='Naufrage',k='Carthage, 1874-1876 · Louvre, Paris',t="Le Magenta : des stèles et une impératrice au fond de la rade de Toulon",
+dict(id='magenta',fiches=['TN-0010','TN-0016','TN-0017','TN-0024','TN-0025','TN-0026','TN-0027','TN-0028','TN-0029','TN-0030','TN-0031'],tag='Naufrage',k='Carthage, 1874-1876 · Louvre, Paris',t="Le Magenta : des stèles et une impératrice au fond de la rade de Toulon",
  img="L+'0000250561/0000942722_OG.JPG'|Statue de Sabine, Louvre. © Musée du Louvre, Dist. GrandPalaisRmn|Statue de l'impératrice Sabine",
  e=["De 1874 à 1876, l'Académie des inscriptions confie l'exploration de la Tunisie à Évariste Pricot de Sainte-Marie. Sa consigne posait une condition : que « les lois de la Régence de Tunis ne s'opposent pas à la sortie des antiquités ». Il obtient l'autorisation d'envoyer toutes les stèles qu'il trouve, et met aussi au jour une statue de l'impératrice Sabine.",
     "Chargées sur le cuirassé Magenta, plus de deux mille stèles et la statue coulent avec le navire dans la nuit du 30 au 31 octobre 1875, après un incendie en rade de Toulon. Une partie est repêchée dans les mois suivants. L'épave est retrouvée en 1994 ; la tête de Sabine remonte en 1995, et la statue est exposée au Louvre depuis 1997.",
@@ -50,14 +50,14 @@ dict(id='magenta',fiches=['TN-0010'],tag='Naufrage',k='Carthage, 1874-1876 · Lo
  h=["L'autorisation pourrait être liée à la chute du monopole que Muhammad Khaznadar exerçait sur les antiquités en 1873. Hypothèse de travail."],
  s=LM+' · '+A('https://archeologie.culture.gouv.fr/archeo-sous-marine/en/magenta-1875-var','ministère de la Culture, DRASSM')+' · '+A('https://archive.archaeology.org/9907/newsbriefs/stelae.html','<i>Archaeology</i>, 1999')+' · fiche TN-0010',
  c="À trouver : le texte de l'autorisation beylicale, probablement aux Archives diplomatiques de Nantes. Ces sorties sont antérieures au protectorat."),
-dict(id='davis',fiches=['TN-0001', 'TN-0002', 'TN-0012', 'TN-0013'],tag='Fouille officielle',k='Carthage et Utique, 1856-1859 · British Museum, Londres',t="Nathan Davis et les mosaïques de Carthage",
+dict(id='davis',fiches=['TN-0001','TN-0002','TN-0012','TN-0013','TN-0194','TN-0195','TN-0202','TN-0212'],tag='Fouille officielle',k='Carthage et Utique, 1856-1859 · British Museum, Londres',t="Nathan Davis et les mosaïques de Carthage",
  e=["Le Foreign Office britannique finance les fouilles de Nathan Davis à Carthage, en partie par rivalité avec la France. Davis obtient l'autorisation du bey grâce à ses liens avec la cour. Il dépose une série de mosaïques et les envoie à Londres.",
     "La Royal Navy les transporte : en 1857, un officier écrit que Davis a extrait « eight tons of tessellated pavement », chargés à bord du Curacao. Les caisses arrivent au British Museum en 1857, 1858 et 1860. Davis n'a pas seulement fouillé : il a aussi acheté des objets sur place."],
  d=["Sa réputation de pilleur est jugée « often deservedly » méritée par un compte rendu savant de 2012, qui présente pourtant le livre de J. Freed (2011) comme une réévaluation de son travail."],
  h=["La nature de l'autorisation du bey (écrite ou orale, avec ou sans droit d'exporter) et les pertes lors de la dépose des mosaïques ne sont pas documentées dans les sources lues."],
  s=A('https://bmcr.brynmawr.edu/?p=38529','compte rendu de Freed, <i>BMCR</i> 2012')+' · '+A('https://rmg.co.uk/collections/objects/rmgc-object-154626','lettre de Fanshawe, Royal Museums Greenwich')+' · '+A('https://beta.nationalarchives.gov.uk/catalogue/id/C3983637','The National Archives, FO 102/62'),
  c="Piste : les dépêches de Davis au Foreign Office (FO 102) sont aux National Archives britanniques et peuvent contenir le texte de l'autorisation."),
-dict(id='utique',fiches=['TN-0018', 'TN-0022', 'TN-0019', 'TN-0020', 'TN-0040'],tag='Provenance inexacte',k='Utique, 1881 · Louvre, Paris',t="Les fouilles d'Utique et les stèles venues d'ailleurs",
+dict(id='utique',fiches=['TN-0018','TN-0022','TN-0019','TN-0020','TN-0040','TN-0003','TN-0021'],tag='Provenance inexacte',k='Utique, 1881 · Louvre, Paris',t="Les fouilles d'Utique et les stèles venues d'ailleurs",
  e=["En 1881, Maurice d'Hérisson mène à Utique une fouille financée par une société privée ; les trouvailles étaient destinées à la vente. Exposées au Louvre en octobre 1881, elles sont finalement données à l'État, sous la pression.",
     "Philippe Berger montre alors, grâce à des estampages plus anciens, que des stèles présentées comme venant d'Utique avaient déjà été vues en 1869 au palais de La Manouba, dans la collection Khaznadar. Il écrit qu'il est « loin d'accuser » d'Hérisson d'imposture : il impute l'erreur aux vendeurs locaux."],
  d=["Date du don : 1882, 1884 ou 1885 selon les sources et les fiches du Louvre.",
@@ -65,7 +65,7 @@ dict(id='utique',fiches=['TN-0018', 'TN-0022', 'TN-0019', 'TN-0020', 'TN-0040'],
  h=["Des pièces de la collection Khaznadar, mise sous séquestre en 1873-1874, seraient passées par le marché de Tunis avant d'être présentées comme des trouvailles d'Utique."],
  s=LM+' · '+A('https://tpsalomonreinach.mom.fr/files/original/996fd7bd481b4f8714d5ceeaafae797f614e2e26.pdf','A. Tardieu, <i>Voyage archéologique en Italie et en Tunisie</i>, 1885')+' · '+A('https://collections.louvre.fr/en/ark:/53355/cl010303056','notice du Louvre Ma 1716'),
  c="Argument possible : l'origine déclarée de ces objets est fausse, de l'aveu même des savants de l'époque."),
-dict(id='khaznadar',fiches=['TN-0150'],tag='Don contesté',k='Exposition universelle de Vienne, 1873 · Kunsthistorisches Museum, Vienne',t="Les dons du Khaznadar à l'empereur",
+dict(id='khaznadar',fiches=['TN-0150','TN-0148','TN-0149'],tag='Don contesté',k='Exposition universelle de Vienne, 1873 · Kunsthistorisches Museum, Vienne',t="Les dons du Khaznadar à l'empereur",
  e=["Trois objets du Kunsthistorisches Museum portent la mention « Khaznadar von Tunis; 1874 Geschenk ». Le Dionysos-Bacchus a été montré à l'Exposition universelle de Vienne en 1873, puis offert à l'empereur François-Joseph.",
     "Muhammad Khaznadar (1840-1929), fils du Premier ministre Mustapha Khaznadar, avait réuni une collection d'antiquités à La Manouba. Mustapha est limogé en octobre 1873 et poursuivi ; la collection est mise sous séquestre. Des stèles envoyées à Vienne en 1873 ne sont jamais revenues."],
  d=["La fiche du musée ne dit pas quel Khaznadar a donné. Il ne faut pas le confondre avec Mohammed Khaznadar (1810-1889), ministre sans lien de parenté.",
@@ -95,7 +95,7 @@ dict(id='mosquee-sabres',fiches=['TN-0061', 'TN-0062'],tag='Sortie non document�
  h=["Une prise lors de l'entrée des troupes françaises à Kairouan en 1881 est avancée par un marchand pour un objet comparable. Rien ne l'établit pour les pièces du Louvre."],
  s=A('https://collections.louvre.fr/ark:/53355/cl010317256','notice du Louvre AFI 533 a')+' · '+A('https://collections.louvre.fr/ark:/53355/cl010317257','AFI 533 b')+' · '+A('https://patrimoinedetunisie.com.tn/en/museums/the-sidi-amor-abada-museum-kairouan','musée Sidi Amor Abada'),
  c="Argument possible : des objets d'un ensemble encore en place, entrés au musée sans aucune trace."),
-dict(id='corans',fiches=['TN-0049', 'TN-0050', 'TN-0052', 'TN-0053', 'TN-0054', 'TN-0055', 'TN-0057', 'TN-0058', 'TN-0059'],tag='Manuscrits dispersés',k='Kairouan · musées du monde entier',t="Les Corans de la Grande Mosquée de Kairouan",
+dict(id='corans',fiches=['TN-0049','TN-0050','TN-0052','TN-0053','TN-0054','TN-0055','TN-0057','TN-0058','TN-0059','TN-0056','TN-0097','TN-0098'],tag='Manuscrits dispersés',k='Kairouan · musées du monde entier',t="Les Corans de la Grande Mosquée de Kairouan",
  e=["Un registre de 1294 décrit les manuscrits de la Grande Mosquée de Kairouan, dont le Coran bleu, en sept volumes. Ses feuillets sont aujourd'hui dispersés : 67 à Raqqada, d'autres à Tunis, Toronto, Doha, Londres, Boston, Harvard et New York.",
     "Les feuillets connus au début du XXe siècle viennent presque tous du premier volume, et certains ont été achetés à Constantinople."],
  d=["Selon J. Bloom, une reliure persane du XVIe siècle montre que le premier volume avait quitté Kairouan pour l'Empire ottoman bien avant la colonisation. Pour E. Neumeier, le pli des feuillets signale un retrait « surreptitious », sans date."],
@@ -135,13 +135,26 @@ dict(id='djellouli',fiches=[],tag='Vente suspendue',k='Paris, juin 2020 · colle
  s=A('https://www.theartnewspaper.com/2020/06/05/historic-tunisian-items-withdrawn-from-paris-auction-after-heritage-body-claims-works-left-country-illegally','<i>The Art Newspaper</i>, 5 juin 2020')+' · '+A('https://apollo-magazine.com/?p=954697','<i>Apollo</i>, 17 novembre 2020'),
  c="Leçon : une veille des ventes, partagée avec l'INP, permet d'agir avant l'adjudication."),
 ]
-css=css.replace('</style>','''.story h4{font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.05em;margin:6px 0 0;color:var(--muted)}
+css=css.replace('</style>','''.objl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:6px}
+.obj{display:flex;gap:10px;align-items:center;border:1px solid var(--rule);border-radius:8px;padding:6px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.obj:hover{border-color:var(--tyr)}
+.obj img{width:48px;height:48px;object-fit:cover;border-radius:4px;flex:none}
+.obj b{display:block;font:500 13.5px/1.3 var(--body)}.obj small{display:block;color:var(--muted);font-size:12px;line-height:1.35;margin-top:2px}
+.pr{margin:6px 0 0;padding-left:18px;font-size:14px}.pr small{color:var(--muted)}
+.story h4{font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.05em;margin:6px 0 0;color:var(--muted)}
 .story ul{margin:0;padding-left:20px;max-width:68ch}.story li{margin:2px 0}
 .levels{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-top:8px}
 </style>''')
 out=[head,css,'<link rel="stylesheet" href="site.css">\n</head>\n<body>\n'+ENTETE+'<main class="wrap">\n<header>\n<h1>Histoires d\'objets</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
 import json
 PRESSE=json.load(open('data/presse.json',encoding='utf-8'))
+FICHES={f['id']:f for f in json.load(open('docs/fiches.json',encoding='utf-8'))}
+import html as _h
+def objet(fid):
+    f=FICHES.get(fid)
+    if not f: return '<a class="obj" href="inventaire.html#%s"><span class="oi">%s</span></a>'%(fid,fid)
+    im=('<img src="%s" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'%_h.escape(f['url_image'])) if f.get('url_image') else ''
+    return '<a class="obj" href="inventaire.html#%s">%s<span><b>%s</b><small>%s · %s</small></span></a>'%(fid,im,_h.escape(f['titre']),fid,_h.escape(f.get('institution','')))
 for s in stories:
     s['presse']=[a for a in PRESSE if s['id'] in a['histoires']]
 json.dump([{'id':s['id'],'titre':s['t'],'fiches':s['fiches']} for s in stories],open('docs/histoires.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
@@ -156,8 +169,8 @@ for s in stories:
     if s['d']: out.append('<div><h4>Discuté</h4><ul>'+''.join('<li>%s</li>'%x for x in s['d'])+'</ul></div>')
     if s['h']: out.append('<div><h4>Hypothèse</h4><ul>'+''.join('<li>%s</li>'%x for x in s['h'])+'</ul></div>')
     links=''
-    if s['fiches']: links+='<p class="src">Dans l\'inventaire : '+' · '.join('<a href="inventaire.html#%s">%s</a>'%(f,f) for f in s['fiches'])+'</p>'
-    if s['presse']: links+='<p class="src">Dans la presse : '+' · '.join('<a href="presse.html#%s">%s, %s</a>'%(a['id'],a['media'],a['date'][:4]) for a in s['presse'])+'</p>'
+    if s['fiches']: links+='<div class="objs"><h4>Dans l\'inventaire</h4><div class="objl">'+''.join(objet(f) for f in s['fiches'])+'</div></div>'
+    if s['presse']: links+='<div class="objs"><h4>Dans la presse</h4><ul class="pr">'+''.join('<li><a href="presse.html#%s">%s</a> <small>%s, %s</small></li>'%(a['id'],_h.escape(a['titre']),_h.escape(a['media']),a['date'][:4]) for a in s['presse'])+'</ul></div>'
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
 out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées ; le dossier complet est dans <code>data/brut/histoires_dossiers.md</code>. Pour signaler une erreur, indiquez l\'histoire et la source.</p></footer>\n</main></body></html>\n')
 open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))

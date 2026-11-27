@@ -10,7 +10,17 @@
   "id": "magenta",
   "titre": "Le Magenta : des stèles et une impératrice au fond de la rade de Toulon",
   "fiches": [
-   "TN-0010"
+   "TN-0010",
+   "TN-0016",
+   "TN-0017",
+   "TN-0024",
+   "TN-0025",
+   "TN-0026",
+   "TN-0027",
+   "TN-0028",
+   "TN-0029",
+   "TN-0030",
+   "TN-0031"
   ]
  },
  {
@@ -20,7 +30,11 @@
    "TN-0001",
    "TN-0002",
    "TN-0012",
-   "TN-0013"
+   "TN-0013",
+   "TN-0194",
+   "TN-0195",
+   "TN-0202",
+   "TN-0212"
   ]
  },
  {
@@ -31,14 +45,18 @@
    "TN-0022",
    "TN-0019",
    "TN-0020",
-   "TN-0040"
+   "TN-0040",
+   "TN-0003",
+   "TN-0021"
   ]
  },
  {
   "id": "khaznadar",
   "titre": "Les dons du Khaznadar à l'empereur",
   "fiches": [
-   "TN-0150"
+   "TN-0150",
+   "TN-0148",
+   "TN-0149"
   ]
  },
  {
@@ -75,7 +93,10 @@
    "TN-0055",
    "TN-0057",
    "TN-0058",
-   "TN-0059"
+   "TN-0059",
+   "TN-0056",
+   "TN-0097",
+   "TN-0098"
   ]
  },
  {
