@@ -12,6 +12,7 @@ Tous les scripts passent par `commun.py` : User-Agent générique, une requête 
 | `jort_cherche.py dossier "motif"` | Cherche des mots-clés dans l'OCR du JORT |
 | `cis_planches.py tome volume.txt` | Relie les numéros du CIS I à leur planche à partir de l'OCR |
 | `archive_texte.py ID "motif"` | Cherche des mots-clés dans le texte OCR d'un livre d'archive.org (avec cache) |
+| `verifier_liens.py` | Contrôle les liens croisés presse ↔ fiches ↔ histoires (identifiants existants, copie publiée à jour) |
 
 Lancer Python avec `-I` quand le script lit des fichiers téléchargés.
 
