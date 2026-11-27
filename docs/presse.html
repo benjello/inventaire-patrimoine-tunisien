@@ -1,0 +1,117 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dans la presse</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style>
+<style>
+.wrap{grid-template-columns:minmax(0,1fr)}
+.year{font:700 22px/1.2 var(--display);margin:8px 0 0;color:var(--muted)}
+.press{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.art{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--tyr);border-radius:6px;padding:14px 16px;display:grid;gap:6px;min-width:0}
+.art:target{outline:3px solid var(--tyr);outline-offset:3px}
+.art .k{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.art h3{font:600 17px/1.35 var(--display);margin:0;overflow-wrap:anywhere}
+.art h3 a{color:inherit}
+.art p{margin:0;font-size:14.5px;max-width:70ch}
+.art .rel{font-size:13.5px;color:var(--muted)}
+.art .rel a{margin-right:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--tyr);border-color:var(--tyr);color:var(--bg)}
+[dir="rtl"]{text-align:right}
+</style>
+</head>
+<body><main class="wrap">
+<header>
+<p><a href="index.html">← Inventaire</a> · <a href="histoires.html">Histoires d'objets</a> · <a href="textes.html">Textes juridiques</a> · <a href="contribuer.html">Contribuer</a></p>
+<h1>Dans la presse</h1>
+<p class="lede">Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions. Chaque article renvoie, quand c'est le cas, aux objets de l'inventaire et aux histoires qu'il concerne. Les résumés sont les nôtres ; lisez l'article d'origine.</p>
+<div class="filters" role="group" aria-label="Filtrer">
+<button type="button" data-f="tout" aria-pressed="true">Tout</button>
+<button type="button" data-f="lie" aria-pressed="false">Liés à l'inventaire</button>
+<button type="button" data-f="fr" aria-pressed="false">Français</button>
+<button type="button" data-f="en" aria-pressed="false">Anglais</button>
+<button type="button" data-f="ar" aria-pressed="false">Arabe</button>
+</div>
+</header>
+<section id="list"><p>Chargement…</p></section>
+<footer><p>Un article manque ? <a href="contribuer.html">Signalez-le</a> avec son lien. La liste est tenue dans <code>data/presse.json</code>.</p></footer>
+</main>
+<script>
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const date=d=>{const [y,m,j]=d.split("-");return `${+j} ${MOIS[+m-1]} ${y}`};
+let P=[],H=[],F={},cur="tout";
+function show(){
+  const rows=P.filter(a=>cur==="tout"||(cur==="lie"?(a.fiches.length||a.histoires.length):a.langue===cur)).sort((a,b)=>b.date.localeCompare(a.date));
+  const years=[...new Set(rows.map(a=>a.date.slice(0,4)))];
+  document.getElementById("list").innerHTML=years.map(y=>`<h2 class="year">${y}</h2><ul class="press">`+rows.filter(a=>a.date.startsWith(y)).map(a=>{
+    const hs=a.histoires.map(id=>H.find(h=>h.id===id)).filter(Boolean);
+    const fs=[...new Set([...a.fiches,...hs.flatMap(h=>h.fiches)])];
+    return `<li class="art" id="${esc(a.id)}"><span class="k">${esc(a.media)} · ${date(a.date)}</span>
+    <h3${a.langue==="ar"?' dir="rtl" lang="ar"':""}><a href="${esc(a.url)}" rel="noopener">${esc(a.titre)}</a></h3><p>${esc(a.resume)}</p>
+    ${hs.length?`<p class="rel">Histoire : ${hs.map(h=>`<a href="histoires.html#${esc(h.id)}">${esc(h.titre)}</a>`).join("")}</p>`:""}
+    ${fs.length?`<p class="rel">Objets : ${fs.map(f=>`<a href="index.html#${esc(f)}">${esc(f)}${F[f]?" · "+esc(F[f]):""}</a>`).join("")}</p>`:""}</li>`}).join("")+"</ul>").join("")||"<p>Aucun article.</p>";
+  if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
+}
+document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{cur=b.dataset.f;document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));show()});
+Promise.all(["presse.json","histoires.json","fiches.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>r.json()))).then(([p,h,f])=>{P=p;H=h;f.forEach(x=>F[x.id]=x.titre.length>50?x.titre.slice(0,48)+"…":x.titre);show()})
+ .catch(()=>document.getElementById("list").innerHTML="<p>Impossible de charger les articles.</p>");
+</script>
+</body></html>

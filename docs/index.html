@@ -37,6 +37,7 @@ select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset
 .card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
 .card .body{display:grid;gap:8px;min-width:0}
 @media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card.cible{outline:3px solid var(--tyr);outline-offset:3px}
 .card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
 .card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
@@ -62,7 +63,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <div class="wrap">
   <section>
     <h1>Biens culturels tunisiens dispersés à l'étranger</h1>
-    <p class="lede"><a href="methode.html">Méthode de collecte</a> · <a href="textes.html">Textes juridiques</a> · <a href="histoires.html">Histoires d'objets</a> · <a href="contribuer.html">Contribuer</a> · Inventaire en cours, mis à jour à chaque lot de recherche. Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante.</p>
+    <p class="lede"><a href="methode.html">Méthode de collecte</a> · <a href="textes.html">Textes juridiques</a> · <a href="histoires.html">Histoires d'objets</a> · <a href="presse.html">Dans la presse</a> · <a href="contribuer.html">Contribuer</a> · Inventaire en cours, mis à jour à chaque lot de recherche. Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante.</p>
   </section>
 
   <div class="stats" id="stats" aria-live="polite"></div>
@@ -101,13 +102,13 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 const TIERS={3:["Valeur majeure","pièces rares, monumentales ou de référence"],2:["Valeur importante","pièces inscrites, publiées ou exposées"],1:["Valeur courante","témoins d'une série"]};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let DATA=[];
+let DATA=[],HIST={},PRESSE={};
 function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
 function card(r){
   const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"non précisée";
   const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">Voir l'image</a>`:"";
   const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image : '+r.institution))}</figcaption></figure>`:"";
-  return `<article class="card${r.url_image?' has-img':''}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
+  return `<article class="card${r.url_image?' has-img':''}" id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
     <div class="top"><h3>${esc(r.titre)}</h3><span class="id">${esc(r.id)} <span class="chip">preuve ${esc(r.fiabilite)}</span></span></div>
     <div class="meta">${esc([r.type,r.epoque,r.datation].filter(Boolean).join(" · "))}${r.description?" — "+esc(r.description):""}</div>
     <p class="why">${esc(r.valeur_historique)}</p>
@@ -120,7 +121,7 @@ function card(r){
       ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
       ${r.bibliographie?`<dt>Ouvrages</dt><dd>${esc(r.bibliographie)}</dd>`:""}
     </dl>
-    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}</div>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Histoire : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">Presse : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
   </div></article>`;
 }
 function render(){
@@ -132,7 +133,11 @@ function render(){
   $("list").innerHTML=[3,2,1].map(v=>{const g=rows.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";
     return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${g.length} fiche${g.length>1?"s":""} · ${TIERS[v][1]}</small></header>${g.map(card).join("")}</section>`}).join("");
 }
-fetch("fiches.json").then(r=>r.json()).then(d=>{DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
-  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));render()})
+const idx=(list,key,m)=>list.forEach(x=>(x[key]||[]).forEach(f=>(m[f]=m[f]||[]).push(x)));
+Promise.all([fetch("fiches.json",{cache:"no-cache"}).then(r=>r.json()),fetch("histoires.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("presse.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[])]).then(([d,h,p])=>{idx(h,"fiches",HIST);idx(p,"fiches",PRESSE);
+  // les articles liés à une histoire renvoient aussi vers ses objets
+  p.forEach(a=>(a.histoires||[]).forEach(hid=>{const st=h.find(x=>x.id===hid);(st?st.fiches:[]).forEach(f=>{(PRESSE[f]=PRESSE[f]||[]);if(!PRESSE[f].includes(a))PRESSE[f].push(a)})}));
+  DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
+  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));render();if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el){el.scrollIntoView();el.classList.add("cible")}}})
  .catch(()=>{$("list").innerHTML='<p class="empty">Les fiches n\'ont pas pu être chargées. Rechargez la page.</p>'});
 </script>
