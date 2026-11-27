@@ -21,12 +21,15 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 
 ## Collecte
 
-- [ ] Fusionner les sources secondaires pour les musées bloquants (`data/brut/secondaires_lot1.json`) après dédoublonnage.
+- [x] Sources secondaires pour les musées bloquants : 38 fiches fusionnées (TN-0187 à TN-0224), dont l'inscription de Dougga, le Trésor de Carthage et le Tarif de Marseille.
+- [ ] Ajouter la stèle RMO CAa 6 (CIS I 440), relevée mais omise du lot.
+- [ ] Compléter les fiches existantes : Trajan du RMO (H II BB 1, Arachne 1070089), Tibère du RMO (H II BB 6/7, H. 204 cm, Arachne 1070088), Sabine (fragments Ma 1756 bis, Arachne 1172063).
+- [ ] Lire par script, sur une machine locale, les catalogues d'archive.org : Dalton 1901 n° 356-375 (Trésor de Carthage), Poulsen 1951 (Glyptothèque), Walters 1921.
+- [ ] Retrouver les 4 autres statues d'Utique à Leyde.
 - [x] Relevé Wayback du British Museum : abandonné. Le robots.txt actuel du British Museum interdit nommément les agents d'Anthropic (ClaudeBot, anthropic-ai, Claude-Web : `Disallow: /`, capture du 15 novembre 2026). Rien d'extrait n'est versé au dépôt.
 - [ ] British Museum : passer par le relevé manuel (pages enregistrées par le porteur du projet) et par la demande FOI.
 - [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's et British Museum exclus (leur robots.txt actuel refuse explicitement les agents IA) ; vérifier le robots.txt actuel de tout autre site avant usage ; double référence (URL d'origine et capture datée).
 - [ ] Relevé manuel : pages des sites bloquants (British Museum, Drouot, Millon) enregistrées à la main par le porteur du projet, puis dépouillées.
-- [ ] Ajouter à l'inventaire l'inscription de Dougga (BM 1852,0305.1-2), le Trésor de Carthage (BM, partie au Louvre) et le Tarif de Marseille.
 - [ ] Dédoublonner : fiches islamiques du Louvre contre les lots Louvre précédents ; stèles H1-H4 de Leyde contre les stèles CIS. Séparer les fiches de lot (lot Venturini, reliefs de Florence).
 - [ ] OCR du JORT 1940-1943 (textes visant les Juifs de Tunisie) : en cours. Édition arabe seulement (OCR tesseract `ara`), sommaires d'abord puis numéros concernés ; premiers résultats : statut des Juifs (JORT 1940, n° 145), mesures de 1941. Sortie : `data/brut/jort_1940_1943_juifs.csv`, chaque ligne à vérifier sur le scan.
 - [ ] Louvre, Arts de l'Islam : la page de recherche de collections.louvre.fr affiche une vérification anti-robot (non contournée). Relevé possible seulement à partir de numéros d'ark connus.
