@@ -148,6 +148,8 @@ css=css.replace('</style>','''.objl{display:grid;grid-template-columns:repeat(au
 out=[head,css,'<link rel="stylesheet" href="site.css">\n</head>\n<body>\n'+ENTETE+'<main class="wrap">\n<header>\n<h1>Récits de départ</h1>\n<p class="lede">Onze objets ou ensembles et la manière dont ils ont quitté la Tunisie (un monument démoli, un naufrage, des provenances inexactes, des œuvres coupées en deux), et deux histoires de la période 1940-1943. Chaque récit sépare ce qui est établi de ce qui reste discuté, et renvoie à ses sources.</p>\n<p class="levels"><span><b>Établi</b> : attesté par une source citée</span><span><b>Discuté</b> : sources en désaccord</span><span><b>Hypothèse</b> : à vérifier</span></p>\n</header>\n<section class="stories">']
 import json
 PRESSE=json.load(open('data/presse.json',encoding='utf-8'))
+WIKI=json.load(open('docs/wikipedia.json',encoding='utf-8'))
+import re as _re
 FICHES={f['id']:f for f in json.load(open('docs/fiches.json',encoding='utf-8'))}
 import html as _h
 def objet(fid):
@@ -171,6 +173,9 @@ for s in stories:
     links=''
     if s['fiches']: links+='<div class="objs"><h4>Dans l\'inventaire</h4><div class="objl">'+''.join(objet(f) for f in s['fiches'])+'</div></div>'
     if s['presse']: links+='<div class="objs"><h4>On en parle</h4><ul class="pr">'+''.join('<li><a href="presse.html#%s">%s</a> <small>%s, %s</small></li>'%(a['id'],_h.escape(a['titre']),_h.escape(a['media']),a['date'][:4]) for a in s['presse'])+'</ul></div>'
+    texte=' '.join([s['k'],s['t']]+s['e']+s['d']+s['h'])
+    w=[x for x in WIKI if _re.search(x['motif'],texte,_re.I)][:8]
+    if w: links+='<p class="src">Pour aller plus loin, sur Wikipédia : '+' · '.join('<a href="%s" target="_blank" rel="noopener">%s</a>%s'%(x['url'],_h.escape(x['terme']),' <small>(en)</small>' if x['langue']!='fr' else '') for x in w)+'</p>'
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
 out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées. Pour signaler une erreur, <a href="contribuer.html">écrivez-nous</a> en indiquant l\'histoire et la source.</p></footer>\n</main></body></html>\n')
 open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))
