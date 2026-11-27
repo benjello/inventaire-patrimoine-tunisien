@@ -1,0 +1,124 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Histoires d'objets</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style><style>
+.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
+.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
+.doc .tw{overflow-x:auto}
+.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
+</style>
+<style>
+.stories{display:grid;gap:20px}
+.story{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--tyr);border-radius:6px;padding:18px;display:grid;gap:10px;min-width:0}
+.story.has-img{grid-template-columns:200px minmax(0,1fr);column-gap:18px;align-items:start}
+.story figure{margin:0;grid-row:1 / span 6}
+.story figure img{width:200px;height:auto;max-height:260px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.story figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.story h3{font:700 20px/1.25 var(--display);margin:0}
+.story .kicker{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.story p{margin:0;max-width:68ch}
+.story .src{font-size:13.5px;color:var(--muted)}
+.story .counter{font-size:13.5px;border-top:1px solid var(--rule);padding-top:8px;color:var(--muted)}
+.tag{display:inline-block;font:600 11px var(--mono);border-radius:99px;padding:2px 9px;background:var(--tyr-soft);color:var(--tyr)}
+@media (max-width:620px){.story.has-img{grid-template-columns:1fr}.story figure img{width:100%;max-height:340px}.story figure{grid-row:auto}}
+</style>
+</head>
+<body><main class="wrap">
+<header>
+<p><a href="index.html">← Inventaire</a> · <a href="textes.html">Textes juridiques</a> · <a href="methode.html">Méthode de collecte</a></p>
+<h1>Histoires d'objets</h1>
+<p class="lede">Six objets, six manières de quitter la Tunisie : un monument démoli, un naufrage, une œuvre coupée en deux, une vente aux enchères. Chaque récit renvoie à ses sources.</p>
+</header>
+<section class="stories">
+<article class="story">
+<div class="kicker"><span class="tag">Monument détruit</span> Dougga, 1842 · British Museum, Londres</div><h3>L'inscription arrachée au mausolée de Dougga</h3>
+<p>Le mausolée libyco-punique de Dougga, du IIe siècle av. J.-C., est l'un des rares monuments royaux numides conservés. Il portait une inscription bilingue, en punique et en libyque, qui a permis de déchiffrer l'écriture numide.</p>
+<p>En 1842, le consul britannique à Tunis, Thomas Reade, fait démolir le mur qui porte l'inscription pour l'emporter. Le monument est gravement endommagé. Il faudra le reconstruire de 1908 à 1910, à partir des pierres restées sur place. L'inscription est aujourd'hui au British Museum (n° 1852,0305.1), loin du monument dont elle faisait partie, alors que le site de Dougga est inscrit au patrimoine mondial.</p>
+<p class="src">Sources : <a href="https://en.wikipedia.org/wiki/Libyco-Punic_Mausoleum_of_Dougga" rel="noopener">Mausolée de Dougga (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Punic-Libyan_bilinguals" rel="noopener">Inscriptions bilingues punico-libyques (Wikipedia)</a></p><p class="counter">Argument possible : l'objet est un fragment arraché à un monument qui existe encore. Le British Museum Act de 1963 bloque toute cession : la voie est politique, ou passe par le Comité intergouvernemental de l'UNESCO.</p></article>
+<article class="story has-img"><figure><img src="https://collections.louvre.fr/media/cache/medium/0000000021/0000250561/0000942722_OG.JPG" alt="Statue de l'impératrice Sabine" loading="lazy" referrerpolicy="no-referrer" onerror="var s=this.closest('.story');this.closest('figure').remove();if(s)s.classList.remove('has-img')"><figcaption>Statue de Sabine, Louvre. © Musée du Louvre, Dist. GrandPalaisRmn</figcaption></figure>
+<div class="kicker"><span class="tag">Naufrage</span> Carthage, 1874-1875 · Louvre et BnF, Paris</div><h3>Le Magenta : 2 080 stèles et une impératrice au fond de la rade de Toulon</h3>
+<p>De 1873 à 1876, Évariste Pricot de Sainte-Marie, drogman du consulat de France, fouille le tophet de Carthage avec l'autorisation de Sadok Bey. Il en retire plus de 2 000 stèles puniques et, en 1874, une statue en pied de l'impératrice Sabine, haute de 1,97 m.</p>
+<p>Le tout est chargé à La Goulette sur le cuirassé Magenta : 46 caisses, dont 2 080 stèles. Le 31 octobre 1875, le jour même de son retour, le navire prend feu et explose en rade de Toulon. Environ 1 500 stèles sont repêchées peu après. Il faut attendre 1994 pour retrouver l'épave, et 1995 pour remonter le visage de Sabine. La statue est exposée au Louvre depuis 1997, et une partie des stèles reste dans l'épave.</p>
+<p class="src">Sources : <a href="https://archeologie.culture.gouv.fr/archeo-sous-marine/en/magenta-1875-var" rel="noopener">Ministère de la Culture, archéologie sous-marine</a> · <a href="https://en.wikipedia.org/wiki/Pricot_de_Sainte-Marie_steles" rel="noopener">Stèles Pricot de Sainte-Marie (Wikipedia)</a> · <a href="https://en.wikipedia.org/wiki/Carthage_tophet" rel="noopener">Tophet de Carthage (Wikipedia)</a> · <a href="https://collections.louvre.fr/ark:/53355/cl010250561" rel="noopener">notice du Louvre</a> · fiche TN-0010</p><p class="counter">À vérifier : les termes de l'autorisation beylicale. Ces fouilles ont eu lieu avant le protectorat de 1881 et entrent dans la période couverte par la loi française du 9 mai 2026 (1815-1972).</p></article>
+<article class="story has-img"><figure><img src="https://collections.louvre.fr/media/cache/medium/0000000021/0000277144/0000700241_OG.JPG" alt="Mosaïque de l'Amour vendangeur" loading="lazy" referrerpolicy="no-referrer" onerror="var s=this.closest('.story');this.closest('figure').remove();if(s)s.classList.remove('has-img')"><figcaption>Amour vendangeur, Louvre. © 2015 Musée du Louvre, Dist. GrandPalaisRmn / Jean-Luc Maby</figcaption></figure>
+<div class="kicker"><span class="tag">Ensemble coupé</span> Carthage, 1907 · Louvre, Paris</div><h3>Une mosaïque partagée entre Paris et le Bardo</h3>
+<p>Découvert à Carthage en 1907, ce fragment de pavement représente un Amour vendangeur. Il entre au Louvre en 1908, alors que le reste du pavement est conservé au musée du Bardo, à Tunis.</p>
+<p>Une même œuvre est ainsi coupée en deux, entre deux pays. Le Louvre décrit l'entrée comme un don, et cite le Service des Antiquités de la Régence et la collection du marchand Jacob Hirsch.</p>
+<p class="src">Sources : <a href="https://collections.louvre.fr/ark:/53355/cl010277144" rel="noopener">notice du Louvre</a> · fiche TN-0005</p><p class="counter">Argument possible : réunir une œuvre dispersée. C'est le type de demande que les musées acceptent le plus facilement, par exemple sous forme de dépôt de longue durée.</p></article>
+<article class="story has-img"><figure><img src="https://collections.louvre.fr/media/cache/medium/0000000021/0000275819/0000595291_OG.JPG" alt="Mosaïque des Amours pêcheurs" loading="lazy" referrerpolicy="no-referrer" onerror="var s=this.closest('.story');this.closest('figure').remove();if(s)s.classList.remove('has-img')"><figcaption>Mosaïque des Amours pêcheurs, Louvre. © Musée du Louvre, Dist. GrandPalaisRmn</figcaption></figure>
+<div class="kicker"><span class="tag">Pièce majeure</span> Hadrumète (Sousse), 1882 · Louvre, Paris</div><h3>Les Amours pêcheurs d'Hadrumète</h3>
+<p>Ce grand pavement de 2,5 m, découvert à Sousse en 1882, au lendemain de l'établissement du protectorat, est l'une des mosaïques marines d'Hadrumète les plus publiées. Il entre au Louvre en 1884, par un don de François Ernest Malaper.</p>
+<p>Il a été exposé au Louvre Abu Dhabi : l'objet voyage, mais pas vers Sousse.</p>
+<p class="src">Sources : <a href="https://collections.louvre.fr/ark:/53355/cl010275819" rel="noopener">notice du Louvre</a> · fiche TN-0006</p><p class="counter">À établir : comment le donateur a obtenu la mosaïque, et si le Service des antiquités, créé en 1885, a été consulté.</p></article>
+<article class="story">
+<div class="kicker"><span class="tag">Vente bloquée</span> Paris, juin 2020 · collection privée</div><h3>Le Coran de Moncef Bey mis aux enchères</h3>
+<p>En juin 2020, la maison Coutau-Bégarie met en vente à Paris 114 objets ayant appartenu à Habib Djellouli, dont un Coran attribué à Moncef Bey. L'Institut national du patrimoine rappelle que l'article 57 du Code du patrimoine interdit de sortir ces biens sans autorisation, et l'ambassadeur de Tunisie intervient.</p>
+<p>La vente est suspendue, et 105 des 114 objets doivent être confisqués à leur retour en Tunisie. C'est la preuve qu'une mobilisation rapide fonctionne sur le marché de l'art.</p>
+<p class="src">Sources : <a href="https://www.theartnewspaper.com/2020/06/05/historic-tunisian-items-withdrawn-from-paris-auction-after-heritage-body-claims-works-left-country-illegally" rel="noopener">The Art Newspaper, 5 juin 2020</a> · <a href="https://apollo-magazine.com/?p=954697" rel="noopener">Apollo, 17 novembre 2020</a></p><p class="counter">Leçon : une veille des ventes aux enchères, partagée avec l'INP, peut empêcher de nouvelles sorties.</p></article>
+<article class="story">
+<div class="kicker"><span class="tag">Trésor dispersé</span> Carthage, XIXe siècle · British Museum et Louvre</div><h3>Le Trésor de Carthage</h3>
+<p>Trente et un objets d'argenterie romaine du IVe siècle, trouvés au XIXe siècle sur la colline de Saint-Louis (Byrsa) et probablement cachés à l'approche des Vandales. Un plat porte le nom de la famille des Cresconii.</p>
+<p>L'essentiel est acquis par Augustus Wollaston Franks, conservateur au British Museum, qui le lègue au musée en 1897. Une petite partie est au Louvre. Les circonstances de la découverte et de la sortie de Tunisie ne sont pas documentées.</p>
+<p class="src">Sources : <a href="https://en.wikipedia.org/wiki/Carthage_Treasure" rel="noopener">Trésor de Carthage (Wikipedia)</a> · <a href="https://artsandculture.google.com/asset/silver-bowl-from-the-carthage-treasure/dwGIZejwDjWdNQ" rel="noopener">bol couvert, British Museum (AF.3280)</a></p><p class="counter">À rechercher : les registres d'acquisition de Franks, pour savoir qui a vendu le trésor et quand.</p></article>
+</section>
+<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées. Pour signaler une erreur, indiquez le numéro de fiche et la source.</p></footer>
+</main></body></html>
