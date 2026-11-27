@@ -26,3 +26,4 @@ Lancer Python avec `-I` quand le script lit des fichiers téléchargés.
 | `verifier_site.js` | Contrôle toutes les pages à 390 et 1280 px : erreurs JavaScript, contenu présent, pas de débordement horizontal. Lancer d'abord `(cd docs && python3 -m http.server 8765 &)` |
 
 - `sync_agents.py` : recopie les agents de `.claude/agents/` vers `.opencode/agent/` et met à jour la liste des agents dans `AGENTS.md`. À relancer après toute modification d'un agent.
+- `images_fusion.py` : ajoute aux fiches les images d'un lot `[{id, url_image, licence_image, url_source}]`, sans jamais remplacer une image existante.
