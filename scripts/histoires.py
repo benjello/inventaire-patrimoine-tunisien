@@ -2,8 +2,8 @@
 Le texte des histoires est dans la liste stories plus bas : modifier ici, puis relancer.
 Règle : « e » = établi (source citée), « d » = discuté, « h » = hypothèse. Le dossier complet est data/brut/histoires_dossiers.md."""
 import os; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-NAV=[("index.html","Inventaire"),("histoires.html","Histoires"),("textes.html","Textes juridiques"),("presse.html","Presse"),("methode.html","Méthode"),("contribuer.html","Contribuer")]
-ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav></div></header>\n'
+NAV=[("index.html","Accueil"),("inventaire.html","Inventaire"),("histoires.html","Histoires"),("textes.html","Textes juridiques"),("presse.html","Presse"),("methode.html","Méthode"),("contribuer.html","Contribuer")]
+ENTETE='<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l\'étranger</a><nav aria-label="Rubriques">'+''.join('<a href="%s"%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',n) for h,n in NAV)+'</nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n'
 src=open('docs/textes.html',encoding='utf-8').read()
 i=src.index('</style><style>\n.law')
 head=src[:i]+'</style>'
@@ -156,7 +156,7 @@ for s in stories:
     if s['d']: out.append('<div><h4>Discuté</h4><ul>'+''.join('<li>%s</li>'%x for x in s['d'])+'</ul></div>')
     if s['h']: out.append('<div><h4>Hypothèse</h4><ul>'+''.join('<li>%s</li>'%x for x in s['h'])+'</ul></div>')
     links=''
-    if s['fiches']: links+='<p class="src">Dans l\'inventaire : '+' · '.join('<a href="index.html#%s">%s</a>'%(f,f) for f in s['fiches'])+'</p>'
+    if s['fiches']: links+='<p class="src">Dans l\'inventaire : '+' · '.join('<a href="inventaire.html#%s">%s</a>'%(f,f) for f in s['fiches'])+'</p>'
     if s['presse']: links+='<p class="src">Dans la presse : '+' · '.join('<a href="presse.html#%s">%s, %s</a>'%(a['id'],a['media'],a['date'][:4]) for a in s['presse'])+'</p>'
     out.append('<p class="src">Sources : %s</p>%s<p class="counter">%s</p></article>'%(s['s'],links,s['c']))
 out.append('</section></div>\n<footer><p>Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. Les récits résument les sources citées ; le dossier complet est dans <code>data/brut/histoires_dossiers.md</code>. Pour signaler une erreur, indiquez l\'histoire et la source.</p></footer>\n</main></body></html>\n')

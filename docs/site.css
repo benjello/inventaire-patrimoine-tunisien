@@ -76,3 +76,12 @@ table{max-width:100%}
 @media (max-width:1099px){.sommaire{display:none}}
 /* Presse : deux colonnes d'articles sur grand écran */
 @media (min-width:1000px){.press{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}}
+/* Sélecteur de langue, en haut à droite */
+.site .in{position:relative}
+.langs{display:flex;gap:2px;font:500 13px var(--body);border:1px solid var(--rule);border-radius:999px;padding:2px;margin-left:auto}
+.langs a,.langs span{padding:3px 10px;border-radius:999px;color:var(--muted);text-decoration:none;line-height:1.4}
+.langs [aria-current]{background:var(--tyr);color:#fff}
+.langs [aria-disabled]{opacity:.55;cursor:not-allowed}
+.langs [lang="ar"]{font-family:"Noto Naskh Arabic","Geeza Pro",Tahoma,serif;font-size:14px}
+@media (min-width:761px){.site nav{margin-left:auto}.langs{margin-left:0}}
+@media (max-width:760px){.langs{position:absolute;top:8px;right:16px}.site .nom{display:block;padding-right:150px}}

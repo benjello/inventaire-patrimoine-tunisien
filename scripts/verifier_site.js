@@ -2,7 +2,7 @@
 // Usage : (cd docs && python3 -m http.server 8765 &) ; node scripts/verifier_site.js
 const {chromium} = require('playwright');
 const pages = [
-  ['index.html', '.card, article'], ['histoires.html', '.story'], ['textes.html', 'h2'],
+  ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
   ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'], ['maquettes/a-editorial.html', 'body'], ['maquettes/a2-chefs-doeuvre.html', '.card'], ['maquettes/b-carte.html', 'svg'],
   ['maquettes/c-registre.html', 'body'],
 ];

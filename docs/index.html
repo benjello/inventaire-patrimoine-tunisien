@@ -106,12 +106,12 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 </head><body>
 
 <div class="tess"></div>
-<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html" aria-current="page">Inventaire</a><a href="histoires.html">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html">Presse</a><a href="methode.html">Méthode</a><a href="contribuer.html">Contribuer</a></nav></div></header>
+<header class="site"><div class="in"><a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html" aria-current="page">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Histoires</a><a href="textes.html">Textes juridiques</a><a href="presse.html">Presse</a><a href="methode.html">Méthode</a><a href="contribuer.html">Contribuer</a></nav><div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><span aria-disabled="true" lang="ar" title="Version arabe en préparation">عربي</span><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>
 <main class="wrap">
   <section class="hero">
     <div><h1>Des chefs-d'œuvre de Tunisie sont au <em>Louvre</em>, au <em>British Museum</em>, au <em>Met</em>.</h1>
     <p>Une impératrice de Carthage, les feuillets du Coran bleu de Kairouan, les mosaïques d'Hadrumète : un inventaire sourcé des biens culturels sortis de Tunisie, et de la manière dont ils sont partis.</p>
-    <a class="btn" href="#inventaire">Voir les objets</a><a class="btn alt" href="histoires.html">Lire les histoires</a></div>
+    <a class="btn" href="inventaire.html">Voir les objets</a><a class="btn alt" href="histoires.html">Lire les histoires</a></div>
     <figure id="hero"></figure>
   </section>
   <div class="musees" id="musees"></div>
@@ -136,80 +136,14 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
     </ol>
   </section>
 
-  <section class="inv-head" id="inventaire">
-    <h2>L'inventaire complet</h2>
-    <p class="lede">Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante. Inventaire en cours, mis à jour à chaque lot de recherche.</p>
-  </section>
-
-<div class="note"><div class="cols"><p style="margin:0"><strong>Les stèles de Carthage :</strong> le Louvre a publié en 2024 un catalogue de 1 383 stèles puniques de Carthage, sorties pour l'essentiel en 1874-1875 (mission Pricot de Sainte-Marie) et 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros (catalogue, inventaire Louvre, Corpus des inscriptions sémitiques, mission d'origine) sont désormais relevés dans le tableur du projet ; les fiches ci-dessous en détaillent un échantillon.</p>
-    <table class="lot"><thead><tr><th>Provenance</th><th>Sortie</th><th>Stèles</th></tr></thead><tbody>
-    <tr><td>Mission Pricot de Sainte-Marie</td><td>1874-1875</td><td>817</td></tr>
-    <tr><td>Mission Reinach et Babelon</td><td>1883-1884</td><td>274</td></tr>
-    <tr><td>L'une ou l'autre (incertain)</td><td>1874-1884</td><td>150</td></tr>
-    <tr><td>Comte d'Hérisson</td><td>entrée 1882</td><td>78</td></tr>
-    <tr><td>Commandant Marchant</td><td>entrée 1888-1891</td><td>38</td></tr>
-    <tr><td>Palais de la Manouba</td><td>non précisée</td><td>12</td></tr>
-    <tr><td>Héron de Villefosse</td><td>don 1874</td><td>9</td></tr>
-    <tr><td>Autres collections</td><td>diverses</td><td>5</td></tr>
-    </tbody></table></div>
-    <p style="margin:8px 0 0">Une partie des stèles de Pricot de Sainte-Marie a sombré avec le cuirassé <em>Magenta</em> en rade de Toulon en octobre 1875 ; environ 700 seraient encore sous l'eau. Source : <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener">H. Le Meaux (dir.), Les stèles puniques de Carthage au musée du Louvre, 2024</a>.</p></div>
-
-  <div class="filters">
-    <label for="fv">Valeur<select id="fv"><option value="">Toutes</option><option value="3">Majeure</option><option value="2">Importante</option><option value="1">Courante</option></select></label>
-    <label for="fi">Institution<select id="fi"><option value="">Toutes</option></select></label>
-    <label for="fp">Sortie de Tunisie<select id="fp"><option value="">Toutes périodes</option></select></label>
-    <label for="ft">Type<select id="ft"><option value="">Tous</option></select></label>
-  </div>
-
-  <div id="list" style="display:grid;gap:32px"><p class="empty">Chargement des fiches…</p></div>
-
-  <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">En chiffres</h2><div class="chiffres" id="stats" aria-live="polite"></div></section>
-
-  <footer>
-    <p><strong>Valeur patrimoniale.</strong> Évaluation provisoire faite à partir des notices : rareté, taille et état, importance des inscriptions, nombre de publications et d'expositions, intégrité d'un ensemble dispersé. Elle sera revue avec des spécialistes.</p>
-    <p><strong>Images.</strong> Les images appartiennent aux musées (droits réservés pour la plupart) ; les vignettes sont affichées directement depuis le site du musée, sans copie, avec leur crédit.</p>
-    <p><strong>Données.</strong> Télécharger : <a href="data/fiches.csv">fiches.csv</a> · <a href="data/louvre_steles_carthage.csv">stèles de Carthage au Louvre (1 383 lignes)</a> · <a href="fiches.json">fiches.json</a>.</p>
-    <p><strong>Niveau de preuve.</strong> A : origine et mode de sortie attestés par la notice du musée. B : origine attestée, sortie déduite. C : origine probable.</p>
-  </footer>
+  <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">En chiffres</h2><div class="chiffres" id="stats" aria-live="polite"></div><p class="sub"><a href="inventaire.html">Parcourir l'inventaire complet →</a></p></section>
+  <footer><p>Inventaire sourcé : chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. <a href="methode.html">Méthode</a> · <a href="contribuer.html">Contribuer</a>.</p></footer>
 </main>
-
 <script>
-const TIERS={3:["Valeur majeure","pièces rares, monumentales ou de référence"],2:["Valeur importante","pièces inscrites, publiées ou exposées"],1:["Valeur courante","témoins d'une série"]};
+// Anciens liens index.html#TN-xxxx : renvoyer vers la fiche dans l'inventaire
+if(/^#TN-/.test(location.hash))location.replace("inventaire.html"+location.hash);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let DATA=[],HIST={},PRESSE={};
-function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
-function card(r){
-  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"non précisée";
-  const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">Voir l'image</a>`:"";
-  const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image : '+r.institution))}</figcaption></figure>`:"";
-  return `<article class="card${r.url_image?' has-img':''}" id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
-    <div class="top"><h3>${esc(r.titre)}</h3><span class="id">${esc(r.id)} <span class="chip">preuve ${esc(r.fiabilite)}</span></span></div>
-    <div class="meta">${esc([r.type,r.epoque,r.datation].filter(Boolean).join(" · "))}${r.description?" — "+esc(r.description):""}</div>
-    <p class="why">${esc(r.valeur_historique)}</p>
-    <dl class="route">
-      <dt>Origine</dt><dd>${esc(r.site_origine)}</dd>
-      <dt>Aujourd'hui</dt><dd>${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
-      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
-      ${r.acteurs?`<dt>Acteurs</dt><dd>${esc(r.acteurs)}</dd>`:""}
-      ${r.historique?`<dt>Historique</dt><dd>${esc(r.historique)}</dd>`:""}
-      ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
-      ${r.bibliographie?`<dt>Ouvrages</dt><dd>${esc(r.bibliographie)}</dd>`:""}
-    </dl>
-    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Histoire : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">Presse : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
-  </div></article>`;
-}
-function render(){
-  const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};
-  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t));
-  const insts=new Set(DATA.map(r=>r.institution));
-  const pays=new Set(DATA.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
-  $("stats").innerHTML=`<div><b>${DATA.length}</b><span>objets décrits</span></div><div><b>${insts.size}</b><span>institutions</span></div><div><b>${pays.size}</b><span>pays</span></div>`+[3,2].map(v=>`<div><b>${DATA.filter(r=>r.valeur_patrimoniale===v).length}</b><span>pièces de ${TIERS[v][0].replace("Valeur ","valeur ")}</span></div>`).join("");
-  if(!rows.length){$("list").innerHTML='<p class="empty">Aucune fiche ne correspond à ces filtres.</p>';return}
-  $("list").innerHTML=[3,2,1].map(v=>{const g=rows.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";
-    return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${g.length} fiche${g.length>1?"s":""} · ${TIERS[v][1]}</small></header>${g.map(card).join("")}</section>`}).join("");
-}
-
 const MUSEES=[[/Louvre/,"Louvre","Paris"],[/British Museum/,"British Museum","Londres"],[/Metropolitan/,"Metropolitan Museum","New York"],[/Getty/,"Getty","Los Angeles"],[/Kunsthistorisches/,"Kunsthistorisches Museum","Vienne"],[/Rijksmuseum van Oudheden/,"Rijksmuseum van Oudheden","Leyde"],[/Victoria and Albert/,"Victoria and Albert","Londres"],[/Islamic Art \(Qatar/,"Musée d'Art islamique","Doha"],[/Penn Museum/,"Penn Museum","Philadelphie"],[/Uffizi/,"Offices","Florence"]];
 const court=f=>{for(const [re,n,v] of MUSEES) if(re.test(f.institution)) return [n,v]; return [f.institution,(f.ville_pays||"").split(",")[0]]};
 const vignette=f=>f&&f.url_image?`<img src="${esc(f.url_image)}" alt="${esc(f.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'Image du musée'}))">`:'<div class="ph">Image du musée</div>';
@@ -218,20 +152,15 @@ function accueil(d){
   const c=MUSEES.map(([re,n,v])=>[n,v,d.filter(f=>re.test(f.institution)).length]).filter(x=>x[2]);
   $("musees").innerHTML='<span class="lab">Où ils sont aujourd\'hui</span>'+c.map(([n,v,k])=>`<span>${esc(n)}<small>${esc(v)} · ${k}</small></span>`).join("");
   const sab=d.find(f=>f.id==="TN-0010");
-  if(sab)$("hero").innerHTML=`<a href="#TN-0010">${vignette(sab)}</a><figcaption>Statue de l'impératrice Sabine, Carthage, IIe siècle. ${esc(sab.institution)}. ${esc(sab.licence_image||"")}</figcaption>`;
-  $("track").innerHTML=PHARES.map(i=>d.find(f=>f.id===i)).filter(Boolean).map(f=>{const [n,v]=court(f);return `<a class="pc" href="#${esc(f.id)}">${vignette(f)}<span class="where">${esc(n)}<small>${esc(v)}</small></span><h3>${esc(f.titre)}</h3></a>`}).join("");
+  if(sab)$("hero").innerHTML=`<a href="inventaire.html#TN-0010">${vignette(sab)}</a><figcaption>Statue de l'impératrice Sabine, Carthage, IIe siècle. ${esc(sab.institution)}. ${esc(sab.licence_image||"")}</figcaption>`;
+  $("track").innerHTML=PHARES.map(i=>d.find(f=>f.id===i)).filter(Boolean).map(f=>{const [n,v]=court(f);return `<a class="pc" href="inventaire.html#${esc(f.id)}">${vignette(f)}<span class="where">${esc(n)}<small>${esc(v)}</small></span><h3>${esc(f.titre)}</h3></a>`}).join("");
 }
 const tr=$("track"),pas=()=>tr.clientWidth*.8;
 $("prev").onclick=()=>tr.scrollBy({left:-pas(),behavior:"smooth"});
 $("next").onclick=()=>tr.scrollBy({left:pas(),behavior:"smooth"});
-function cibler(){const id=location.hash.slice(1);if(!/^TN-/.test(id))return;const el=document.getElementById(id);if(!el){$("fv").value=$("fi").value=$("fp").value=$("ft").value="";render()}const e2=document.getElementById(id);if(e2){document.querySelectorAll(".cible").forEach(x=>x.classList.remove("cible"));e2.classList.add("cible");e2.scrollIntoView({block:"start"})}}
-addEventListener("hashchange",cibler);
-const idx=(list,key,m)=>list.forEach(x=>(x[key]||[]).forEach(f=>(m[f]=m[f]||[]).push(x)));
-Promise.all([fetch("fiches.json",{cache:"no-cache"}).then(r=>r.json()),fetch("histoires.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("presse.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[])]).then(([d,h,p])=>{idx(h,"fiches",HIST);idx(p,"fiches",PRESSE);
-  // les articles liés à une histoire renvoient aussi vers ses objets
-  p.forEach(a=>(a.histoires||[]).forEach(hid=>{const st=h.find(x=>x.id===hid);(st?st.fiches:[]).forEach(f=>{(PRESSE[f]=PRESSE[f]||[]);if(!PRESSE[f].includes(a))PRESSE[f].push(a)})}));
-  DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
-  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));accueil(d);render();cibler()})
- .catch(()=>{$("list").innerHTML='<p class="empty">Les fiches n\'ont pas pu être chargées. Rechargez la page.</p>'});
+fetch("fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{accueil(d);
+  const insts=new Set(d.map(r=>r.institution)),pays=new Set(d.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
+  $("stats").innerHTML=`<div><b>${d.length}</b><span>objets décrits</span></div><div><b>${insts.size}</b><span>institutions</span></div><div><b>${pays.size}</b><span>pays</span></div><div><b>${d.filter(r=>r.valeur_patrimoniale===3).length}</b><span>pièces de valeur majeure</span></div><div><b>${d.filter(r=>r.valeur_patrimoniale===2).length}</b><span>pièces de valeur importante</span></div>`;
+});
 </script>
 </body></html>
