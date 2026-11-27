@@ -1,0 +1,32 @@
+# Journal des tentatives de collecte
+
+Une ligne par tentative : ce qui a été essayé, le résultat et la décision. Les scripts de `scripts/` ajoutent leurs propres lignes à la fin (`verifier_acces.py`). Aucune donnée personnelle.
+
+## 27 novembre 2026
+
+| Date | Cible | Méthode | Résultat | Décision |
+|---|---|---|---|---|
+| 2026-11-27 | collections.louvre.fr (notices) | Téléchargement des pages HTML des 44 notices, 1 requête / 2 s | Accessible ; 44 pages enregistrées en local (non publiées) | Fait |
+| 2026-11-27 | collections.louvre.fr (images) | Lecture de robots.txt | robots.txt interdit les images (.jpg, .png…) à ClaudeBot, anthropic-ai, GPTBot, ChatGPT-User | Images non téléchargées ; le site les affiche depuis le Louvre |
+| 2026-11-27 | collections.louvre.fr/recherche | Recherche « Kairouan » | HTTP 429, puis vérification anti-robot (« WADP - I am not a robot ») | Abandonné, non contourné |
+| 2026-11-27 | collections.louvre.fr (*.json) | Lecture de notices par ark (`scripts/louvre_notice.py`) | Accessible (TN-0044, TN-0045 : images trouvées, droits réservés) | Utilisable pour des arks connus |
+| 2026-11-27 | web.archive.org/save | Archivage des 44 notices du Louvre (1 demande / 10 s) | 44 captures réussies | Fait (`data/archives.csv`) |
+| 2026-11-27 | britishmuseum.org | Notices BM | HTTP 403, Cloudflare (« Just a moment… ») | Arrêté, non contourné |
+| 2026-11-27 | britishmuseum.org via Wayback | Captures anciennes (CDX), contrôle du robots.txt d'époque | Captures 2021-2026 pour 8 notices sur 15 ; robots.txt de novembre 2026 interdit ClaudeBot, anthropic-ai, Claude-Web | Abandonné ; rien versé au dépôt |
+| 2026-11-27 | christies.com | Recherche web limitée au domaine | Domaine refusé aux agents d'Anthropic | Exclu, y compris par copies archivées |
+| 2026-11-27 | gazette-drouot.com, drouot.com | Accueil et robots.txt | Cloudflare | Arrêté |
+| 2026-11-27 | millon.com | Accueil | Vérification anti-robot ; recherche interdite par robots.txt | Arrêté |
+| 2026-11-27 | liveauctioneers.com | robots.txt | Protection Incapsula | Arrêté |
+| 2026-11-27 | invaluable.com, pba-auctions.com | robots.txt | Pages de recherche interdites | Lots trouvés par moteur de recherche, pages de lots lues |
+| 2026-11-27 | sothebys.com, bonhams.com, coutaubegarie.com | Pages de lots trouvées par moteur de recherche | Accessibles ; résultats Sotheby's réservés aux comptes | 13 lignes dans `data/marche_art.csv`, 12 captures Wayback |
+| 2026-11-27 | artcurial.com | Recherche web | Pas d'antique tunisien trouvé | — |
+| 2026-11-27 | commons.wikimedia.org | API (recherche, imageinfo) | Accessible ; planches Davis 1863 (domaine public) ; 1 limite de débit (429) | TN-0012, TN-0013 illustrées |
+| 2026-11-27 | archive.org | Métadonnées, OCR de Davis 1863 et du CIS I | Accessible | 251 stèles du Louvre reliées à une planche (probable) |
+| 2026-11-27 | gallica.bnf.fr | API SRU (recherche CIS) | HTTP 403 | Arrêté |
+| 2026-11-27 | query.wikidata.org | SPARQL (numéros BM) | Accessible ; 1 seul objet trouvé | Peu utile |
+| 2026-11-27 | artsandculture.google.com | Page d'un objet BM (TN-0002) | Accessible ; photo © Trustees of the British Museum | Lien seulement |
+| 2026-11-27 | web.archive.org/save | Pages Commons des planches Davis | HTTP 520 | À relancer |
+| 2026-11-27 | web.archive.org/save | Pages archive.org | HTTP 523 (pages d'Internet Archive non archivables) | Normal, abandonné |
+| 2026-11-27 | JORT local (PDFs-legislation-tunisie) | Recherche des textes patrimoniaux et des ratifications | Textes trouvés (loi 94-35, décret-loi 2011-43, ratifications) ; adhésion à UNIDROIT 1995 non trouvée | Page « Textes juridiques » |
+| 2026-11-27 | JORT 1940-1943 (édition arabe) | OCR tesseract ara+fra des sommaires (`scripts/ocr_jort.sh`) | En cours ; premiers textes visant les Juifs repérés | Suite dans `data/brut/jort_1940_1943_juifs.csv` |
+| 2026-11-27 | gh repo create | Création du dépôt public | Refusée deux fois par les permissions, puis créée sur demande explicite | Fait |
