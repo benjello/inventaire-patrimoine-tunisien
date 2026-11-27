@@ -36,9 +36,9 @@ select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset
 .card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
 .card .thumb{grid-row:1 / span 9;margin:0}
 .card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
-.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;max-width:180px}
 .card .body{display:grid;gap:8px;min-width:0}
-@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+@media (max-width:620px){.card .thumb figcaption{max-width:none}.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
 .card.cible{outline:3px solid var(--tyr);outline-offset:3px}
 .card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
