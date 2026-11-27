@@ -1,0 +1,44 @@
+# Backlog
+
+État au 27 novembre 2026. Aucune donnée personnelle ici : les coordonnées nominatives et le suivi des envois sont dans `prive/` (non publié).
+
+## Démarches auprès des institutions
+
+Les lettres complètes et les procédures (délais, recours) sont dans le document de travail du projet.
+
+- [ ] **British Museum, demande FOI** (Freedom of Information Act 2000). Liste des objets de provenance tunisienne, dossiers d'acquisition de l'inscription de Dougga (1852,0305.1-2), du Trésor de Carthage (legs Franks 1897) et du matériel Davis (1857-1860), correspondance sur les restitutions depuis 2000.
+  - Envoi : formulaire https://www.britishmuseum.org/contact, objet « Freedom of Information request » (vérifier si https://www.britishmuseum.org/governance donne une adresse FOI dédiée), ou courrier à Great Russell Street, London WC1B 3DG. Option publique : WhatDoTheyKnow.
+  - Délai : 20 jours ouvrés. Puis réexamen interne, puis plainte à l'ICO dans les 6 semaines.
+- [ ] **Louvre, demande de documents administratifs** (CRPA, art. L.311-1 et s.). Registres d'inventaire, dossiers d'œuvre, procès-verbaux d'acquisition, correspondance avec le Service des antiquités de Tunisie, documents sur les stèles Pricot de Sainte-Marie et le Magenta, demandes de restitution depuis 2000.
+  - Envoi : recommandé avec AR au Président-directeur, Musée du Louvre, 75058 Paris Cedex 01 ; copies à la Délégation aux archives du Louvre et à prada@culture.gouv.fr (transmission obligatoire, art. L.114-2).
+  - Délai : 1 mois (silence = refus). Puis CADA dans les 2 mois (https://www.cada.fr/formulaire-de-saisine, cada@cada.fr), puis tribunal administratif.
+- [ ] **Demandes de recherche aux services de documentation du Louvre** : DAGER-Documentation@louvre.fr (antiquités grecques, étrusques, romaines), DocumentationDAO@louvre.fr (antiquités orientales), DAI-Documentation@louvre.fr (arts de l'Islam).
+- [ ] **British Museum, départements Middle East et Greece and Rome** : demande de recherche par le formulaire de contact.
+- [ ] **Ministère de la Culture, mission provenance** : provenance@culture.gouv.fr, procédure de la loi de 2026 et pièces attendues.
+- [ ] **Institut national du patrimoine, Tunis** : courrier postal (04 place du Château, 1008 Tunis), version arabe à préparer. Seul l'État tunisien peut demander une restitution.
+- [ ] Pistes suivantes : BnF (stèles Pricot de Sainte-Marie), Archives diplomatiques de Nantes (fonds de la Résidence générale de Tunis), autres musées britanniques soumis au FOIA.
+- [ ] Reporter chaque réponse reçue comme source dans les fiches concernées.
+
+## Collecte
+
+- [ ] Fusionner les sources secondaires pour les musées bloquants (`data/brut/secondaires_lot1.json`) après dédoublonnage.
+- [ ] Fusionner le relevé Wayback du British Museum (`data/brut/british_museum_wayback.json`), avec pour chaque notice la capture utilisée et le robots.txt de la même date.
+- [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's exclu (refus explicite des agents IA) ; double référence (URL d'origine et capture datée).
+- [ ] Relevé manuel : pages des sites bloquants (British Museum, Drouot, Millon) enregistrées à la main par le porteur du projet, puis dépouillées.
+- [ ] Ajouter à l'inventaire l'inscription de Dougga (BM 1852,0305.1-2), le Trésor de Carthage (BM, partie au Louvre) et le Tarif de Marseille.
+- [ ] Dédoublonner : fiches islamiques du Louvre contre les lots Louvre précédents ; stèles H1-H4 de Leyde contre les stèles CIS. Séparer les fiches de lot (lot Venturini, reliefs de Florence).
+- [ ] Résultat de l'OCR du JORT 1940-1943 (biens des Juifs de Tunisie) : `data/brut/jort_1940_1943_juifs.csv`.
+
+## Histoires
+
+- [ ] Réécrire `docs/histoires.html` à partir de `data/brut/histoires_dossiers.md` en séparant faits établis, points discutés et hypothèses.
+- [ ] Corriger `data/brut/acteurs_sorties.md` : le fouilleur des années 1860 est Muhammad Khaznadar (1840-1929), fils de Mustapha, et non Mohammed Khaznadar (1810-1889).
+- [ ] Ajouter éventuellement l'histoire de Nathan Davis (1856-1859).
+- [ ] Sources non lues (blocages non contournés) : HAL, OpenEdition (dont M. Bacha), Heidelberg, Persée (Berger, Lancel), Moumni en texte intégral.
+
+## Site
+
+- [ ] Appliquer le design choisi (proposé : accueil A, carte B en dessous, style C pour les fiches et la frise).
+- [ ] Champ « qui a fait sortir l'objet, à quel titre ».
+- [ ] Export Wikidata.
+- [ ] Choisir une licence (proposé : CC BY 4.0 pour les données, MIT pour le code).

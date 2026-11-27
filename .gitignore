@@ -2,3 +2,6 @@
 pages/
 images/
 *.partial.csv
+
+# Notes privées : coordonnées, brouillons de courriers nominatifs, suivi des envois
+prive/
