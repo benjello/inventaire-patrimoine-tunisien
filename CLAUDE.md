@@ -40,3 +40,9 @@ Liste JSON d'objets avec : `url`, `titre`, `type`, `epoque`, `datation`, `descri
 ## Commits
 
 Messages en français. Avant de pousser : `git pull --rebase origin main` (plusieurs sessions écrivent dans le dépôt).
+
+## Qui fait quoi (éviter le travail en double)
+
+- **Session en ligne** : pages du site (`docs/*.html`), fusion des lots (`scripts/fusion.py`, `data/fiches.*`), documents de démarches.
+- **Session sur l'ordinateur du porteur du projet** : tout ce qui demande la machine (OCR du JORT, lecture intégrale des catalogues d'archive.org, archivage Wayback, scripts locaux). Elle écrit dans `data/brut/`, `scripts/` et `JOURNAL.md` seulement.
+- Toujours `git pull --rebase origin main` avant de modifier un fichier.
