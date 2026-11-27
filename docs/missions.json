@@ -1,0 +1,171 @@
+[
+ {
+  "id": "bm",
+  "titre": "Enregistrer les notices du British Museum",
+  "pourquoi": "Le site du British Museum refuse la lecture automatique ; vous pouvez le consulter normalement.",
+  "comment": [
+   "Ouvrir la notice (recherche par numéro sur britishmuseum.org/collection).",
+   "Enregistrer la page (Ctrl+S ou « Imprimer en PDF »).",
+   "L'envoyer en renseignement, avec le numéro de fiche TN-xxxx."
+  ],
+  "liste": "bm",
+  "liens": [
+   [
+    "Collection en ligne",
+    "https://www.britishmuseum.org/collection"
+   ]
+  ],
+  "niveau": "Facile, quelques minutes par objet"
+ },
+ {
+  "id": "photo",
+  "titre": "Photographier un objet lors d'une visite",
+  "pourquoi": "80 fiches n'ont pas d'image. Une photo prise par vous, sous licence libre, peut les illustrer.",
+  "comment": [
+   "Choisir un objet dans la liste « Sans image » ci-dessous, dans un musée où vous passez.",
+   "Photographier sans flash si le règlement du musée l'autorise, et photographier aussi le cartel.",
+   "Déposer la photo sur Wikimedia Commons, puis envoyer le lien."
+  ],
+  "liens": [
+   [
+    "Wikimedia Commons",
+    "https://commons.wikimedia.org/wiki/Special:UploadWizard"
+   ]
+  ],
+  "niveau": "Lors d'une visite"
+ },
+ {
+  "id": "judaica",
+  "titre": "Repérer les objets du patrimoine juif tunisien dans les musées étrangers",
+  "pourquoi": "Objets rituels, manuscrits et textiles des synagogues de Tunis, Djerba ou Sousse font partie du patrimoine national. Dix sont déjà recensés ; beaucoup de musées ne sont pas encore dépouillés.",
+  "comment": [
+   "Chercher « Tunisia », « Tunis », « Djerba » dans les collections en ligne : musée d'Israël, musée d'Art et d'Histoire du judaïsme (Paris), Jewish Museum (New York), Jewish Museum London, Yad Ben-Zvi.",
+   "Relever pour chaque objet : numéro, lieu d'origine, date et mode d'entrée au musée, donateur ou vendeur.",
+   "Envoyer en renseignement, avec le lien de la notice."
+  ],
+  "liens": [
+   [
+    "Musée d'Israël",
+    "https://www.imj.org.il/en/collections"
+   ],
+   [
+    "mahJ",
+    "https://www.mahj.org/fr/decouvrir-collections-betsalel"
+   ],
+   [
+    "The Jewish Museum",
+    "https://thejewishmuseum.org/collection"
+   ]
+  ],
+  "niveau": "Facile, en ligne"
+ },
+ {
+  "id": "ventes",
+  "titre": "Repérer des objets tunisiens dans les ventes aux enchères",
+  "pourquoi": "Drouot, la Gazette Drouot et Millon bloquent la lecture automatique. Une veille humaine permet d'alerter avant une vente.",
+  "comment": [
+   "Chercher « Tunisie », « Carthage », « Kairouan », « punique », « beylical » dans les ventes à venir ou passées.",
+   "Enregistrer la page du lot et noter la date de vente, l'estimation et la provenance annoncée.",
+   "Envoyer en renseignement. Ne pas contacter la maison de ventes au nom du projet."
+  ],
+  "liens": [
+   [
+    "Drouot",
+    "https://www.drouot.com"
+   ],
+   [
+    "Millon",
+    "https://www.millon.com"
+   ]
+  ],
+  "niveau": "Régulier, dix minutes par semaine"
+ },
+ {
+  "id": "articles",
+  "titre": "Résumer des articles que nous ne pouvons pas lire",
+  "pourquoi": "Persée, HAL et OpenEdition refusent la lecture automatique. Ces articles éclairent les sorties les plus contestées.",
+  "comment": [
+   "Lire l'article et relever, avec la page, ce qui concerne la sortie des objets : dates, autorisations, acheteurs.",
+   "Envoyer en renseignement."
+  ],
+  "articles": [
+   "Ph. Berger, note sur les inscriptions puniques de l'exposition d'Utique, Comptes rendus de l'Académie des inscriptions (CRAI), 1881",
+   "L. Poinssot, sur la reconstruction du mausolée de Dougga, CRAI, 1910, p. 780-787",
+   "S. Lancel, sur les stèles du Magenta, CRAI, 1995",
+   "M. Bacha, Patrimoine et monuments en Tunisie, 1881-1920 (Presses universitaires de Rennes)",
+   "R. Moumni, articles sur Muhammad Khaznadar, Muqarnas 37 et 38 (2020-2021)"
+  ],
+  "liens": [
+   [
+    "Persée",
+    "https://www.persee.fr"
+   ],
+   [
+    "OpenEdition Books",
+    "https://books.openedition.org"
+   ]
+  ],
+  "niveau": "Lecture savante, une heure par article"
+ },
+ {
+  "id": "lectures-plus",
+  "titre": "Lire les ouvrages de référence sur les grandes sorties",
+  "pourquoi": "Ces livres contiennent probablement les réponses sur les autorisations et les pertes, mais ne sont pas en accès libre.",
+  "comment": [
+   "Relever, avec la page, ce qui concerne la sortie des objets : autorisations du bey, nombre d'objets, pertes, acheteurs.",
+   "Envoyer en renseignement."
+  ],
+  "articles": [
+   "J. Freed, Bringing Carthage Home: The Excavations of Nathan Davis, 1856-1859, Oxbow, 2011",
+   "M. Guérout, J.-P. Laporte, H. Bénichou-Safar, Le Magenta, du naufrage à la redécouverte, 2000",
+   "Corpus Inscriptionum Semiticarum, Pars I, tome II, planches, fascicule 1 (Gallica) : planche de chaque stèle du Louvre"
+  ],
+  "liens": [
+   [
+    "Gallica",
+    "https://gallica.bnf.fr"
+   ]
+  ],
+  "niveau": "Bibliothèque, une demi-journée"
+ },
+ {
+  "id": "archives",
+  "titre": "Chercher les autorisations de fouille et d'exportation dans les archives",
+  "pourquoi": "Le texte des autorisations du bey (Davis 1856, Pricot de Sainte-Marie 1874, Utique 1881) n'a jamais été retrouvé.",
+  "comment": [
+   "Archives diplomatiques de Nantes : fonds du consulat puis de la Résidence générale de France à Tunis.",
+   "The National Archives (Londres) : dépêches de Nathan Davis au Foreign Office, série FO 102.",
+   "Archives nationales de Tunisie : fonds du Service des antiquités, autorisations d'exportation, dossiers des ingénieurs des fouilles (dont un « M. Lepage », cité pour la mosaïque d'El Djem vendue chez Sotheby's).",
+   "Archives centrales du British Museum : dossiers d'acquisition de Davis (1857-1860) et de la collection Reade (1852).",
+   "Archives nationales de Tunisie : correspondance beylicale.",
+   "Envoyer la cote et une photo du document, si la salle de lecture l'autorise."
+  ],
+  "liens": [
+   [
+    "Archives diplomatiques",
+    "https://www.diplomatie.gouv.fr/fr/archives-diplomatiques/"
+   ],
+   [
+    "The National Archives, FO 102/62",
+    "https://beta.nationalarchives.gov.uk/catalogue/id/C3983637"
+   ]
+  ],
+  "niveau": "Sur place, une demi-journée"
+ },
+ {
+  "id": "leyde",
+  "titre": "Identifier les statues d'Utique conservées à Leyde",
+  "pourquoi": "Huit statues d'Utique sont signalées au Rijksmuseum van Oudheden ; quatre seulement sont identifiées avec leur numéro.",
+  "comment": [
+   "Lors d'une visite, ou dans le catalogue du musée, relever les statues d'Utique et leur numéro d'inventaire.",
+   "Envoyer en renseignement."
+  ],
+  "liens": [
+   [
+    "Rijksmuseum van Oudheden",
+    "https://www.rmo.nl"
+   ]
+  ],
+  "niveau": "Lors d'une visite"
+ }
+]

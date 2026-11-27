@@ -53,6 +53,5 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] Choisir une licence (proposé : CC BY 4.0 pour les données, MIT pour le code).
 
 - [x] Relevé du JORT 1940-1943 (édition arabe) : 16 textes visant les Juifs dans `data/brut/jort_1940_1943_juifs.csv` (note : `jort_1940_1943_juifs_LISEZMOI.md`).
-- [ ] Vérifier sur les scans les dates de signature et les intitulés (OCR bruité, confiance moyenne ou faible).
-- [ ] Retrouver les textes manquants : décret du 26 juin 1941, recensement d'août 1941, administrateurs provisoires d'octobre 1942. Source : édition française du JORT sur Gallica, à consulter à la main (Gallica bloque la lecture automatique).
-- [ ] Intégrer le relevé dans `data/brut/spoliations_juifs_tunisie.md` et dans une page du site.
+- [ ] ~~Vérification et compléments du relevé JORT~~ : hors périmètre. Le projet porte sur le patrimoine national, pas sur les biens des particuliers (décision du 27/11/2026). Le relevé reste en contexte.
+- [ ] Patrimoine juif tunisien : recenser les objets d'art et de culte (synagogues de Tunis, Djerba, Sousse ; manuscrits, textiles, orfèvrerie) conservés à l'étranger que la Tunisie pourrait revendiquer, avec leur mode de sortie. Dépouiller musée d'Israël, mahJ, Jewish Museum (New York et Londres), Yad Ben-Zvi.

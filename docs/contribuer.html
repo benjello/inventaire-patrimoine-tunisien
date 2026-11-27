@@ -77,6 +77,15 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .todo .m{font-size:13px;color:var(--muted);flex:1 1 200px;min-width:0}
 .todo a{font-size:13.5px;white-space:nowrap}
 .counts{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.missions{display:grid;gap:12px}
+.mission{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:0}
+.mission summary{cursor:pointer;padding:12px 14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;list-style:none}
+.mission summary::-webkit-details-marker{display:none}
+.mission summary b{flex:1 1 260px;font-size:15.5px}
+.mission summary small{color:var(--muted);font-size:13px}
+.mission .in{padding:0 14px 14px;display:grid;gap:8px}
+.mission ol,.mission ul{margin:0;padding-left:20px;display:grid;gap:3px;font-size:14.5px}
+.mission p{margin:0;font-size:14.5px}
 </style>
 </head>
 <body><main class="wrap">
@@ -104,6 +113,12 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <article class="way"><h3>Comment ça marche</h3>
 <p>Les contributions passent par les tickets du dépôt GitHub du projet, publics et horodatés : chacun peut voir ce qui a été proposé et ce qui en a été fait. Il faut un compte GitHub, gratuit.</p>
 <p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p></article>
+</section>
+
+<section>
+<h2>Missions</h2>
+<p class="counts">Des tâches précises, à faire à la main, que nous ne pouvons pas faire nous-mêmes. Choisissez-en une, puis envoyez le résultat avec le bouton de la mission.</p>
+<div class="missions" id="missions"></div>
 </section>
 
 <section>
@@ -136,5 +151,15 @@ fetch("fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{data=d;
   const n=k=>d.filter(TESTS[k]).length;
   document.getElementById("counts").textContent=`${d.length} fiches : ${n("img")} sans image, ${n("sortie")} sans date ni mode de sortie, ${n("acteurs")} sans acteur connu.`;
   show()}).catch(()=>document.getElementById("counts").textContent="Impossible de charger les fiches.");
+fetch("missions.json",{cache:"no-cache"}).then(r=>r.json()).then(ms=>{
+  const ml=m=>REPO+"?"+new URLSearchParams({template:"renseignement.yml",title:"[Mission] "+m.titre.slice(0,90)}).toString();
+  const bm=()=>data.filter(r=>/British Museum/.test(r.institution)).map(r=>`<li>${esc(r.id)} · ${esc(r.titre)}${r.num_inventaire?" · n° "+esc(r.num_inventaire):""}</li>`).join("");
+  document.getElementById("missions").innerHTML=ms.map(m=>`<details class="mission"><summary><b>${esc(m.titre)}</b><small>${esc(m.niveau)}</small></summary><div class="in">
+   <p>${esc(m.pourquoi)}</p><ol>${m.comment.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>
+   ${m.articles?`<ul>${m.articles.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
+   ${m.liste==="bm"?`<details><summary>Objets concernés</summary><ul>${bm()}</ul></details>`:""}
+   <p>${(m.liens||[]).map(l=>`<a href="${esc(l[1])}" rel="noopener">${esc(l[0])}</a>`).join(" · ")}</p>
+   <a class="btn" href="${esc(ml(m))}" rel="noopener">Envoyer le résultat</a></div></details>`).join("");
+});
 </script>
 </body></html>
