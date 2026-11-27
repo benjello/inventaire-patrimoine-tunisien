@@ -15,7 +15,7 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - **Images :** jamais téléchargées depuis le Louvre (robots.txt). Le site les affiche depuis le musée, avec leur crédit.
 - **Données personnelles :** aucune dans le dépôt public. Coordonnées nominatives, courriers signés et suivi des envois vont dans `prive/` (ignoré par git).
 - **Droit tunisien :** à respecter en toutes circonstances (Code du patrimoine, loi 94-35).
-- **Restitution :** seule l'État tunisien peut la demander ; le projet prépare les dossiers.
+- **Restitution :** seul l'État tunisien peut la demander ; le projet prépare les dossiers.
 
 ## Structure
 

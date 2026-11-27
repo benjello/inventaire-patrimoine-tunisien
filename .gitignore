@@ -5,3 +5,5 @@ images/
 
 # Notes privées : coordonnées, brouillons de courriers nominatifs, suivi des envois
 prive/
+
+__pycache__/
