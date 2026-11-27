@@ -30,7 +30,8 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] British Museum : passer par le relevé manuel (pages enregistrées par le porteur du projet) et par la demande FOI.
 - [ ] Règles Wayback : copie utilisée seulement si le robots.txt archivé à la même date l'autorisait ; texte et métadonnées seulement, aucune image ; jamais le site actuel qui bloque ; Christie's et British Museum exclus (leur robots.txt actuel refuse explicitement les agents IA) ; vérifier le robots.txt actuel de tout autre site avant usage ; double référence (URL d'origine et capture datée).
 - [ ] Relevé manuel : pages des sites bloquants (British Museum, Drouot, Millon) enregistrées à la main par le porteur du projet, puis dépouillées.
-- [ ] Dédoublonner : fiches islamiques du Louvre contre les lots Louvre précédents ; stèles H1-H4 de Leyde contre les stèles CIS. Séparer les fiches de lot (lot Venturini, reliefs de Florence).
+- [x] Dédoublonnage (`scripts/doublons.py`, 27/11/2026) : aucun doublon entre les 224 fiches ; les paires proches sont des stèles distinctes (numéros CIS différents).
+- [ ] Séparer les fiches de lot (lot Venturini, reliefs de Florence) en fiches par objet.
 - [ ] OCR du JORT 1940-1943 (textes visant les Juifs de Tunisie) : en cours. Édition arabe seulement (OCR tesseract `ara`), sommaires d'abord puis numéros concernés ; premiers résultats : statut des Juifs (JORT 1940, n° 145), mesures de 1941. Sortie : `data/brut/jort_1940_1943_juifs.csv`, chaque ligne à vérifier sur le scan.
 - [ ] Louvre, Arts de l'Islam : la page de recherche de collections.louvre.fr affiche une vérification anti-robot (non contournée). Relevé possible seulement à partir de numéros d'ark connus.
 - [ ] Wayback : relancer l'archivage des deux pages Commons des planches Davis (échec HTTP 520). Les pages archive.org ne s'archivent pas (HTTP 523), c'est normal.
