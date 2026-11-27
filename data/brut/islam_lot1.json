@@ -396,7 +396,7 @@
   "licence_image": "© Musée du Louvre / Claire Tabbagh (photo)",
   "biblio": "",
   "fiabilite": "B",
-  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier."
+  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier. Série Dougga plus large observée au Louvre : AFI 1474, 1478, 1493, 1558, 1642, 1653, 1659 (et sans doute d'autres)."
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010316182",
@@ -417,7 +417,7 @@
   "licence_image": "© Musée du Louvre / Claire Tabbagh (photo)",
   "biblio": "",
   "fiabilite": "B",
-  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier."
+  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier. Série Dougga plus large observée au Louvre : AFI 1474, 1478, 1493, 1558, 1642, 1653, 1659 (et sans doute d'autres)."
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010316200",
@@ -438,7 +438,7 @@
   "licence_image": "© Musée du Louvre / Claire Tabbagh (photo)",
   "biblio": "",
   "fiabilite": "B",
-  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier."
+  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier. Série Dougga plus large observée au Louvre : AFI 1474, 1478, 1493, 1558, 1642, 1653, 1659 (et sans doute d'autres)."
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010316365",
@@ -459,7 +459,7 @@
   "licence_image": "© Musée du Louvre / Claire Tabbagh (photo)",
   "biblio": "",
   "fiabilite": "B",
-  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier."
+  "note": "Provenance (fiche) : « Dougga (=Thugga) (Maghreb->Tunisie) ». Ni datation ni mode d'acquisition. Série AFI (fonds de l'ancien département des Objets d'art / inventaire AFI) : probablement ramassage de surface d'époque coloniale, à vérifier. Série Dougga plus large observée au Louvre : AFI 1474, 1478, 1493, 1558, 1642, 1653, 1659 (et sans doute d'autres)."
  },
  {
   "url": "https://collections.louvre.fr/ark:/53355/cl010322593",
@@ -1048,5 +1048,89 @@
   "biblio": "",
   "fiabilite": "C",
   "note": "Citation : « Today, most of the remaining pages are preserved in Raqqada, a few kilometres from Qayrawan (present-day Tunisia). » Attribution de période à l'Andalus omeyyade par la fiche. Provenance/acquisition non indiquées."
+ },
+ {
+  "url": "https://data.fitzmuseum.cam.ac.uk/id/object/17561",
+  "titre": "Panneau de carreaux",
+  "type": "Panneau de carreaux (50 carreaux de faïence)",
+  "epoque": "Ottomane / beylicale (husseinite)",
+  "datation": "1800-1900",
+  "description": "Terre cuite moulée, peinte en turquoise, jaune, bleu, vert, cernée de brun sous glaçure blanche ; H. 151 cm, L. 78 cm. 50 carreaux (10 rangs de 5) : vase ailé d'où jaillit un bouquet, feuilles saz, rosettes, deux oiseaux, arc brisé sur colonnes.",
+  "site_origine": "Maison de Tunis (Tunisie)",
+  "num_inventaire": "C.2095-1928",
+  "institution": "The Fitzwilliam Museum",
+  "ville_pays": "Cambridge, Royaume-Uni",
+  "expose": "",
+  "date_sortie": "1906",
+  "mode_sortie": "Vente à Tunis (1906) puis legs au musée (1928)",
+  "acteurs": "Boccara père, Souk des Femmes, Tunis (marchand) ; Dr J. W. L. Glaisher FRS, Trinity College (acheteur, légataire)",
+  "url_image": "https://data.fitzmuseum.cam.ac.uk/imagestore/portfolio/F25982D9_7CB9_CFFF_028E_8BBFC531887C/681/661/large_C_2095_1928_1_201301_mfj22_mas.jpg",
+  "licence_image": "© The Fitzwilliam Museum, Cambridge",
+  "biblio": "",
+  "fiabilite": "A",
+  "note": "Provenance : panneau provenant d'une maison de Tunis où il ornait une pièce avec six panneaux semblables ; assemblé à partir de carreaux de plusieurs d'entre eux ; vendeur inconnu → Boccara père (Souk des Femmes, Tunis) → « sold by him for £13.0.0 in January 1906 » au Dr Glaisher. Credit line : « Dr J.W.L. Glaisher Bequest ». Démembrement d'un décor in situ : cas significatif."
+ },
+ {
+  "url": "https://data.fitzmuseum.cam.ac.uk/id/object/17563",
+  "titre": "Panneau de carreaux",
+  "type": "Panneau de carreaux (50 carreaux de faïence)",
+  "epoque": "Ottomane / beylicale (husseinite)",
+  "datation": "1800-1900",
+  "description": "Terre cuite moulée, peinte en rouge sombre, brun, bleu, turquoise et jaune sous glaçure blanche ; H. 151,2 cm, L. 82,7 cm. Partie haute : mosquée flanquée de minarets sous arc brisé ; partie basse : deux bouquets dans des vases, colonnade. Deux carreaux rapportés.",
+  "site_origine": "Maison de Tunis (Tunisie)",
+  "num_inventaire": "C.2096-1928",
+  "institution": "The Fitzwilliam Museum",
+  "ville_pays": "Cambridge, Royaume-Uni",
+  "expose": "",
+  "date_sortie": "1906",
+  "mode_sortie": "Vente à Tunis (1906) puis legs au musée (1928)",
+  "acteurs": "Boccara père, Souk des Femmes, Tunis (marchand) ; Dr J. W. L. Glaisher FRS (acheteur, légataire)",
+  "url_image": "https://data.fitzmuseum.cam.ac.uk/imagestore/portfolio/F25982D9_7CB9_CFFF_028E_8BBFC531887C/681/660/large_C_2096_1928_1_201301_mfj22_mas.jpg",
+  "licence_image": "© The Fitzwilliam Museum, Cambridge",
+  "biblio": "",
+  "fiabilite": "A",
+  "note": "Provenance : « From a house in Tunis; sold to Boccara père, Souk des Femmes, Tunisia; sold for £18.0.0 in January 2006 to Dr J.W.L. Glaisher » — « 2006 » est manifestement une coquille pour 1906 (cf. C.2095-1928 et legs 1928)."
+ },
+ {
+  "url": "https://www.diplomaticrooms.state.gov/?p=1690",
+  "titre": "Portrait en pied de Muhammad al-Sadiq, bey de Tunis",
+  "type": "Peinture (huile sur toile) – présent diplomatique beylical",
+  "epoque": "Beylicale (husseinite)",
+  "datation": "1865",
+  "description": "Huile sur toile ; 217,8 × 142,2 cm. Signé « Louis Simil » ; inscription « Simil, Calligaris et Compagnie ». Peint vraisemblablement d'après nature.",
+  "site_origine": "Cour beylicale de Tunis (lieu de création non précisé par la fiche)",
+  "num_inventaire": "RR-1981.0138",
+  "institution": "Diplomatic Reception Rooms, U.S. Department of State",
+  "ville_pays": "Washington, États-Unis",
+  "expose": "",
+  "date_sortie": "1865",
+  "mode_sortie": "Présent diplomatique du bey au président Andrew Johnson (30/10/1865)",
+  "acteurs": "Muhammad al-Sadiq Bey (donateur) ; Gén. Otman Hashem (envoyé spécial) ; Andrew Johnson (destinataire) ; Louis Augustin Simil (peintre)",
+  "url_image": "",
+  "licence_image": "",
+  "biblio": "",
+  "fiabilite": "A",
+  "note": "Plaque du cadre : souvenir offert en novembre 1865 par l'envoyé Gen. Otman Hashem, porteur de lettres de condoléances pour l'assassinat de Lincoln et de félicitations pour la fin de la guerre de Sécession (dates divergentes 30 oct./nov. 1865). Œuvre d'un peintre français : objet du patrimoine beylical plutôt qu'art tunisien stricto sensu. Sortie licite (don d'État)."
+ },
+ {
+  "url": "https://ncartmuseum.org/object/torah-finials/",
+  "titre": "Paire de rimonim (fleurons de Torah)",
+  "type": "Objet rituel juif (fleurons de Torah en argent)",
+  "epoque": "Ottomane / beylicale (husseinite) – judaïsme tunisien",
+  "datation": "1842/43 (d'après l'inscription, an [5]603)",
+  "description": "Argent fondu, ciselé, ajouré, filigrané ; H. 42,5 cm chacun, diam. 7,9 cm. Une hampe porte le nom du commanditaire, Yosef (Joseph) Harka ; l'autre la date [5]603.",
+  "site_origine": "Djerba, Tunisie (« a synagogue on Djerba »)",
+  "num_inventaire": "2018.3/a-b",
+  "institution": "North Carolina Museum of Art",
+  "ville_pays": "Raleigh, États-Unis",
+  "expose": "",
+  "date_sortie": "",
+  "mode_sortie": "Don (2018)",
+  "acteurs": "Marion Meyer-Robboy et Stanley Robboy (donateurs) ; Yosef Harka (commanditaire, 1842/43)",
+  "url_image": "https://learn.ncartmuseum.org/wp-content/uploads/2026/04/TUNISIAN-DJERBA-Pair-of-Torah-Finials-2018_3-ab-scaled-1.jpg",
+  "licence_image": "© North Carolina Museum of Art",
+  "biblio": "",
+  "fiabilite": "A",
+  "note": "Credit line : « Gift of Marion Meyer-Robboy and Stanley Robboy in honor of Lawrence J. Wheeler ». Provenance vide ; la page pédagogique (learn.ncartmuseum.org) dit qu'ils proviennent « a synagogue on Djerba », synagogue non nommée. Objet de dédicace synagogale sorti de Djerba à date inconnue : priorité pour enquête de provenance."
  }
 ]
