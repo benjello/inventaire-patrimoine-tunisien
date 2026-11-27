@@ -1,0 +1,197 @@
+[
+ {
+  "terme": "Carthage",
+  "motif": "Carthag",
+  "titre": "Carthage"
+ },
+ {
+  "terme": "Utique",
+  "motif": "Utique|Utica",
+  "titre": "Utique"
+ },
+ {
+  "terme": "Hadrumète (Sousse)",
+  "motif": "Hadrum|Sousse",
+  "titre": "Sousse"
+ },
+ {
+  "terme": "Dougga",
+  "motif": "Dougga|Thugga",
+  "titre": "Dougga"
+ },
+ {
+  "terme": "Kairouan",
+  "motif": "Kairouan",
+  "titre": "Kairouan"
+ },
+ {
+  "terme": "El Jem",
+  "motif": "El Djem|El Jem|Thysdrus",
+  "titre": "El Jem"
+ },
+ {
+  "terme": "Djerba",
+  "motif": "Djerba",
+  "titre": "Djerba"
+ },
+ {
+  "terme": "Sabra al-Mansuriya",
+  "motif": "Sabra",
+  "titre": "Sabra al-Mansuriya"
+ },
+ {
+  "terme": "Le Kef",
+  "motif": "Le Kef|Sicca",
+  "titre": "Le Kef"
+ },
+ {
+  "terme": "Nabeul",
+  "motif": "Nabeul",
+  "titre": "Nabeul"
+ },
+ {
+  "terme": "Tophet de Carthage",
+  "motif": "Tophet",
+  "titre": "Tophet de Carthage"
+ },
+ {
+  "terme": "Byrsa",
+  "motif": "Byrsa|Saint-Louis",
+  "titre": "Byrsa"
+ },
+ {
+  "terme": "Mausolée libyco-punique de Dougga",
+  "motif": "mausolée.*Dougga|Ateban",
+  "titre": "Mausolée libyco-punique de Dougga"
+ },
+ {
+  "terme": "Temple de Junon Caelestis",
+  "motif": "Caelestis",
+  "titre": "Temple de Junon Caelestis (Dougga)"
+ },
+ {
+  "terme": "Grande Mosquée de Kairouan",
+  "motif": "Grande Mosquée de Kairouan|Mosquée de Kairouan",
+  "titre": "Grande Mosquée de Kairouan"
+ },
+ {
+  "terme": "Coran bleu",
+  "motif": "Coran bleu",
+  "titre": "Coran bleu"
+ },
+ {
+  "terme": "Musée national du Bardo",
+  "motif": "Bardo",
+  "titre": "Musée national du Bardo"
+ },
+ {
+  "terme": "Évariste Pricot de Sainte-Marie",
+  "motif": "Pricot",
+  "titre": "Évariste Pricot de Sainte-Marie"
+ },
+ {
+  "terme": "Nathan Davis",
+  "motif": "Nathan Davis|\\bDavis\\b",
+  "titre": "Nathan Davis (archéologue)"
+ },
+ {
+  "terme": "Thomas Reade",
+  "motif": "\\bReade\\b",
+  "titre": "Thomas Reade"
+ },
+ {
+  "terme": "Mustapha Khaznadar",
+  "motif": "Khaznadar",
+  "titre": "Mustapha Khaznadar"
+ },
+ {
+  "terme": "Moncef Bey",
+  "motif": "Moncef",
+  "titre": "Moncef Bey"
+ },
+ {
+  "terme": "Alfred Louis Delattre",
+  "motif": "Delattre",
+  "titre": "Alfred Louis Delattre"
+ },
+ {
+  "terme": "Jean Émile Humbert",
+  "motif": "Humbert",
+  "titre": "Jean Émile Humbert"
+ },
+ {
+  "terme": "Caspar Reuvens",
+  "motif": "Reuvens",
+  "titre": "Caspar Reuvens"
+ },
+ {
+  "terme": "Charles Lavigerie",
+  "motif": "Lavigerie",
+  "titre": "Charles Lavigerie"
+ },
+ {
+  "terme": "Maurice d'Hérisson",
+  "motif": "Hérisson",
+  "titre": "Maurice d'Hérisson"
+ },
+ {
+  "terme": "Magenta (cuirassé)",
+  "motif": "Magenta",
+  "titre": "Magenta (1861)"
+ },
+ {
+  "terme": "Statut des Juifs (Vichy)",
+  "motif": "Vichy",
+  "titre": "Statut des Juifs (1940)"
+ },
+ {
+  "terme": "Musée du Louvre",
+  "motif": "Louvre",
+  "titre": "Musée du Louvre"
+ },
+ {
+  "terme": "British Museum",
+  "motif": "British Museum",
+  "titre": "British Museum"
+ },
+ {
+  "terme": "Metropolitan Museum of Art",
+  "motif": "Metropolitan",
+  "titre": "Metropolitan Museum of Art"
+ },
+ {
+  "terme": "Rijksmuseum van Oudheden",
+  "motif": "Rijksmuseum van Oudheden",
+  "titre": "Rijksmuseum van Oudheden"
+ },
+ {
+  "terme": "Victoria and Albert Museum",
+  "motif": "Victoria and Albert",
+  "titre": "Victoria and Albert Museum"
+ },
+ {
+  "terme": "Kunsthistorisches Museum",
+  "motif": "Kunsthistorisches",
+  "titre": "Kunsthistorisches Museum"
+ },
+ {
+  "terme": "Musée d'Art islamique de Doha",
+  "motif": "Islamic Art \\(Qatar|Art islamique.*Doha",
+  "titre": "Musée d'Art islamique de Doha"
+ },
+ {
+  "terme": "Jewish Museum (New York)",
+  "motif": "The Jewish Museum",
+  "titre": "Jewish Museum (New York)"
+ },
+ {
+  "terme": "Royal Ontario Museum",
+  "motif": "Royal Ontario",
+  "titre": "Musée royal de l'Ontario"
+ },
+ {
+  "terme": "Penn Museum",
+  "motif": "Penn Museum",
+  "titre": "Penn Museum"
+ }
+]
