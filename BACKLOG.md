@@ -38,7 +38,7 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] Marché de l'art : élargir l'échantillon (13 lots) ; sites bloqués non contournés : Gazette Drouot, drouot.com, Millon (Cloudflare), LiveAuctioneers (Incapsula) ; Christie's exclu ; recherche interdite par robots.txt chez Invaluable et Pierre Bergé.
 - [ ] CIS I : retrouver en ligne le fascicule 1 des planches du tome II (Tab. I à XVIII) pour relier les 251 stèles du Louvre à l'image de leur planche ; Gallica refuse les requêtes automatiques.
 
-- [ ] Dougga, temple de Caelestis : une guide affirme que des statues du temple sont au Louvre. Non confirmé (statues de culte en argent selon l'inscription de fondation ; aucune notice du Louvre lue ne cite le temple). Vérifier dans *Topographie religieuse de Thugga* (Ausonius, OpenEdition) et par question au DAGER (courrier A). Ne rien publier avant.
+- [x] Dougga, temple de Caelestis : une guide affirmait que les statues du temple sont au Louvre. Explication retenue avec le porteur du projet : l'inscription de fondation mentionne deux statues de culte en argent (Junon et Caelestis), très probablement fondues dès l'Antiquité ; aucune notice du Louvre lue ne cite le temple. Reste ouvert : présence éventuelle au Louvre d'autres sculptures de Dougga (question posée dans le courrier A au DAGER).
 
 ## Histoires
 
