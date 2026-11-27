@@ -108,7 +108,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <script>
 const REPO = "https://github.com/benjello/inventaire-patrimoine-tunisien";
 function el(t, txt, attrs) { const e = document.createElement(t); if (txt) e.textContent = txt; for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); return e; }
-fetch("fiches.json").then(r => r.json()).then(d => {
+fetch("fiches.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   const sans = d.filter(r => !r.url_image);
   document.getElementById("compte").textContent = sans.length + " objets sur " + d.length + " n'ont pas encore d'image. Cliquez sur un objet pour proposer une photo.";
   const parInst = {};

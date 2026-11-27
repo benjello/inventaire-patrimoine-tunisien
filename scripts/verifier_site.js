@@ -3,11 +3,16 @@
 const {chromium} = require('playwright');
 const pages = [
   ['index.html', '.card, article'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['maquettes/a-editorial.html', 'body'], ['maquettes/b-carte.html', 'svg'],
+  ['methode.html', 'h2'], ['contribuer.html', '#manque li'], ['maquettes/a-editorial.html', 'body'], ['maquettes/b-carte.html', 'svg'],
   ['maquettes/c-registre.html', 'body'],
 ];
 (async () => {
-  const b = await chromium.launch(); let ok = true;
+  const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
+  let ok = true;
+  // Les pages lisent docs/fiches.json : il doit être identique à data/fiches.json (sinon lancer scripts/fusion.py).
+  const a = fs.readFileSync(path.join(R, 'data/fiches.json')), d = fs.readFileSync(path.join(R, 'docs/fiches.json'));
+  if (!a.equals(d)) { ok = false; console.log('ÉCHEC docs/fiches.json diffère de data/fiches.json'); } else console.log('ok    docs/fiches.json à jour');
+  const b = await chromium.launch();
   for (const [u, sel] of pages) {
     for (const w of [390, 1280]) {
       const p = await b.newPage({viewport: {width: w, height: 900}}); const errs = [];
