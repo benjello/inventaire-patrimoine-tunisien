@@ -24,7 +24,7 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - `data/fiches.json`, `data/fiches.csv`, `docs/fiches.json` : les fiches (identifiants `TN-xxxx`, jamais renumérotés).
 - `data/brut/` : lots bruts avant fusion, dossiers de recherche (`histoires_dossiers.md`, `acteurs_biographies.md`, `spoliations_juifs_tunisie.md`).
 - `docs/` : le site (`index.html` accueil, `inventaire.html`, `histoires.html` généré par `scripts/histoires.py`, `presse.html`, `textes.html`, `methode.html`, `contribuer.html`, charte commune `site.css`).
-- `docs/ar/` : version arabe (accueil, récits, participer), générée par `scripts/accueil_ar.py`, `scripts/histoires.py` (texte dans `data/histoires_ar.json`) et `scripts/contribuer_ar.py`. Après une modification de la page française, relancer le script arabe correspondant. Points à faire relire : `traduction/relecture_ar.md`.
+- `docs/ar/` : version arabe (accueil, récits, participer), générée par `scripts/accueil_ar.py`, `scripts/histoires.py` (texte dans `data/histoires_ar.json`) et `scripts/contribuer_ar.py`. Après une modification de la page française, relancer le script arabe correspondant. Termes à traduire ou relire : source unique `traduction/termes.json`, publiée par `python3 -I scripts/termes.py` (écrit `docs/termes.json`, lu par la page Participer, et `traduction/relecture_ar.md`). À relancer après toute modification d'une page arabe ou l'examen d'un ticket « traduction ».
 - `maquettes/` : maquettes de travail, non publiées.
 - `outils/formulaire/` : relais du formulaire de contribution sans compte (Cloudflare Worker).
 - `scripts/` : outils réutilisables (voir `scripts/README.md`).

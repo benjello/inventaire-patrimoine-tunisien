@@ -7,7 +7,7 @@ Aucune donnée personnelle n'est demandée : pas d'adresse électronique, et le 
 ## Mise en place (une fois, par le porteur du projet)
 
 1. **Clé GitHub.** github.com > Settings > Developer settings > Fine-grained tokens > Generate. Dépôt : seulement `inventaire-patrimoine-tunisien`. Droits : *Issues* en lecture et écriture, *Contents* en lecture et écriture (pour les photos). Durée : un an.
-2. **Étiquettes** (déjà créées) : `via-formulaire`, `renseignement`, `photo`, `page`.
+2. **Étiquettes** (déjà créées) : `via-formulaire`, `renseignement`, `photo`, `page`, `traduction` (à créer si absente).
    **Protéger `main`** : Settings > Rules > New branch ruleset, cible `main`, cocher « Restrict updates » (sans contournement pour la clé du formulaire). Une clé qui fuiterait ne pourrait alors écrire que sur la branche `contributions`.
 3. **Cloudflare.** Créer un compte gratuit sur cloudflare.com.
    - Turnstile > Add site : domaine `benjello.github.io`, mode « Managed ». Noter la clé de site (publique) et la clé secrète.

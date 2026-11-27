@@ -3,7 +3,7 @@
 const {chromium} = require('playwright');
 const pages = [
   ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission'], ['presse.html', '.art'], ['ar/index.html', '.pc, .chrono li'], ['ar/histoires.html', '.story'], ['ar/contribuer.html', '.todo li, .mission'],
+  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission, .termes li'], ['presse.html', '.art'], ['ar/index.html', '.pc, .chrono li'], ['ar/histoires.html', '.story'], ['ar/contribuer.html', '.todo li, .mission, .termes li'],
 ];
 // Texte visible interdit sur le site public : chemins internes du dépôt et jargon de travail.
 const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\.md|BACKLOG\.md|\.py\b|tableur du projet|lot de recherche)/;
@@ -13,6 +13,8 @@ const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\
   // Les pages lisent docs/fiches.json : il doit être identique à data/fiches.json (sinon lancer scripts/fusion.py).
   const a = fs.readFileSync(path.join(R, 'data/fiches.json')), d = fs.readFileSync(path.join(R, 'docs/fiches.json'));
   if (!a.equals(d)) { ok = false; console.log('ÉCHEC docs/fiches.json diffère de data/fiches.json'); } else console.log('ok    docs/fiches.json à jour');
+  const ta = JSON.parse(fs.readFileSync(path.join(R, 'traduction/termes.json'))), td = JSON.parse(fs.readFileSync(path.join(R, 'docs/termes.json')));
+  if (JSON.stringify(ta) !== JSON.stringify(td)) { ok = false; console.log('ÉCHEC docs/termes.json diffère de traduction/termes.json (lancer scripts/termes.py)'); } else console.log('ok    docs/termes.json à jour');
   const b = await chromium.launch();
   for (const [u, sel] of pages) {
     for (const w of [390, 1280]) {

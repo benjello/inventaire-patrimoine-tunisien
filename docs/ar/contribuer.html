@@ -96,7 +96,10 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 #form input:focus-visible,#form textarea:focus-visible,#form select:focus-visible{outline:2px solid var(--tyr);outline-offset:1px}
 .types{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 18px}.types legend{font-weight:500;font-size:14.5px;margin-bottom:6px;padding:0}
 #form .types label,#form label.ok{display:flex;gap:8px;align-items:flex-start;font-weight:400}
-.photo-only{display:none;gap:14px}#form.is-photo .photo-only{display:grid}
+.photo-only,.trad-only{display:none;gap:14px}#form.is-photo .photo-only,#form.is-trad .trad-only{display:grid}#form.is-trad .no-trad{display:none}
+.termes .ar{font-family:"Noto Naskh Arabic",serif;font-size:16px}
+.termes .st{font:600 11px var(--mono);border-radius:99px;padding:2px 8px;background:var(--tyr-soft);color:var(--tyr);white-space:nowrap}
+.termes .st.relu{background:transparent;color:var(--muted);border:1px solid var(--rule)}
 .hp{position:absolute;left:-9999px}
 #form .btn{font-size:15px;padding:10px 20px;border:0;cursor:pointer}
 #form-msg{margin:0;font-size:14.5px}
@@ -131,8 +134,13 @@ h1{line-height:1.35}
 <fieldset class="types"><legend>ترسل</legend>
 <label><input type="radio" name="type" value="renseignement" checked> معلومة</label>
 <label><input type="radio" name="type" value="photo"> صورة</label>
-<label><input type="radio" name="type" value="page"> صفحة لا يستطيع المشروع قراءتها</label></fieldset>
-<label>البطاقة المعنيّة <small>(اختياري، مثلًا TN-0010)</small><input name="fiche" pattern="TN-[0-9]{4}" placeholder="TN-0000" autocomplete="off"></label>
+<label><input type="radio" name="type" value="page"> صفحة لا يستطيع المشروع قراءتها</label>
+<label><input type="radio" name="type" value="traduction"> ترجمة</label></fieldset>
+<div class="trad-only">
+<label>المصطلح أو المقطع المراد ترجمته <small>(بالفرنسية، كما يظهر في الموقع)</small><input name="terme" maxlength="300" autocomplete="off"></label>
+<label>اللغة<select name="langue"><option value="arabe">العربية</option><option value="anglais">الإنجليزية</option></select></label>
+</div>
+<label class="no-trad">البطاقة المعنيّة <small>(اختياري، مثلًا TN-0010)</small><input name="fiche" pattern="TN-[0-9]{4}" placeholder="TN-0000" autocomplete="off"></label>
 <label>رسالتك<textarea name="message" rows="5" required minlength="10" placeholder="ما تعرفه، ما رأيته، الخطأ الذي يجب تصحيحه…"></textarea></label>
 <label>المصدر <small>(كتاب وصفحة، مقال، أرشيف، رابط)</small><input name="source" placeholder="المؤلّف، العنوان، السنة، الصفحة، أو عنوان موقع"></label>
 <div class="photo-only">
@@ -168,6 +176,13 @@ h1{line-height:1.35}
 <p>لا تضع فيها معطيات شخصية، لا معطياتك ولا معطيات غيرك (مشترون، باعة خواصّ): التذكرة علنية. يكفي اسم مستعار لنسبة الصورة.</p></article>
 </section>
 
+<section id="traduire">
+<h2>ساعد في الترجمة</h2>
+<p class="counts">للموقع نسخة عربية، ونسخة إنجليزية قيد الإعداد. لم تُراجَع الترجمة العربية بعدُ: إن بدا لك مصطلح غير موفّق، أو كنت تعرف الاستعمال التونسي، فاقترح أفضل منه. يمكنك أيضًا اقتراح ترجمة مصطلح أو مقطع غير موجود في القائمة.</p>
+<p><a class="btn" href="#" data-tpl="traduction">اقترح ترجمة</a></p>
+<p class="counts" id="t-counts">جارٍ تحميل المصطلحات…</p>
+<ul class="todo termes" id="termes"></ul>
+</section>
 <section>
 <h2>مهامّ</h2>
 <p class="counts">مهامّ محدّدة تُنجز يدويًّا ولا نستطيع القيام بها بأنفسنا. اختر واحدة، ثمّ أرسل النتيجة بزرّ المهمّة. نصوص المهامّ بالفرنسية.</p>
@@ -195,9 +210,9 @@ if(ACTIF){
   fm.hidden=false;document.getElementById("form-off").hidden=true;
   const s=document.createElement("script");s.src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=tsPret";s.async=true;document.head.appendChild(s);
   window.tsPret=()=>turnstile.render("#ts",{sitekey:C.turnstile,language:"ar"});
-  const maj=()=>fm.classList.toggle("is-photo",fm.type.value==="photo");
+  const maj=()=>{const tr=fm.type.value==="traduction";fm.classList.toggle("is-photo",fm.type.value==="photo");fm.classList.toggle("is-trad",tr);fm.message.minLength=tr?1:10};
   fm.addEventListener("change",maj);
-  const pre=()=>{const q=new URLSearchParams(location.search);if(q.get("type"))fm.type.value=q.get("type");if(q.get("fiche"))fm.fiche.value=q.get("fiche");maj()};pre();
+  const pre=()=>{const q=new URLSearchParams(location.search);if(q.get("type"))fm.type.value=q.get("type");if(q.get("fiche"))fm.fiche.value=q.get("fiche");if(q.get("terme"))fm.terme.value=q.get("terme");if(q.get("langue"))fm.langue.value=q.get("langue");maj()};pre();
   fm.addEventListener("submit",async e=>{e.preventDefault();const msg=document.getElementById("form-msg"),b=fm.querySelector("button");
     b.disabled=true;msg.textContent="جارٍ الإرسال…";
     try{const r=await fetch(C.relais,{method:"POST",body:new FormData(fm)});const j=await r.json();
@@ -210,7 +225,7 @@ if(ACTIF){
 <script>
 const REPO="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const link=(tpl,r)=>ACTIF?"?"+new URLSearchParams(Object.assign({type:tpl},r?{fiche:r.id}:{})).toString()+"#formulaire":REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{})).toString();
+const link=(tpl,r,x)=>ACTIF?"?"+new URLSearchParams(Object.assign({type:tpl},r?{fiche:r.id}:{},x||{})).toString()+"#formulaire":REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{},x?{title:`[Traduction] ${x.terme}`.slice(0,120),terme:x.terme}:{})).toString();
 document.querySelectorAll("[data-tpl]").forEach(a=>a.href=link(a.dataset.tpl));
 const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&!r.mode_sortie, acteurs:r=>!r.acteurs};
 const LABEL={img:"photo",sortie:"renseignement",acteurs:"renseignement"};
@@ -224,6 +239,12 @@ fetch("../fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{data=d;
   const n=k=>d.filter(TESTS[k]).length;
   document.getElementById("counts").textContent=`${d.length} بطاقة: ${n("img")} دون صورة، ${n("sortie")} دون تاريخ أو طريقة خروج، ${n("acteurs")} دون فاعل معروف.`;
   show()}).catch(()=>document.getElementById("counts").textContent="تعذّر تحميل البطاقات.");
+const ST={"à traduire":"للترجمة","à relire":"للمراجعة","relu":"رُوجع"};
+fetch("../termes.json",{cache:"no-cache"}).then(r=>r.json()).then(T=>{
+  const o={"à traduire":0,"à relire":1,"relu":2},n=s=>T.filter(t=>t.statut===s).length;
+  document.getElementById("t-counts").textContent=`${T.length} مصطلحًا في النسخة العربية: ${n("à traduire")} للترجمة، ${n("à relire")} للمراجعة، ${n("relu")} رُوجع. تُحيَّن القائمة مع كلّ تغيير في الموقع.`;
+  document.getElementById("termes").innerHTML=T.slice().sort((a,b)=>o[a.statut]-o[b.statut]).map(t=>`<li><span class="t" lang="fr" dir="ltr">${esc(t.fr)}</span><span class="ar" lang="ar" dir="rtl">${esc(t.ar||"—")}</span><span class="st${t.statut==="relu"?" relu":""}">${ST[t.statut]}</span><span class="m" lang="fr" dir="ltr">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">اقترح</a></li>`).join("");
+}).catch(()=>document.getElementById("t-counts").textContent="تعذّر تحميل المصطلحات.");
 fetch("../missions.json",{cache:"no-cache"}).then(r=>r.json()).then(ms=>{
   const ml=m=>REPO+"?"+new URLSearchParams({template:"renseignement.yml",title:"[Mission] "+m.titre.slice(0,90)}).toString();
   const bm=()=>data.filter(r=>/British Museum/.test(r.institution)).map(r=>`<li>${esc(r.id)} · ${esc(r.titre)}${r.num_inventaire?" · n° "+esc(r.num_inventaire):""}</li>`).join("");

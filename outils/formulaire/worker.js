@@ -27,10 +27,11 @@ export default {
     const txt = (k, max = 4000) => String(f.get(k) || "").trim().slice(0, max)
       .replace(/@/g, "@​")            // pas de mention GitHub involontaire
       .replace(/<!--|-->/g, "");
-    const type = ["renseignement", "photo", "page"].includes(f.get("type")) ? f.get("type") : "renseignement";
+    const type = ["renseignement", "photo", "page", "traduction"].includes(f.get("type")) ? f.get("type") : "renseignement";
     const fiche = /^TN-\d{4}$/.test(f.get("fiche") || "") ? f.get("fiche") : "";
     const message = txt("message"), source = txt("source", 1000), credit = txt("credit", 120), licence = txt("licence", 60);
-    if (message.length < 10) return rep(400, { erreur: "message trop court" });
+    const terme = txt("terme", 300), langue = ["arabe", "anglais"].includes(f.get("langue")) ? f.get("langue") : "arabe";
+    if (type === "traduction" ? !message || !terme : message.length < 10) return rep(400, { erreur: type === "traduction" ? "terme ou traduction manquant" : "message trop court" });
     if (type === "photo" && !source && !(f.get("photo") instanceof File)) return rep(400, { erreur: "photo ou lien manquant" });
 
     const gh = (chemin, opts = {}) => fetch(`https://api.github.com/repos/${env.REPO}${chemin}`, {
@@ -61,11 +62,15 @@ export default {
       lienPhoto = `https://github.com/${env.REPO}/blob/${BRANCHE}/${nom}`;
     }
 
-    const titre = `[${fiche || "nouveau"}] ${({ renseignement: "Renseignement", photo: "Photo proposée", page: "Page à lire" })[type]} (formulaire)`;
+    const titre = type === "traduction"
+      ? `[Traduction ${langue}] ${terme.slice(0, 80)} (formulaire)`
+      : `[${fiche || "nouveau"}] ${({ renseignement: "Renseignement", photo: "Photo proposée", page: "Page à lire" })[type]} (formulaire)`;
     const corps = [
       "_Envoyé sans compte GitHub depuis le formulaire du site. À vérifier avant toute intégration._", "",
-      fiche ? `**Fiche :** ${fiche}` : "**Fiche :** nouvel objet ou non précisée",
-      `**Type :** ${type}`, "", "**Message**", "", message, "",
+      type === "traduction" ? null : fiche ? `**Fiche :** ${fiche}` : "**Fiche :** nouvel objet ou non précisée",
+      `**Type :** ${type}`,
+      type === "traduction" ? `**Terme :** ${terme}\n**Langue :** ${langue}` : null,
+      "", type === "traduction" ? "**Traduction proposée**" : "**Message**", "", message, "",
       `**Source :** ${source || "non indiquée"}`,
       lienPhoto ? `**Photo :** ${lienPhoto}` : null,
       licence ? `**Licence déclarée :** ${licence}` : null,

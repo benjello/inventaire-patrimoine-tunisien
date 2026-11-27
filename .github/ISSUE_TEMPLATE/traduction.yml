@@ -1,0 +1,35 @@
+name: Traduction
+description: Proposer ou corriger la traduction d'un terme ou d'un passage du site (arabe, anglais)
+title: "[Traduction] "
+labels: ["traduction"]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci ! Ce ticket est public : n'y mettez pas de données personnelles."
+  - type: input
+    id: terme
+    attributes:
+      label: Terme ou passage
+      description: En français, tel qu'il apparaît sur le site, ou l'adresse de la page.
+    validations:
+      required: true
+  - type: dropdown
+    id: langue
+    attributes:
+      label: Langue
+      options:
+        - Arabe
+        - Anglais
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Traduction proposée
+    validations:
+      required: true
+  - type: textarea
+    id: raison
+    attributes:
+      label: Pourquoi (facultatif)
+      description: Usage tunisien, terme juridique, dictionnaire ou ouvrage de référence.

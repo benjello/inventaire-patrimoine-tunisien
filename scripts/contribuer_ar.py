@@ -93,6 +93,21 @@ T = [
  ('textContent="Impossible de charger les fiches."', 'textContent="تعذّر تحميل البطاقات."'),
  ('fetch("fiches.json"', 'fetch("../fiches.json"'),
  ('fetch("missions.json"', 'fetch("../missions.json"'),
+ ('value="traduction"> Une traduction</label>', 'value="traduction"> ترجمة</label>'),
+ ("Terme ou passage à traduire <small>(en français, tel qu'il apparaît sur le site)</small>", 'المصطلح أو المقطع المراد ترجمته <small>(بالفرنسية، كما يظهر في الموقع)</small>'),
+ ('Langue<select name="langue"><option value="arabe">Arabe</option><option value="anglais">Anglais</option></select>', 'اللغة<select name="langue"><option value="arabe">العربية</option><option value="anglais">الإنجليزية</option></select>'),
+ ('<h2>Aider à traduire</h2>', '<h2>ساعد في الترجمة</h2>'),
+ ("<p class=\"counts\">Le site existe aussi en arabe, et une version anglaise est en préparation. La traduction arabe n'a pas encore été relue : si un terme sonne faux, ou si vous connaissez l'usage tunisien, proposez mieux. Vous pouvez aussi proposer la traduction d'un terme ou d'un passage qui n'est pas dans la liste.</p>",
+  '<p class="counts">للموقع نسخة عربية، ونسخة إنجليزية قيد الإعداد. لم تُراجَع الترجمة العربية بعدُ: إن بدا لك مصطلح غير موفّق، أو كنت تعرف الاستعمال التونسي، فاقترح أفضل منه. يمكنك أيضًا اقتراح ترجمة مصطلح أو مقطع غير موجود في القائمة.</p>'),
+ ('data-tpl="traduction">Proposer une traduction</a>', 'data-tpl="traduction">اقترح ترجمة</a>'),
+ ('id="t-counts">Chargement des termes…</p>', 'id="t-counts">جارٍ تحميل المصطلحات…</p>'),
+ ('const ST={"à traduire":"à traduire","à relire":"à relire","relu":"relu"};', 'const ST={"à traduire":"للترجمة","à relire":"للمراجعة","relu":"رُوجع"};'),
+ ('`${T.length} termes de la version arabe : ${n("à traduire")} à traduire, ${n("à relire")} à relire, ${n("relu")} relus. Liste mise à jour à chaque changement du site.`',
+  '`${T.length} مصطلحًا في النسخة العربية: ${n("à traduire")} للترجمة، ${n("à relire")} للمراجعة، ${n("relu")} رُوجع. تُحيَّن القائمة مع كلّ تغيير في الموقع.`'),
+ ('<span class="t">${esc(t.fr)}</span>', '<span class="t" lang="fr" dir="ltr">${esc(t.fr)}</span>'),
+ ('<span class="m">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">Proposer</a>', '<span class="m" lang="fr" dir="ltr">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">اقترح</a>'),
+ ('textContent="Impossible de charger les termes."', 'textContent="تعذّر تحميل المصطلحات."'),
+ ('fetch("termes.json"', 'fetch("../termes.json"'),
 ]
 for a, b in T:
     if a not in t: raise SystemExit('Introuvable dans contribuer.html : ' + a[:90])

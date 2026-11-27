@@ -1,47 +1,48 @@
-# Version arabe : points à faire relire par un arabophone
+# Version arabe : termes à traduire ou à faire relire
 
-Les pages arabes ont été traduites depuis le français, avec l'aide d'un outil d'IA. Elles n'ont pas encore été relues. Ce qui suit liste les choix qui méritent un avis, du plus important au plus secondaire.
+Fichier généré par `scripts/termes.py` à partir de `traduction/termes.json`. Modifier le fichier JSON, pas celui-ci.
 
-Pages : `docs/ar/index.html` (accueil), `docs/ar/histoires.html` (récits), `docs/ar/contribuer.html` (participer).
-Sources des textes : `scripts/accueil_ar.py`, `data/histoires_ar.json`, `scripts/contribuer_ar.py`. Corriger là, puis relancer le script correspondant (`python3 -I scripts/histoires.py` pour les récits).
+Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 1 à traduire, 27 à relire, 0 relus.
 
-## 1. Termes du projet
+Les visiteurs proposent une traduction depuis la page Participer (section « Aider à traduire ») : la proposition arrive comme ticket GitHub avec l'étiquette « traduction ».
 
-| Français | Choix actuel | À trancher |
-|---|---|---|
-| Patrimoine tunisien à l'étranger | التراث التونسي في الخارج | ou « الموروث » |
-| Inventaire | الجرد | ou « القائمة الجردية » |
-| Fiche | بطاقة | usage courant en Tunisie ? |
-| Notice (du musée) | بطاقة المتحف | ou « الوصف الرسمي » |
-| Récits de départ | قصص الخروج | ou « حكايات الرحيل » |
-| Le droit | القانون | |
-| On en parle | في الإعلام | |
-| Nos sources | مصادرنا | |
-| Participer | شارك | |
-| Restitution | استرجاع / إرجاع | terme juridique tunisien usuel ? |
-| Établi / Discuté / Hypothèse | ثابت / محلّ نقاش / فرضية | |
-| Mode de sortie | طريقة الخروج | |
-| Acteur (fouilleur, donateur, marchand) | فاعل | peu naturel ; « متدخّل » ? |
-| Ticket (GitHub) | تذكرة | |
-| Données personnelles | معطيات شخصية | usage tunisien, « بيانات » au Machrek |
+## Mettre à jour
 
-## 2. Noms propres et lieux
+1. Une proposition est acceptée : corriger le texte arabe dans sa source (`scripts/accueil_ar.py`, `data/histoires_ar.json` ou `scripts/contribuer_ar.py`), relancer le script de la page, puis passer le terme à « relu » dans `traduction/termes.json` avec le numéro du ticket.
+2. Une page arabe change : relancer `python3 -I scripts/termes.py`, qui signale les traductions qui n'apparaissent plus.
+3. Un nouveau terme : l'ajouter à `traduction/termes.json` (statut « à traduire » s'il n'a pas encore de traduction).
 
-- Hadrumète : حضرموت (nom antique de Sousse) ; on a ajouté (سوسة) à l'accueil.
-- Dougga : دقّة ; Utique : أوتيك ; Kairouan : القيروان ; Carthage : قرطاج.
-- Le Magenta : السفينة «ماجنتا» ; Toulon : طولون.
-- Thomas Reade : توماس ريد ; Nathan Davis : ناثان ديفيس ; Louis Poinssot : لويس بوانسو ; Khaznadar : خزندار ; Moncef Bey : المنصف باي ; Djellouli : الجلولي.
-- Musées : اللوفر، المتحف البريطاني، متحف المتروبوليتان.
-- Titres d'œuvres : «إيروس قاطف العنب» (L'Amour vendangeur), «إيروسات الصيّادين» (Les Amours pêcheurs) : traductions libres, à confirmer ou à remplacer par les titres arabes en usage au Bardo.
+## Termes
 
-## 3. Étiquettes des récits
+| Français | Arabe | Statut | Remarque |
+|---|---|---|---|
+| Patrimoine tunisien à l'étranger | التراث التونسي في الخارج | à relire | ou « الموروث » |
+| Inventaire | الجرد | à relire | ou « القائمة الجردية » |
+| Fiche | بطاقة | à relire | usage courant en Tunisie ? |
+| Notice (du musée) | بطاقة المتحف | à relire | ou « الوصف الرسمي » |
+| Récits de départ | قصص الخروج | à relire | ou « حكايات الرحيل » |
+| Le droit | القانون | à relire |  |
+| On en parle | في الإعلام | à relire |  |
+| Nos sources | مصادرنا | à relire |  |
+| Participer | شارك | à relire |  |
+| Restitution | — | à traduire | terme juridique tunisien usuel : استرجاع ou إرجاع ? |
+| Établi | ثابت | à relire |  |
+| Discuté | محلّ نقاش | à relire |  |
+| Hypothèse | فرضية | à relire |  |
+| Mode de sortie | طريقة خروج | à relire |  |
+| Acteur (fouilleur, donateur, marchand) | فاعل | à relire | peu naturel ; « متدخّل » ? |
+| Ticket (GitHub) | تذكرة | à relire |  |
+| Données personnelles | معطيات شخصية | à relire | usage tunisien ; « بيانات » au Machrek |
+| Hadrumète | حضرموت | à relire | nom antique de Sousse |
+| Utique | أوتيك | à relire |  |
+| Le Magenta (navire) | «ماجنتا» | à relire |  |
+| Louis Poinssot | لويس بوانسو | à relire |  |
+| Metropolitan Museum | متحف المتروبوليتان | à relire |  |
+| L'Amour vendangeur (mosaïque) | إيروس قاطف العنب | à relire | titre arabe en usage au Bardo ? |
+| Les Amours pêcheurs (mosaïque) | إيروسات الصيّادين | à relire | titre arabe en usage au Bardo ? |
+| Monument détruit | معلم مدمَّر | à relire | étiquette de récit |
+| Provenance inexacte | مصدر غير صحيح | à relire | étiquette de récit ; « منشأ » ? |
+| Don contesté | هبة مطعون فيها | à relire | étiquette de récit |
+| Sortie non documentée | إخراج غير موثّق | à relire | étiquette de récit |
 
-معلم مدمَّر، غرق، حفرية رسمية، مصدر غير صحيح، هبة مطعون فيها، مجموعة مقسومة، قطعة كبرى، إخراج غير موثّق، مخطوطات مشتّتة، كنز مشتّت، تمييز، عزل، بيع معلَّق.
-
-## 4. Ce qui reste en français, volontairement
-
-Les sources citées, les titres des fiches et des articles de presse, les missions de la page Participer, et les pages Inventaire, Le droit, On en parle, Nos sources. Les traduire est possible ensuite ; les sources resteront dans leur langue d'origine.
-
-## Comment renvoyer la relecture
-
-Par la page Participer (bouton « أرسل معلومة »), en citant la page et la phrase.
+Restent en français, volontairement : les sources citées, les titres des fiches et des articles, les missions, et les pages Inventaire, Le droit, On en parle, Nos sources.
