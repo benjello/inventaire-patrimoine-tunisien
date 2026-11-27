@@ -10,7 +10,7 @@ T = [
  ('family=Spectral', 'family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral'),
  ('href="site.css"', 'href="../site.css"'),
  ('''<a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html" aria-current="page">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Récits de départ</a><a href="textes.html">Le droit</a><a href="presse.html">On en parle</a><a href="methode.html">Nos sources</a><a href="contribuer.html">Participer</a></nav>''',
-  '''<a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html" aria-current="page">الرئيسية</a><a href="../inventaire.html" lang="fr" title="بالفرنسية">الجرد</a><a href="histoires.html">قصص الخروج</a><a href="../textes.html" title="بالفرنسية">القانون</a><a href="../presse.html" title="بالفرنسية">في الإعلام</a><a href="../methode.html" title="بالفرنسية">مصادرنا</a><a href="../contribuer.html" title="بالفرنسية">شارك</a></nav>'''),
+  '''<a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html" aria-current="page">الرئيسية</a><a href="../inventaire.html" lang="fr" title="بالفرنسية">الجرد</a><a href="histoires.html">قصص الخروج</a><a href="../textes.html" title="بالفرنسية">القانون</a><a href="../presse.html" title="بالفرنسية">في الإعلام</a><a href="../methode.html" title="بالفرنسية">مصادرنا</a><a href="contribuer.html">شارك</a></nav>'''),
  ('<div class="langs" aria-label="Langue"><a href="#" aria-current="true" lang="fr">FR</a><a href="ar/index.html" lang="ar" hreflang="ar">عربي</a>',
   '<div class="langs" aria-label="اللغة"><a href="../index.html" lang="fr">FR</a><a href="index.html" aria-current="true" lang="ar">عربي</a>'),
  ("<h1>Des chefs-d'œuvre de Tunisie sont au <em>Louvre</em>, au <em>British Museum</em>, au <em>Met</em>.</h1>",
@@ -45,7 +45,7 @@ T = [
  ('''<h2 id="t-chiffres">En chiffres</h2>''', '<h2 id="t-chiffres">بالأرقام</h2>'),
  ("<a href=\"inventaire.html\">Parcourir l'inventaire complet →</a>", '<a href="../inventaire.html">تصفّح الجرد كاملًا ←</a>'),
  ("<footer><p>Inventaire sourcé : chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. <a href=\"methode.html\">Nos sources</a> · <a href=\"contribuer.html\">Participer</a>.</p></footer>",
-  '<footer><p>جرد موثّق: كلّ بطاقة تحيل إلى البطاقة الرسمية للمتحف الذي يحتفظ بالقطعة. الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. <a href="../methode.html">مصادرنا</a> · <a href="../contribuer.html">شارك</a>.</p></footer>'),
+  '<footer><p>جرد موثّق: كلّ بطاقة تحيل إلى البطاقة الرسمية للمتحف الذي يحتفظ بالقطعة. الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. <a href="../methode.html">مصادرنا</a> · <a href="contribuer.html">شارك</a>.</p></footer>'),
  # script
  ('if(/^#TN-/.test(location.hash))location.replace("inventaire.html"+location.hash);', ''),
  ('[/Louvre/,"Louvre","Paris"],[/British Museum/,"British Museum","Londres"],[/Metropolitan/,"Metropolitan Museum","New York"],[/Getty/,"Getty","Los Angeles"],[/Kunsthistorisches/,"Kunsthistorisches Museum","Vienne"],[/Rijksmuseum van Oudheden/,"Rijksmuseum van Oudheden","Leyde"],[/Victoria and Albert/,"Victoria and Albert","Londres"],[/Islamic Art \\(Qatar/,"Musée d\'Art islamique","Doha"],[/Penn Museum/,"Penn Museum","Philadelphie"],[/Uffizi/,"Offices","Florence"]',

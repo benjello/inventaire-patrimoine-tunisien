@@ -185,7 +185,7 @@ open('docs/histoires.html','w',encoding='utf-8').write('\n'.join(out))
 AR={x['id']:x for x in json.load(open('data/histoires_ar.json',encoding='utf-8'))}
 manque=[s['id'] for s in stories if s['id'] not in AR]
 if manque: raise SystemExit('Traduction arabe manquante : '+', '.join(manque))
-NAV_AR=[("index.html","الرئيسية",''),("../inventaire.html","الجرد",'fr'),("histoires.html","قصص الخروج",''),("../textes.html","القانون",'fr'),("../presse.html","في الإعلام",'fr'),("../methode.html","مصادرنا",'fr'),("../contribuer.html","شارك",'fr')]
+NAV_AR=[("index.html","الرئيسية",''),("../inventaire.html","الجرد",'fr'),("histoires.html","قصص الخروج",''),("../textes.html","القانون",'fr'),("../presse.html","في الإعلام",'fr'),("../methode.html","مصادرنا",'fr'),("contribuer.html","شارك","")]
 ENTETE_AR=('<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب">'
  +''.join('<a href="%s"%s%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',' title="بالفرنسية"' if f else '',n) for h,n,f in NAV_AR)
  +'</nav><div class="langs" aria-label="اللغة"><a href="../histoires.html" lang="fr" hreflang="fr">FR</a><a href="histoires.html" aria-current="true" lang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n')
@@ -222,6 +222,6 @@ for s in stories:
     w=[x for x in WIKI if _re.search(x['motif'],texte,_re.I)][:8]
     if w: links+='<p class="src">للتعمّق، على ويكيبيديا: '+' · '.join('<a href="%s" target="_blank" rel="noopener" lang="%s">%s</a>'%(x['url'],x['langue'],_h.escape(x['terme'])) for x in w)+'</p>'
     o.append('<p class="src">المصادر: %s</p>%s<p class="counter">%s</p></article>'%(fr(s['s']),links,a['c']))
-o.append('</section></div>\n<footer><p>الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. تلخّص القصص المصادر المذكورة. للإبلاغ عن خطأ، <a href="../contribuer.html">راسلونا</a> مع ذكر القصة والمصدر.</p></footer>\n</main></body></html>\n')
+o.append('</section></div>\n<footer><p>الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. تلخّص القصص المصادر المذكورة. للإبلاغ عن خطأ، <a href="contribuer.html">راسلونا</a> مع ذكر القصة والمصدر.</p></footer>\n</main></body></html>\n')
 os.makedirs('docs/ar',exist_ok=True)
 open('docs/ar/histoires.html','w',encoding='utf-8').write('\n'.join(o))
