@@ -51,3 +51,8 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] Champ « qui a fait sortir l'objet, à quel titre ».
 - [ ] Export Wikidata.
 - [ ] Choisir une licence (proposé : CC BY 4.0 pour les données, MIT pour le code).
+
+- [x] Relevé du JORT 1940-1943 (édition arabe) : 16 textes visant les Juifs dans `data/brut/jort_1940_1943_juifs.csv` (note : `jort_1940_1943_juifs_LISEZMOI.md`).
+- [ ] Vérifier sur les scans les dates de signature et les intitulés (OCR bruité, confiance moyenne ou faible).
+- [ ] Retrouver les textes manquants : décret du 26 juin 1941, recensement d'août 1941, administrateurs provisoires d'octobre 1942. Source : édition française du JORT sur Gallica, à consulter à la main (Gallica bloque la lecture automatique).
+- [ ] Intégrer le relevé dans `data/brut/spoliations_juifs_tunisie.md` et dans une page du site.
