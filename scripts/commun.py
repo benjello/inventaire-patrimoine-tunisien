@@ -12,8 +12,13 @@ import gzip, json, time, urllib.error, urllib.parse, urllib.request, urllib.robo
 UA = "Mozilla/5.0 (X11; Linux x86_64) inventaire-research/1.0"
 AGENTS_IA = ["ClaudeBot", "Claude-User", "Claude-Web", "anthropic-ai", "Claude-SearchBot"]
 DELAI = 2.0
-SIGNES_BLOCAGE = ["Just a moment...", "cf-challenge", "challenges.cloudflare.com", "_Incapsula_Resource",
-                  "I am not a robot", "WADP", "g-recaptcha", "hcaptcha"]
+SIGNES_BLOCAGE = ["Just a moment...", "cf-challenge", "_Incapsula_Resource", "I am not a robot"]
+# Signes faibles : présents aussi dans des pages normales (scripts de formulaires) ; ne comptent que sur une page courte.
+SIGNES_FAIBLES = ["challenges.cloudflare.com", "WADP", "g-recaptcha", "hcaptcha"]
+
+def page_de_blocage(t):
+    debut = t[:20000]
+    return any(s in debut for s in SIGNES_BLOCAGE) or (len(t) < 30000 and any(s in debut for s in SIGNES_FAIBLES))
 # Sites qui refusent explicitement les agents IA : ne jamais les interroger, même par copie archivée.
 EXCLUS = ["christies.com", "britishmuseum.org"]
 
@@ -59,12 +64,12 @@ def brut(url, verifier_robots=True, timeout=60, essais=3):
                 if r.headers.get("Content-Encoding") == "gzip" or b[:2] == b"\x1f\x8b":
                     b = gzip.decompress(b)
                 t = b.decode("utf-8", "replace")
-                if any(s in t[:20000] for s in SIGNES_BLOCAGE):
+                if page_de_blocage(t):
                     raise Bloque(f"vérification anti-robot détectée : {url}")
                 return t
         except urllib.error.HTTPError as e:
             corps = e.read()[:20000].decode("utf-8", "replace") if e.fp else ""
-            if any(s in corps for s in SIGNES_BLOCAGE) or e.headers.get("cf-mitigated"):
+            if page_de_blocage(corps) or e.headers.get("cf-mitigated"):
                 raise Bloque(f"vérification anti-robot détectée (HTTP {e.code}) : {url}")
             if e.code == 429:
                 time.sleep(300)  # limite de débit : on attend 5 minutes, sans insister davantage

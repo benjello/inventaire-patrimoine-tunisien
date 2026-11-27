@@ -1,0 +1,272 @@
+[
+ {
+  "terme": "Carthage",
+  "motif": "Carthag",
+  "url": "https://fr.wikipedia.org/wiki/Carthage",
+  "langue": "fr",
+  "titre_final": "Carthage"
+ },
+ {
+  "terme": "Utique",
+  "motif": "Utique|Utica",
+  "url": "https://fr.wikipedia.org/wiki/Utique",
+  "langue": "fr",
+  "titre_final": "Utique"
+ },
+ {
+  "terme": "Hadrumète (Sousse)",
+  "motif": "Hadrum|Sousse",
+  "url": "https://fr.wikipedia.org/wiki/Sousse",
+  "langue": "fr",
+  "titre_final": "Sousse"
+ },
+ {
+  "terme": "Dougga",
+  "motif": "Dougga|Thugga",
+  "url": "https://fr.wikipedia.org/wiki/Dougga",
+  "langue": "fr",
+  "titre_final": "Dougga"
+ },
+ {
+  "terme": "Kairouan",
+  "motif": "Kairouan",
+  "url": "https://fr.wikipedia.org/wiki/Kairouan",
+  "langue": "fr",
+  "titre_final": "Kairouan"
+ },
+ {
+  "terme": "El Jem",
+  "motif": "El Djem|El Jem|Thysdrus",
+  "url": "https://fr.wikipedia.org/wiki/El_Jem",
+  "langue": "fr",
+  "titre_final": "El Jem"
+ },
+ {
+  "terme": "Djerba",
+  "motif": "Djerba",
+  "url": "https://fr.wikipedia.org/wiki/Djerba",
+  "langue": "fr",
+  "titre_final": "Djerba"
+ },
+ {
+  "terme": "Sabra al-Mansuriya",
+  "motif": "Sabra",
+  "url": "https://en.wikipedia.org/wiki/Mansouria,_Tunisia",
+  "langue": "en",
+  "titre_final": "Mansouria, Tunisia"
+ },
+ {
+  "terme": "Le Kef",
+  "motif": "Le Kef|Sicca",
+  "url": "https://fr.wikipedia.org/wiki/Le_Kef",
+  "langue": "fr",
+  "titre_final": "Le Kef"
+ },
+ {
+  "terme": "Nabeul",
+  "motif": "Nabeul",
+  "url": "https://fr.wikipedia.org/wiki/Nabeul",
+  "langue": "fr",
+  "titre_final": "Nabeul"
+ },
+ {
+  "terme": "Tophet de Carthage",
+  "motif": "Tophet",
+  "url": "https://fr.wikipedia.org/wiki/Tophet_de_Carthage",
+  "langue": "fr",
+  "titre_final": "Tophet de Carthage"
+ },
+ {
+  "terme": "Byrsa",
+  "motif": "Byrsa|Saint-Louis",
+  "url": "https://fr.wikipedia.org/wiki/Byrsa",
+  "langue": "fr",
+  "titre_final": "Byrsa"
+ },
+ {
+  "terme": "Mausolée libyco-punique de Dougga",
+  "motif": "mausolée.*Dougga|Ateban",
+  "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_libyco-punique_de_Dougga",
+  "langue": "fr",
+  "titre_final": "Mausolée libyco-punique de Dougga"
+ },
+ {
+  "terme": "Temple de Junon Caelestis",
+  "motif": "Caelestis",
+  "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis_(Dougga)",
+  "langue": "en",
+  "titre_final": "Temple of Juno Caelestis (Dougga)"
+ },
+ {
+  "terme": "Grande Mosquée de Kairouan",
+  "motif": "Grande Mosquée de Kairouan|Mosquée de Kairouan",
+  "url": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_de_Kairouan",
+  "langue": "fr",
+  "titre_final": "Grande mosquée de Kairouan"
+ },
+ {
+  "terme": "Coran bleu",
+  "motif": "Coran bleu",
+  "url": "https://fr.wikipedia.org/wiki/Coran_bleu_de_Kairouan",
+  "langue": "fr",
+  "titre_final": "Coran bleu de Kairouan"
+ },
+ {
+  "terme": "Musée national du Bardo",
+  "motif": "Bardo",
+  "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_du_Bardo_(Tunisie)",
+  "langue": "fr",
+  "titre_final": "Musée national du Bardo (Tunisie)"
+ },
+ {
+  "terme": "Évariste Pricot de Sainte-Marie",
+  "motif": "Pricot",
+  "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Evariste_Charles_Pricot_de_Sainte-Marie",
+  "langue": "en",
+  "titre_final": "Jean-Baptiste Evariste Charles Pricot de Sainte-Marie"
+ },
+ {
+  "terme": "Nathan Davis",
+  "motif": "Nathan Davis|\\bDavis\\b",
+  "url": "https://en.wikipedia.org/wiki/Nathan_Davis_(traveller)",
+  "langue": "en",
+  "titre_final": "Nathan Davis (traveller)"
+ },
+ {
+  "terme": "Thomas Reade",
+  "motif": "\\bReade\\b",
+  "url": "https://fr.wikipedia.org/wiki/Thomas_Reade",
+  "langue": "fr",
+  "titre_final": "Thomas Reade"
+ },
+ {
+  "terme": "Mustapha Khaznadar",
+  "motif": "Khaznadar",
+  "url": "https://fr.wikipedia.org/wiki/Mustapha_Khaznadar",
+  "langue": "fr",
+  "titre_final": "Mustapha Khaznadar"
+ },
+ {
+  "terme": "Moncef Bey",
+  "motif": "Moncef",
+  "url": "https://fr.wikipedia.org/wiki/Moncef_Bey",
+  "langue": "fr",
+  "titre_final": "Moncef Bey"
+ },
+ {
+  "terme": "Alfred Louis Delattre",
+  "motif": "Delattre",
+  "url": "https://fr.wikipedia.org/wiki/Alfred_Louis_Delattre",
+  "langue": "fr",
+  "titre_final": "Alfred Louis Delattre"
+ },
+ {
+  "terme": "Jean Émile Humbert",
+  "motif": "Humbert",
+  "url": "https://en.wikipedia.org/wiki/Jean_Emile_Humbert",
+  "langue": "en",
+  "titre_final": "Jean Emile Humbert"
+ },
+ {
+  "terme": "Caspar Reuvens",
+  "motif": "Reuvens",
+  "url": "https://fr.wikipedia.org/wiki/Caspar_Reuvens",
+  "langue": "fr",
+  "titre_final": "Caspar Reuvens"
+ },
+ {
+  "terme": "Charles Lavigerie",
+  "motif": "Lavigerie",
+  "url": "https://fr.wikipedia.org/wiki/Charles_Lavigerie",
+  "langue": "fr",
+  "titre_final": "Charles Lavigerie"
+ },
+ {
+  "terme": "Magenta (cuirassé)",
+  "motif": "Magenta",
+  "url": "https://fr.wikipedia.org/wiki/Magenta_(1861)",
+  "langue": "fr",
+  "titre_final": "Magenta (1861)"
+ },
+ {
+  "terme": "Musée du Louvre",
+  "motif": "Louvre",
+  "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre",
+  "langue": "fr",
+  "titre_final": "Musée du Louvre"
+ },
+ {
+  "terme": "British Museum",
+  "motif": "British Museum",
+  "url": "https://fr.wikipedia.org/wiki/British_Museum",
+  "langue": "fr",
+  "titre_final": "British Museum"
+ },
+ {
+  "terme": "Metropolitan Museum of Art",
+  "motif": "Metropolitan",
+  "url": "https://fr.wikipedia.org/wiki/Metropolitan_Museum_of_Art",
+  "langue": "fr",
+  "titre_final": "Metropolitan Museum of Art"
+ },
+ {
+  "terme": "Rijksmuseum van Oudheden",
+  "motif": "Rijksmuseum van Oudheden",
+  "url": "https://fr.wikipedia.org/wiki/Rijksmuseum_van_Oudheden",
+  "langue": "fr",
+  "titre_final": "Rijksmuseum van Oudheden"
+ },
+ {
+  "terme": "Victoria and Albert Museum",
+  "motif": "Victoria and Albert",
+  "url": "https://fr.wikipedia.org/wiki/Victoria_and_Albert_Museum",
+  "langue": "fr",
+  "titre_final": "Victoria and Albert Museum"
+ },
+ {
+  "terme": "Kunsthistorisches Museum",
+  "motif": "Kunsthistorisches",
+  "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Histoire_de_l%27art_de_Vienne",
+  "langue": "fr",
+  "titre_final": "Musée d'Histoire de l'art de Vienne"
+ },
+ {
+  "terme": "Musée d'Art islamique de Doha",
+  "motif": "Islamic Art \\(Qatar|Art islamique.*Doha",
+  "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Art_islamique_de_Doha",
+  "langue": "fr",
+  "titre_final": "Musée d'Art islamique de Doha"
+ },
+ {
+  "terme": "Jewish Museum (New York)",
+  "motif": "The Jewish Museum",
+  "url": "https://en.wikipedia.org/wiki/Jewish_Museum_(Manhattan)",
+  "langue": "en",
+  "titre_final": "Jewish Museum (Manhattan)"
+ },
+ {
+  "terme": "Royal Ontario Museum",
+  "motif": "Royal Ontario",
+  "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_royal_de_l%27Ontario",
+  "langue": "fr",
+  "titre_final": "Musée royal de l'Ontario"
+ },
+ {
+  "terme": "Penn Museum",
+  "motif": "Penn Museum",
+  "url": "https://fr.wikipedia.org/wiki/University_of_Pennsylvania_Museum_of_Archaeology_and_Anthropology",
+  "langue": "fr",
+  "titre_final": "University of Pennsylvania Museum of Archaeology and Anthropology"
+ },
+ {
+  "terme": "Statut des Juifs (Vichy)",
+  "motif": "Vichy",
+  "url": "https://fr.wikipedia.org/wiki/Lois_sur_le_statut_des_Juifs_du_r%C3%A9gime_de_Vichy",
+  "langue": "fr",
+  "titre_final": "Lois sur le statut des Juifs du régime de Vichy"
+ },
+ {
+  "terme": "Maurice d'Hérisson",
+  "ecarte": "fr:Maurice d'Hérisson absent ; fr:Maurice d'Irisson d'Hérisson absent ; en:Maurice d'Irisson d'Hérisson absent ; en:Maurice d'Hérisson absent"
+ }
+]
