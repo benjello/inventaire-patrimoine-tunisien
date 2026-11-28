@@ -61,6 +61,7 @@ a{color:var(--tyr)}
 footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 @media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
 @media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+.musee-sel{margin:0;padding:10px 14px;background:var(--tyr-soft);border-radius:8px;font-size:15px}.musee-sel[hidden]{display:none}
 </style>
 <link rel="stylesheet" href="site.css">
 <style>
@@ -151,6 +152,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
     <label for="ft">Type<select id="ft"><option value="">Tous</option></select></label>
   </div>
 
+  <p id="musee" class="musee-sel" hidden></p>
   <div id="list" style="display:grid;gap:32px"><p class="empty">Chargement des fiches…</p></div>
 
   <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">En chiffres</h2><div class="chiffres" id="stats" aria-live="polite"></div></section>
@@ -194,9 +196,11 @@ function card(r){
     ${wiki(r)}
   </div></article>`;
 }
+const QS=new URLSearchParams(location.search),MUSEE=(QS.get("musee")||"").slice(0,80),MUSEE_NOM=QS.get("nom")||MUSEE;
 function render(){
-  const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};
-  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t));
+  const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};const M=MUSEE&&MUSEE.toLowerCase();
+  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t)&&(!M||(r.institution||"").toLowerCase().includes(M)));
+  $("musee").innerHTML=MUSEE?`Objets conservés : <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href="inventaire.html">tout afficher</a>`:"";$("musee").hidden=!MUSEE;
   const insts=new Set(DATA.map(r=>r.institution));
   const pays=new Set(DATA.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
   $("stats").innerHTML=`<div><b>${DATA.length}</b><span>objets décrits</span></div><div><b>${insts.size}</b><span>institutions</span></div><div><b>${pays.size}</b><span>pays</span></div>`+[3,2].map(v=>`<div><b>${DATA.filter(r=>r.valeur_patrimoniale===v).length}</b><span>pièces de ${TIERS[v][0].replace("Valeur ","valeur ")}</span></div>`).join("");

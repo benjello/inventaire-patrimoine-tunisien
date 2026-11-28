@@ -70,10 +70,11 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .hero p{color:var(--muted);font-size:clamp(16px,1.7vw,19px);max-width:48ch;margin:0 0 26px}
 .btn{display:inline-block;background:var(--tyr);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;margin:0 10px 10px 0}
 .btn.alt{background:transparent;color:var(--tyr);border:1px solid var(--tyr)}
-.hero figure{margin:0}.hero figure img,.ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--rule);display:block}
+.hero figure{margin:0}.hero figure img,.ph{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 0;border-radius:6px;background:var(--rule);display:block}
 .hero figcaption{font-size:12px;color:var(--muted);margin-top:8px}
 .ph{display:grid;place-items:center;color:var(--muted);font-size:13px}
 .musees{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;padding-top:20px;border-top:1px solid var(--rule)}
+.musees a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}.musees a:hover{border-bottom-color:var(--tyr)}.musees a:hover span{color:var(--tyr)}
 .musees span{font:600 clamp(17px,2vw,22px)/1.2 var(--display)}.musees small{color:var(--muted);font:500 13px var(--body);margin-left:5px}
 .musees .lab{flex-basis:100%;font:500 12px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .sec{display:grid;gap:8px}.sec .sub{color:var(--muted);margin:0}
@@ -100,7 +101,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .note .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:12px 32px;align-items:start}
 .filters{position:sticky;top:58px;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
 @media (max-width:900px){.hero{grid-template-columns:1fr}.hero figure{max-width:440px}.chrono{grid-template-columns:repeat(2,minmax(0,1fr))}.chiffres{grid-template-columns:repeat(3,minmax(0,1fr))}.note .cols{grid-template-columns:1fr}}
-@media (max-width:760px){.filters{position:static}.hero figure img,.hero .ph{aspect-ratio:4/3}}
+@media (max-width:760px){.filters{position:static}.hero figure img,.hero .ph{aspect-ratio:3/4;max-height:70vh}}
 @media (max-width:560px){.chrono{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--sand-l);padding-left:18px;margin-left:6px}.chrono li{padding:0 0 22px;border-top:0}.chrono li::before{left:-25px;top:4px}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head><body>
@@ -149,8 +150,8 @@ const court=f=>{for(const [re,n,v] of MUSEES) if(re.test(f.institution)) return 
 const vignette=f=>f&&f.url_image?`<img src="${esc(f.url_image)}" alt="${esc(f.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'Image du musée'}))">`:'<div class="ph">Image du musée</div>';
 const PHARES=["TN-0006","TN-0049","TN-0136","TN-0150","TN-0011","TN-0058","TN-0139","TN-0114","TN-0138","TN-0005"];
 function accueil(d){
-  const c=MUSEES.map(([re,n,v])=>[n,v,d.filter(f=>re.test(f.institution)).length]).filter(x=>x[2]);
-  $("musees").innerHTML='<span class="lab">Où ils sont aujourd\'hui</span>'+c.map(([n,v,k])=>`<span>${esc(n)}<small>${esc(v)} · ${k}</small></span>`).join("");
+  const c=MUSEES.map(([re,n,v])=>[n,v,d.filter(f=>re.test(f.institution)).length,re.source.replace(/\\/g,"")]).filter(x=>x[2]);
+  $("musees").innerHTML='<span class="lab">Où ils sont aujourd\'hui</span>'+c.map(([n,v,k,q])=>`<a href="inventaire.html?musee=${encodeURIComponent(q)}&amp;nom=${encodeURIComponent(n)}"><span>${esc(n)}</span><small>${esc(v)} · ${k}</small></a>`).join("");
   const sab=d.find(f=>f.id==="TN-0010");
   if(sab)$("hero").innerHTML=`<a href="inventaire.html#TN-0010">${vignette(sab)}</a><figcaption>Statue de l'impératrice Sabine, Carthage, IIe siècle. ${esc(sab.institution)}. ${esc(sab.licence_image||"")}</figcaption>`;
   $("track").innerHTML=PHARES.map(i=>d.find(f=>f.id===i)).filter(Boolean).map(f=>{const [n,v]=court(f);return `<a class="pc" href="inventaire.html#${esc(f.id)}">${vignette(f)}<span class="where">${esc(n)}<small>${esc(v)}</small></span><h3>${esc(f.titre)}</h3></a>`}).join("");

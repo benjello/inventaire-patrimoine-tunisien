@@ -58,6 +58,7 @@ T = [
  ('$("prev").onclick=()=>tr.scrollBy({left:-pas(),behavior:"smooth"});', '$("prev").onclick=()=>tr.scrollBy({left:pas(),behavior:"smooth"});'),
  ('$("next").onclick=()=>tr.scrollBy({left:pas(),behavior:"smooth"});', '$("next").onclick=()=>tr.scrollBy({left:-pas(),behavior:"smooth"});'),
  ('fetch("fiches.json"', 'fetch("../fiches.json"'),
+ ('`<a href="inventaire.html?musee=', '`<a href="../inventaire.html?musee='),
  ('<span>objets décrits</span>', '<span>قطعة موصوفة</span>'), ('<span>institutions</span>', '<span>مؤسسة</span>'), ('<span>pays</span>', '<span>بلدًا</span>'),
  ('<span>pièces de valeur majeure</span>', '<span>قطعة ذات قيمة كبرى</span>'), ('<span>pièces de valeur importante</span>', '<span>قطعة ذات قيمة مهمّة</span>'),
 ]
