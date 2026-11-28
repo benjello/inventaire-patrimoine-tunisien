@@ -190,7 +190,7 @@ function card(r){
       ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
       ${r.bibliographie?`<dt>Ouvrages</dt><dd>${esc(r.bibliographie)}</dd>`:""}
     </dl>
-    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Récit : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">On en parle : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Notice du musée</a>${img}<a href="contribuer.html?type=${r.url_image?"renseignement":"photo"}&amp;fiche=${esc(r.id)}#formulaire">${r.url_image?"Compléter cette fiche":"Proposer une photo"}</a>${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Récit : ${esc(h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">On en parle : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
     ${wiki(r)}
   </div></article>`;
 }

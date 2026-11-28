@@ -103,6 +103,7 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 .hp{position:absolute;left:-9999px}
 #form .btn{font-size:15px;padding:10px 20px;border:0;cursor:pointer}
 #form-msg{margin:0;font-size:14.5px}
+.gh{font-size:12.5px;color:var(--muted)}small.gh{display:block}.todo a.gh{font-size:12px;color:var(--muted)}
 @media (max-width:860px){.form-box{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="../site.css">
@@ -172,7 +173,7 @@ h1{line-height:1.35}
 <p>بعض المواقع ترفض القراءة الآلية (المتحف البريطاني، دروو، ميلون). إن اطّلعت على إحدى بطاقاتها أو قطعها المعروضة للبيع، احفظ الصفحة (<bdi>Ctrl+S</bdi> أو «طباعة بصيغة PDF») وأرفقها بمعلومة، مع عنوانها.</p>
 <a class="btn" href="#" data-tpl="page">أرسل صفحة</a></article>
 <article class="way"><h3>كيف يعمل ذلك</h3>
-<p>تصبح كلّ مساهمة تذكرة علنية مؤرّخة في مستودع المشروع على GitHub: يستطيع كلّ واحد أن يرى ما اقتُرح وما فُعل به. يمكنك إرسالها عبر الاستمارة دون حساب، أو مباشرة على GitHub إن كان لديك حساب.</p>
+<p>تصبح كلّ مساهمة تذكرة علنية مؤرّخة في مستودع المشروع على GitHub: يستطيع كلّ واحد أن يرى ما اقتُرح وما فُعل به. الأبسط هو الاستمارة، دون حساب. وإن كان لديك حساب على GitHub، يمكنك أيضًا فتح تذكرة مباشرة.</p>
 <p>لا تضع فيها معطيات شخصية، لا معطياتك ولا معطيات غيرك (مشترون، باعة خواصّ): التذكرة علنية. يكفي اسم مستعار لنسبة الصورة.</p></article>
 </section>
 
@@ -212,7 +213,7 @@ if(ACTIF){
   window.tsPret=()=>turnstile.render("#ts",{sitekey:C.turnstile,language:"ar"});
   const maj=()=>{const tr=fm.type.value==="traduction";fm.classList.toggle("is-photo",fm.type.value==="photo");fm.classList.toggle("is-trad",tr);fm.message.minLength=tr?1:10};
   fm.addEventListener("change",maj);
-  const pre=()=>{const q=new URLSearchParams(location.search);if(q.get("type"))fm.type.value=q.get("type");if(q.get("fiche"))fm.fiche.value=q.get("fiche");if(q.get("terme"))fm.terme.value=q.get("terme");if(q.get("langue"))fm.langue.value=q.get("langue");maj()};pre();
+  const pre=()=>{const q=new URLSearchParams(location.search);if(q.get("type"))fm.type.value=q.get("type");if(q.get("fiche"))fm.fiche.value=q.get("fiche");if(q.get("terme"))fm.terme.value=q.get("terme");if(q.get("langue"))fm.langue.value=q.get("langue");if(q.get("message"))fm.message.value=q.get("message");maj()};pre();
   fm.addEventListener("submit",async e=>{e.preventDefault();const msg=document.getElementById("form-msg"),b=fm.querySelector("button");
     b.disabled=true;msg.textContent="جارٍ الإرسال…";
     try{const r=await fetch(C.relais,{method:"POST",body:new FormData(fm)});const j=await r.json();
@@ -225,14 +226,15 @@ if(ACTIF){
 <script>
 const REPO="https://github.com/benjello/inventaire-patrimoine-tunisien/issues/new";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const gh=(tpl,r,x)=>REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{},x&&x.terme?{title:`[Traduction] ${x.terme}`.slice(0,120),terme:x.terme}:{},x&&x.mission?{title:"[Mission] "+x.mission.slice(0,90)}:{})).toString();
 const link=(tpl,r,x)=>ACTIF?"?"+new URLSearchParams(Object.assign({type:tpl},r?{fiche:r.id}:{},x||{})).toString()+"#formulaire":REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{},x?{title:`[Traduction] ${x.terme}`.slice(0,120),terme:x.terme}:{})).toString();
-document.querySelectorAll("[data-tpl]").forEach(a=>a.href=link(a.dataset.tpl));
+document.querySelectorAll("[data-tpl]").forEach(a=>{a.href=link(a.dataset.tpl);if(ACTIF){const s=document.createElement("small");s.className="gh";s.innerHTML=`أو، إن كان لديك حساب على GitHub، <a href="${esc(gh(a.dataset.tpl))}" rel="noopener">افتح تذكرة</a>`;a.after(s)}});
 const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&!r.mode_sortie, acteurs:r=>!r.acteurs};
 const LABEL={img:"photo",sortie:"renseignement",acteurs:"renseignement"};
 let data=[],cur="img";
 function show(){
   const g=data.filter(TESTS[cur]).sort((a,b)=>(b.valeur_patrimoniale-a.valeur_patrimoniale)||a.id.localeCompare(b.id));
-  document.getElementById("todo").innerHTML=g.map(r=>`<li><span class="id">${esc(r.id)}</span><span class="t" lang="fr">${esc(r.titre)}</span><span class="m">${esc(r.institution)}${r.site_origine?" · "+esc(r.site_origine):""}</span><a href="${esc(link(LABEL[cur],r))}" rel="noopener">${cur==="img"?"اقترح صورة":"أرسل معلومة"}</a> <a href="${esc(r.url_fiche)}" rel="noopener">بطاقة المتحف</a></li>`).join("")||"<li>لا ينقص شيء في هذه الفئة.</li>";
+  document.getElementById("todo").innerHTML=g.map(r=>`<li><span class="id">${esc(r.id)}</span><span class="t" lang="fr">${esc(r.titre)}</span><span class="m">${esc(r.institution)}${r.site_origine?" · "+esc(r.site_origine):""}</span><a href="${esc(link(LABEL[cur],r))}" rel="noopener">${cur==="img"?"اقترح صورة":"أرسل معلومة"}</a> <a href="${esc(r.url_fiche)}" rel="noopener">بطاقة المتحف</a>${ACTIF?` <a class="gh" href="${esc(gh(LABEL[cur],r))}" rel="noopener">GitHub</a>`:""}</li>`).join("")||"<li>لا ينقص شيء في هذه الفئة.</li>";
 }
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));show()});
 fetch("../fiches.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{data=d;
@@ -243,17 +245,17 @@ const ST={"à traduire":"للترجمة","à relire":"للمراجعة","relu":"
 fetch("../termes.json",{cache:"no-cache"}).then(r=>r.json()).then(T=>{
   const o={"à traduire":0,"à relire":1,"relu":2},n=s=>T.filter(t=>t.statut===s).length;
   document.getElementById("t-counts").textContent=`${T.length} مصطلحًا في النسخة العربية: ${n("à traduire")} للترجمة، ${n("à relire")} للمراجعة، ${n("relu")} رُوجع. تُحيَّن القائمة مع كلّ تغيير في الموقع.`;
-  document.getElementById("termes").innerHTML=T.slice().sort((a,b)=>o[a.statut]-o[b.statut]).map(t=>`<li><span class="t" lang="fr" dir="ltr">${esc(t.fr)}</span><span class="ar" lang="ar" dir="rtl">${esc(t.ar||"—")}</span><span class="st${t.statut==="relu"?" relu":""}">${ST[t.statut]}</span><span class="m" lang="fr" dir="ltr">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">اقترح</a></li>`).join("");
+  document.getElementById("termes").innerHTML=T.slice().sort((a,b)=>o[a.statut]-o[b.statut]).map(t=>`<li><span class="t" lang="fr" dir="ltr">${esc(t.fr)}</span><span class="ar" lang="ar" dir="rtl">${esc(t.ar||"—")}</span><span class="st${t.statut==="relu"?" relu":""}">${ST[t.statut]}</span><span class="m" lang="fr" dir="ltr">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">اقترح</a>${ACTIF?` <a class="gh" href="${esc(gh("traduction",null,{terme:t.fr}))}" rel="noopener">GitHub</a>`:""}</li>`).join("");
 }).catch(()=>document.getElementById("t-counts").textContent="تعذّر تحميل المصطلحات.");
 fetch("../missions.json",{cache:"no-cache"}).then(r=>r.json()).then(ms=>{
-  const ml=m=>REPO+"?"+new URLSearchParams({template:"renseignement.yml",title:"[Mission] "+m.titre.slice(0,90)}).toString();
+  const ml=m=>ACTIF?"?"+new URLSearchParams({type:"renseignement",message:"Mission : "+m.titre+"\n\n"}).toString()+"#formulaire":gh("renseignement",null,{mission:m.titre});
   const bm=()=>data.filter(r=>/British Museum/.test(r.institution)).map(r=>`<li>${esc(r.id)} · ${esc(r.titre)}${r.num_inventaire?" · n° "+esc(r.num_inventaire):""}</li>`).join("");
   document.getElementById("missions").innerHTML=ms.map(m=>`<details class="mission"><summary><b>${esc(m.titre)}</b><small>${esc(m.niveau)}</small></summary><div class="in">
    <p>${esc(m.pourquoi)}</p><ol>${m.comment.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>
    ${m.articles?`<ul>${m.articles.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
    ${m.liste==="bm"?`<details><summary>Objets concernés</summary><ul>${bm()}</ul></details>`:""}
    <p>${(m.liens||[]).map(l=>`<a href="${esc(l[1])}" rel="noopener">${esc(l[0])}</a>`).join(" · ")}</p>
-   <a class="btn" href="${esc(ml(m))}" rel="noopener">Envoyer le résultat</a></div></details>`).join("");
+   <a class="btn" href="${esc(ml(m))}" rel="noopener">أرسل النتيجة</a>${ACTIF?`<small class="gh" lang="ar" dir="rtl">أو، إن كان لديك حساب على GitHub، <a href="${esc(gh("renseignement",null,{mission:m.titre}))}" rel="noopener">افتح تذكرة</a></small>`:""}</div></details>`).join("");
 });
 </script>
 </body></html>

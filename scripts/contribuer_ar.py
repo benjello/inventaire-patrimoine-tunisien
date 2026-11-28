@@ -59,8 +59,8 @@ T = [
   '<p>بعض المواقع ترفض القراءة الآلية (المتحف البريطاني، دروو، ميلون). إن اطّلعت على إحدى بطاقاتها أو قطعها المعروضة للبيع، احفظ الصفحة (<bdi>Ctrl+S</bdi> أو «طباعة بصيغة PDF») وأرفقها بمعلومة، مع عنوانها.</p>'),
  ('>Envoyer une page</a>', '>أرسل صفحة</a>'),
  ('<h3>Comment ça marche</h3>', '<h3>كيف يعمل ذلك</h3>'),
- ("<p>Chaque contribution devient un ticket public et horodaté du dépôt GitHub du projet : chacun peut voir ce qui a été proposé et ce qui en a été fait. Vous pouvez l'envoyer avec le formulaire, sans compte, ou directement sur GitHub si vous en avez un.</p>",
-  '<p>تصبح كلّ مساهمة تذكرة علنية مؤرّخة في مستودع المشروع على GitHub: يستطيع كلّ واحد أن يرى ما اقتُرح وما فُعل به. يمكنك إرسالها عبر الاستمارة دون حساب، أو مباشرة على GitHub إن كان لديك حساب.</p>'),
+ ("<p>Chaque contribution devient un ticket public et horodaté du dépôt GitHub du projet : chacun peut voir ce qui a été proposé et ce qui en a été fait. Le plus simple est le formulaire, sans compte. Si vous avez un compte GitHub, vous pouvez aussi ouvrir un ticket directement.</p>",
+  '<p>تصبح كلّ مساهمة تذكرة علنية مؤرّخة في مستودع المشروع على GitHub: يستطيع كلّ واحد أن يرى ما اقتُرح وما فُعل به. الأبسط هو الاستمارة، دون حساب. وإن كان لديك حساب على GitHub، يمكنك أيضًا فتح تذكرة مباشرة.</p>'),
  ("<p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p>",
   '<p>لا تضع فيها معطيات شخصية، لا معطياتك ولا معطيات غيرك (مشترون، باعة خواصّ): التذكرة علنية. يكفي اسم مستعار لنسبة الصورة.</p>'),
  ('<h2>Missions</h2>', '<h2>مهامّ</h2>'),
@@ -108,6 +108,9 @@ T = [
  ('<span class="m">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">Proposer</a>', '<span class="m" lang="fr" dir="ltr">${esc(t.note||"")}</span><a href="${esc(link("traduction",null,{terme:t.fr}))}" rel="noopener">اقترح</a>'),
  ('textContent="Impossible de charger les termes."', 'textContent="تعذّر تحميل المصطلحات."'),
  ('fetch("termes.json"', 'fetch("../termes.json"'),
+ ('s.innerHTML=`ou, avec un compte GitHub, <a href="${esc(gh(a.dataset.tpl))}" rel="noopener">ouvrir un ticket</a>`', 's.innerHTML=`أو، إن كان لديك حساب على GitHub، <a href="${esc(gh(a.dataset.tpl))}" rel="noopener">افتح تذكرة</a>`'),
+ ('`<small class="gh">ou, avec un compte GitHub, <a href="${esc(gh("renseignement",null,{mission:m.titre}))}" rel="noopener">ouvrir un ticket</a></small>`', '`<small class="gh" lang="ar" dir="rtl">أو، إن كان لديك حساب على GitHub، <a href="${esc(gh("renseignement",null,{mission:m.titre}))}" rel="noopener">افتح تذكرة</a></small>`'),
+ ('>Envoyer le résultat</a>', '>أرسل النتيجة</a>'),
 ]
 for a, b in T:
     if a not in t: raise SystemExit('Introuvable dans contribuer.html : ' + a[:90])
