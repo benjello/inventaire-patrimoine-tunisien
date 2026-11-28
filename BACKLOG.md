@@ -49,7 +49,7 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 
 ## Site
 
-- [ ] Activer le formulaire de contribution sans compte (porteur du projet) : clé GitHub restreinte, compte Cloudflare, Worker et Turnstile, puis `docs/config.js`. Procédure : `outils/formulaire/LISEZMOI.md`.
+- [x] Activer le formulaire de contribution sans compte (porteur du projet) : clé GitHub restreinte, compte Cloudflare, Worker et Turnstile, puis `docs/config.js`. Procédure : `outils/formulaire/LISEZMOI.md`. Activé le 28 novembre 2026 (relais formulaire-inventaire.inventaire-patrimoine.workers.dev).
 
 - [ ] Appliquer le design choisi (proposé : accueil A, carte B en dessous, style C pour les fiches et la frise).
 - [ ] Champ « qui a fait sortir l'objet, à quel titre ».

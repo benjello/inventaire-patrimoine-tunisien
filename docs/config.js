@@ -1,5 +1,5 @@
-// Réglages publics du site. Les clés secrètes ne vont jamais ici (voir outils/formulaire/LISEZMOI.md).
+// Réglages publics du site. Les clés secrètes ne vont jamais ici.
 window.CONFIG = {
-  relais: "",     // adresse du relais Cloudflare Worker, ex. "https://formulaire.xxx.workers.dev"
-  turnstile: ""   // clé de site Turnstile (publique)
+  relais: "https://formulaire-inventaire.inventaire-patrimoine.workers.dev", // relais Cloudflare Worker
+  turnstile: "0x4AAAAAAGXWB6m_Te9xym1J"                                     // clé de site Turnstile (publique)
 };
