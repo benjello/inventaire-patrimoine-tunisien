@@ -38,6 +38,7 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - Le répétitif passe par les scripts et les agents légers : relevé de notices (`collecteur`), archivage (`archiviste`), fusion et contrôle (`integrateur`).
 - Avant d'essayer un site, regarder `JOURNAL.md` : s'il y est marqué bloqué, ne pas réessayer.
 - Après un lot : `python3 -I scripts/fusion.py <lot>.json`, puis `node scripts/verifier_site.js`.
+- Mode et période de sortie : listes fermées définies dans `scripts/harmoniser.py` et décrites dans `METHODE.md`. Dans un lot brut, `mode_sortie` reste le texte de la source ; la fusion le classe et le garde en `mode_sortie_detail`. Après une correction à la main : `python3 -I scripts/harmoniser.py`.
 - Le raisonnement coûteux est réservé à la vérification des faits (`verificateur`) et à la rédaction.
 
 ## Format d'un lot brut

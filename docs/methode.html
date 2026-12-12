@@ -131,11 +131,102 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 <li><strong>Repérage.</strong> Recherche web limitée au domaine de chaque musée, avec des noms de sites tunisiens (Carthage, Utique, Hadrumète/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), de fouilleurs (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) et de types d'objets (stèle, mosaïque, statue, inscription).</li>
 <li><strong>Lecture des notices.</strong> Chaque notice repérée est ouverte et lue en entier. Les champs sont relevés tels que la notice les donne (citations courtes en langue originale pour la provenance).</li>
 <li><strong>Tri.</strong> Les objets dont l'origine tunisienne n'est pas indiquée par la notice sont écartés (dans une des séries de recherche, 5 notices sur 19 concernaient l'Iran, la Turquie ou le Proche-Orient et ont été retirées). Une origine marquée « ? » par le musée est conservée avec le niveau de preuve B ou C.</li>
-<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>
+<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. Le mode et la période de sortie suivent deux listes fermées (ci-dessous).</li>
 <li><strong>Classement.</strong> Chaque fiche reçoit une valeur patrimoniale (majeure, importante, courante) et un niveau de preuve (A à D), définis ci-dessous.</li>
 <li><strong>Archivage.</strong> Chaque notice citée est enregistrée sur la Wayback Machine d'Internet Archive (web.archive.org), pour qu'elle reste consultable si le musée modifie ou retire sa page.</li>
 <li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href="data/fiches.csv">télécharger</a>.</li>
 </ol>
+<h3 id="sortie">Mode et période de sortie</h3>
+<p>Le mode et la période de sortie prennent chacun une valeur d'une liste fermée, pour que les fiches se comparent et se filtrent. Le texte de la source est gardé à côté, en détail. Une valeur n'est donnée que si la source la justifie : une hypothèse (« probable », « peut-être », « à confirmer ») laisse le mode inconnu, et le détail la conserve. Quand la source décrit une chaîne (trouvé, puis vendu, puis légué), le mode retenu est le premier maillon documenté.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mode de sortie</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fouille ou découverte</td>
+<td>Objet trouvé lors de fouilles ou d'une découverte, puis emporté par le fouilleur ou pour son institution</td>
+</tr>
+<tr>
+<td>Partage de fouille</td>
+<td>Part des trouvailles attribuée officiellement à l'institution étrangère</td>
+</tr>
+<tr>
+<td>Enlèvement</td>
+<td>Prélèvement sur un monument en place</td>
+</tr>
+<tr>
+<td>Présent diplomatique</td>
+<td>Don du souverain ou du gouvernement tunisien à un État ou à un souverain étranger</td>
+</tr>
+<tr>
+<td>Acquisition en mission</td>
+<td>Acquisition faite au cours d'une mission scientifique, sans autre précision (terme du Louvre)</td>
+</tr>
+<tr>
+<td>Achat</td>
+<td>Achat par le musée ou par un intermédiaire nommé</td>
+</tr>
+<tr>
+<td>Don</td>
+<td>Don au musée ou à un intermédiaire nommé</td>
+</tr>
+<tr>
+<td>Legs</td>
+<td>Legs au musée</td>
+</tr>
+<tr>
+<td>Transfert</td>
+<td>Déplacement vers une autre institution ou un autre territoire, sans vente ni don documentés</td>
+</tr>
+<tr>
+<td>Ancien fonds</td>
+<td>Présent dans les collections sans date ni mode d'entrée, ainsi qualifié par le musée</td>
+</tr>
+<tr>
+<td>Inconnu</td>
+<td>La source ne dit rien, ou seulement une hypothèse</td>
+</tr>
+</tbody>
+</table></div>
+<p>La période se lit sur la date de sortie quand la source la donne (fouille, partage, enlèvement, présent diplomatique, vente à Tunis). Le plus souvent, la source ne donne que la date d'entrée dans une collection hors de Tunisie : l'objet est alors sorti au plus tard à cette date. Une entrée en 1885 ne prouve donc pas une sortie sous le Protectorat : elle est classée « Avant 1956 (sans précision) », et le site précise « au plus tard ». Une entrée après 1956 ne situe pas la sortie : la période reste inconnue.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Période de sortie</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antiquité</td>
+<td>Sorti de Tunisie dans l'Antiquité</td>
+</tr>
+<tr>
+<td>Avant 1881</td>
+<td>Sorti avant le traité du Bardo</td>
+</tr>
+<tr>
+<td>Protectorat</td>
+<td>Sorti entre 1881 et 1956</td>
+</tr>
+<tr>
+<td>Avant 1956 (sans précision)</td>
+<td>Sorti au plus tard pendant le Protectorat, sans qu'on sache si c'est avant ou après 1881</td>
+</tr>
+<tr>
+<td>Après 1956</td>
+<td>Sorti après l'indépendance</td>
+</tr>
+<tr>
+<td>Inconnue</td>
+<td>Aucune date ne permet de situer la sortie</td>
+</tr>
+</tbody>
+</table></div>
 <h2>4. Niveau de preuve</h2>
 <div class="tw"><table>
 <thead>

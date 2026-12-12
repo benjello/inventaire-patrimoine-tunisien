@@ -1,0 +1,53 @@
+/* Fiches imprimables (ou enregistrées en PDF) pour les dossiers de restitution.
+   Écran : boutons ajoutés par fiche-export.js. Impression : sources et niveau de preuve bien visibles. */
+.outils-dossier{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.btn-dossier,.btn-impr{font:500 13.5px var(--body);color:var(--tyr);background:var(--surface);border:1px solid var(--tyr);border-radius:999px;padding:5px 14px;cursor:pointer}
+.btn-impr{padding:1px 10px;font-size:13px}
+.btn-dossier:hover,.btn-impr:hover{background:var(--tyr-soft)}
+.btn-dossier:focus-visible,.btn-impr:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.btn-dossier:disabled{opacity:.6;cursor:progress}
+.outils-info{color:var(--muted);font-size:13px}
+.impr-entete,.impr-preuve,.impr-sources{display:none}
+
+@media print{
+  @page{size:A4;margin:16mm 15mm}
+  :root,:root[data-theme="dark"]{--bg:#fff;--surface:#fff;--ink:#000;--muted:#333;--rule:#bbb;--tyr:#6b1f4f;--tyr-soft:#f3e7ee;color-scheme:light}
+  html,body{background:#fff!important;color:#000!important;font-size:10.5pt;line-height:1.45}
+  body{padding:0!important}
+  .wrap{max-width:none!important;padding:0!important;gap:10pt!important}
+
+  /* tout ce qui n'est pas une fiche disparaît */
+  .tess,header.site,.filters,.steles,.inv-head .lede,.outils-dossier,.musee-sel,#stats,.sec,main>footer,footer,
+  .btn-impr,#compte,.vue,#plus-wrap,.r-entete,.links a[href^="contribuer"],.links a[data-lien],nav,.pager,.plus,button{display:none!important}
+  #list summary{display:none}
+  .tier header{break-after:avoid}
+
+  .card{border:1px solid #999!important;border-left:4pt solid var(--c,#6b1f4f)!important;break-inside:avoid;page-break-inside:avoid;padding:10pt!important;box-shadow:none!important;outline:0!important}
+  .card.has-img{grid-template-columns:4.5cm minmax(0,1fr)!important}
+  .card .thumb img{width:4.5cm!important;max-height:6cm!important}
+  .card .thumb figcaption{max-width:4.5cm!important;color:#333}
+  .card h3{font-size:13pt}
+  .route{grid-template-columns:auto 1fr!important}
+  .route dt{color:#333;font-weight:600}
+  .chip{border-color:#000;color:#000;font-weight:600}
+  a{color:#000!important;text-decoration:none}
+  .links,.wiki{font-size:9pt}
+  .wiki a[href^="http"]::after{content:" <" attr(href) ">";word-break:break-all;color:#333}
+
+  .impr-entete{display:flex!important;justify-content:space-between;gap:12pt;font:9pt var(--body);color:#333;border-bottom:1px solid #999;padding-bottom:4pt;margin-bottom:6pt;grid-column:1/-1}
+  .impr-preuve{display:block!important;margin:0;padding:5pt 8pt;border:1.5pt solid #000;font-size:10pt}
+  .impr-sources{display:block!important;border-top:1px solid #999;padding-top:6pt;font-size:9.5pt}
+  .impr-sources ul{margin:3pt 0 0;padding-left:14pt}
+  .impr-sources li{overflow-wrap:anywhere}
+  .impr-sources li span{font-weight:600}
+  /* l'image occupe la colonne de gauche sous l'en-tête */
+  .card.has-img .thumb{grid-row:2 / span 9!important;grid-column:1}
+  .card.has-img .body{grid-column:2;grid-row:2}
+  .card.has-img:not(:has(.thumb)){grid-template-columns:minmax(0,1fr)!important}
+  .card.has-img:not(:has(.thumb)) .body{grid-column:1}
+
+  /* une seule fiche : on masque les autres et les titres de groupe */
+  body.impr-une h1,body.impr-une .tier header,body.impr-une .inv-head{display:none!important}
+  body.impr-une #list [id^="TN-"]:not(.a-imprimer),body.impr-une .tier:not(:has(.a-imprimer)){display:none!important}
+  body.impr-une .a-imprimer .card,body.impr-une .card.a-imprimer{break-inside:auto;page-break-inside:auto}
+}
