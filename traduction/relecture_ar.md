@@ -2,7 +2,7 @@
 
 Fichier généré par `scripts/termes.py` à partir de `traduction/termes.json`. Modifier le fichier JSON, pas celui-ci.
 
-Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 1 à traduire, 27 à relire, 0 relus.
+Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 1 à traduire, 28 à relire, 0 relus.
 
 Les visiteurs proposent une traduction depuis la page Participer (section « Aider à traduire ») : la proposition arrive comme ticket GitHub avec l'étiquette « traduction ».
 
@@ -43,6 +43,7 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 | Monument détruit | معلم مدمَّر | à relire | étiquette de récit |
 | Provenance inexacte | مصدر غير صحيح | à relire | étiquette de récit ; « منشأ » ? |
 | Don contesté | هبة مطعون فيها | à relire | étiquette de récit |
+| Carte des objets | خريطة القطع | à relire | lien de l'accueil ; la page Carte est en français |
 | Sortie non documentée | إخراج غير موثّق | à relire | étiquette de récit |
 
 Restent en français, volontairement : les sources citées, les titres des fiches et des articles, les missions, et les pages Inventaire, Le droit, On en parle, Nos sources.

@@ -52,6 +52,9 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [x] Activer le formulaire de contribution sans compte (porteur du projet) : clé GitHub restreinte, compte Cloudflare, Worker et Turnstile, puis `docs/config.js`. Procédure : `outils/formulaire/LISEZMOI.md`. Activé le 28 novembre 2026 (relais formulaire-inventaire.inventaire-patrimoine.workers.dev). Le jeton GitHub expire vers fin novembre 2027 : en recréer un et remplacer le secret GITHUB_TOKEN du Worker.
 
 - [ ] Appliquer le design choisi (proposé : accueil A, carte B en dessous, style C pour les fiches et la frise).
+- [x] Carte des objets (`docs/carte.html`, maquette B) : lieux d'origine en Tunisie et villes des musées. Coordonnées dans `data/lieux.json`, produites par `scripts/lieux.py` (Pleiades, Natural Earth).
+- [ ] Carte : sourcer les coordonnées de Leyde, Massa Lombarda, Cambridge (Massachusetts), Chantilly, Princeton et Laon (absentes de Natural Earth 1:10m ; Wikidata et Wikipédia inaccessibles depuis la session en ligne), et de Sabra al-Mansuriya (absente de Pleiades). Ajouter la source dans `scripts/lieux.py`, pas de coordonnée de mémoire.
+- [ ] Carte : ajouter « Carte » au menu de toutes les pages (penser aux remplacements de `scripts/accueil_ar.py`, `scripts/contribuer_ar.py` et `scripts/histoires.py`) et une version arabe.
 - [ ] Champ « qui a fait sortir l'objet, à quel titre ».
 - [ ] Export Wikidata.
 - [ ] Choisir une licence (proposé : CC BY 4.0 pour les données, MIT pour le code).

@@ -44,6 +44,7 @@ T = [
   '<b><a href="histoires.html#djellouli">باريس، مزاد علني</a></b><p>تعليق بيع مجموعة الجلولي بعد تدخّل المعهد الوطني للتراث.</p>'),
  ('''<h2 id="t-chiffres">En chiffres</h2>''', '<h2 id="t-chiffres">بالأرقام</h2>'),
  ("<a href=\"inventaire.html\">Parcourir l'inventaire complet →</a>", '<a href="../inventaire.html">تصفّح الجرد كاملًا ←</a>'),
+ ('<a href="carte.html">Voir la carte des objets →</a>', '<a href="../carte.html" title="بالفرنسية">خريطة القطع ←</a>'),
  ("<footer><p>Inventaire sourcé : chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. <a href=\"methode.html\">Nos sources</a> · <a href=\"contribuer.html\">Participer</a>.</p></footer>",
   '<footer><p>جرد موثّق: كلّ بطاقة تحيل إلى البطاقة الرسمية للمتحف الذي يحتفظ بالقطعة. الصور ملك للمتاحف وتُعرض من مواقعها مع ذكر مصدرها. <a href="../methode.html">مصادرنا</a> · <a href="contribuer.html">شارك</a>.</p></footer>'),
  # script
