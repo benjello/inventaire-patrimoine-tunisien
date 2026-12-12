@@ -1,0 +1,113 @@
+{
+ "css": "",
+ "paires": [
+  {
+   "fr": "<title>Carte · Patrimoine tunisien à l'étranger</title>",
+   "en": "<title>Map · Tunisian heritage abroad</title>"
+  },
+  {
+   "fr": "<h1>D'où viennent ces objets, et où sont-ils aujourd'hui ?</h1>",
+   "en": "<h1>Where do these objects come from, and where are they today?</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Chaque trait relie la Tunisie à une ville dont les musées conservent des objets de l'inventaire ; son épaisseur suit le nombre d'objets. Choisissez un lieu d'origine en Tunisie pour voir où ses objets sont partis, ou une ville pour voir d'où viennent ceux qu'elle détient.</p>",
+   "en": "<p class=\"lede\">Each line links Tunisia to a city whose museums hold objects from the inventory; its thickness follows the number of objects. Choose a place of origin in Tunisia to see where its objects went, or a city to see where the ones it holds come from. Place names are given in French.</p>"
+  },
+  {
+   "fr": "aria-label=\"Cadrage de la carte\"><button type=\"button\" data-cadre=\"monde\">Monde</button><button type=\"button\" data-cadre=\"europe\">Europe et Méditerranée</button>",
+   "en": "aria-label=\"Map framing\"><button type=\"button\" data-cadre=\"monde\">World</button><button type=\"button\" data-cadre=\"europe\">Europe and the Mediterranean</button>"
+  },
+  {
+   "fr": "aria-label=\"Carte du monde : villes qui conservent des objets tunisiens\"",
+   "en": "aria-label=\"World map: cities holding Tunisian objects\""
+  },
+  {
+   "fr": "aria-label=\"Carte de la Tunisie : lieux d'origine des objets\"",
+   "en": "aria-label=\"Map of Tunisia: places of origin of the objects\""
+  },
+  {
+   "fr": "<span>lieu d'origine (surface selon le nombre d'objets)</span><span class=\"i\">dont attributions incertaines</span>",
+   "en": "<span>place of origin (area according to the number of objects)</span><span class=\"i\">of which uncertain attributions</span>"
+  },
+  {
+   "fr": "<h3>Lieux d'origine</h3>",
+   "en": "<h3>Places of origin</h3>"
+  },
+  {
+   "fr": "<h3>Villes des musées</h3>",
+   "en": "<h3>Museum cities</h3>"
+  },
+  {
+   "fr": "<p><b>Comment les objets sont placés.</b> Le lieu d'origine est celui qu'indique la fiche de l'objet, d'après la notice du musée. Quand la notice reste prudente (« probablement », « attribué à », point d'interrogation), l'objet est placé mais signalé comme incertain. Les objets dont la notice dit seulement « Tunisie » ou « Afrique du Nord » ne sont pas placés sur la carte de la Tunisie ; on les retrouve sous « Lieu non précisé ». Les musées sont placés au centre de leur ville.</p>",
+   "en": "<p><b>How the objects are placed.</b> The place of origin is the one given in the object's record, according to the museum's record. When the record is cautious (“probably”, “attributed to”, a question mark), the object is placed but flagged as uncertain. Objects whose record only says “Tunisia” or “North Africa” are not placed on the map of Tunisia; they are listed under “Place not specified”. Museums are placed at the centre of their city.</p>"
+  },
+  {
+   "fr": "<p><b>Sources des coordonnées.</b> Sites antiques et villes de Tunisie : <a href=\"https://pleiades.stoa.org/\">Pleiades</a>, gazetier des lieux antiques (licence CC BY 3.0), chaque lieu renvoyant à sa notice ; Kairouan et villes des musées : <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domaine public). Fond de carte : Made with Natural Earth. Quelques villes n'ont pas encore de coordonnées sourcées : elles figurent dans la liste mais pas sur la carte.</p>",
+   "en": "<p><b>Sources of the coordinates.</b> Ancient sites and towns of Tunisia: <a href=\"https://pleiades.stoa.org/\">Pleiades</a>, gazetteer of ancient places (CC BY 3.0 licence), each place linking to its record; Kairouan and the museum cities: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (public domain). Base map: Made with Natural Earth. A few cities do not yet have sourced coordinates: they appear in the list but not on the map.</p>"
+  },
+  {
+   "fr": "<p><a href=\"inventaire.html\">Inventaire complet</a> · <a href=\"methode.html\">Nos sources</a> · <a href=\"contribuer.html\">Participer</a>.</p>",
+   "en": "<p><a href=\"inventaire.html\">Full inventory</a> · <a href=\"methode.html\">Our sources</a> · <a href=\"contribuer.html\">Contribute</a>.</p>"
+  },
+  {
+   "fr": "aria-label=\"${esc(v.nom)} : ${k} objet${k>1?\"s\":\"\"}\"",
+   "en": "aria-label=\"${esc(v.nom)}: ${k} object${k>1?\"s\":\"\"}\""
+  },
+  {
+   "fr": "y=\"${(T[1]+16).toFixed(1)}\">Tunisie</text>",
+   "en": "y=\"${(T[1]+16).toFixed(1)}\">Tunisia</text>"
+  },
+  {
+   "fr": "`Pas encore placées sur la carte (coordonnées à sourcer) : ${",
+   "en": "`Not yet placed on the map (coordinates to be sourced): ${"
+  },
+  {
+   "fr": "aria-label=\"${esc(o.nom)} : ${k} objet${k>1?\"s\":\"\"}${ki?`, dont ${ki} d'attribution incertaine`:\"\"}\"",
+   "en": "aria-label=\"${esc(o.nom)}: ${k} object${k>1?\"s\":\"\"}${ki?`, of which ${ki} uncertain`:\"\"}\""
+  },
+  {
+   "fr": "etat.o===NL?\"Lieu non précisé\":O[etat.o].nom",
+   "en": "etat.o===NL?\"Place not specified\":O[etat.o].nom"
+  },
+  {
+   "fr": "aria-label=\"Retirer ce choix : ${esc(t)}\"",
+   "en": "aria-label=\"Remove this choice: ${esc(t)}\""
+  },
+  {
+   "fr": "`<b>${rows.length} objet${rows.length>1?\"s\":\"\"}</b>`+(nomO?` <span>venant de</span> ${tag(nomO,\"o\")}`:\"\")+(nomV?` <span>conservés à</span> ${tag(nomV,\"v\")}`:\"\")+(!nomO&&!nomV?\" <span>dans l'inventaire</span>\":\"\")",
+   "en": "`<b>${rows.length} object${rows.length>1?\"s\":\"\"}</b>`+(nomO?` <span>from</span> ${tag(nomO,\"o\")}`:\"\")+(nomV?` <span>held in</span> ${tag(nomV,\"v\")}`:\"\")+(!nomO&&!nomV?\" <span>in the inventory</span>\":\"\")"
+  },
+  {
+   "fr": "x.p.o===NL?\"lieu non précisé\":O[x.p.o].nom",
+   "en": "x.p.o===NL?\"place not specified\":O[x.p.o].nom"
+  },
+  {
+   "fr": "<a href=\"inventaire.html#${esc(f.id)}\">${esc(f.titre)}</a>",
+   "en": "<a href=\"inventaire.html#${esc(f.id)}\" lang=\"fr\">${esc(f.titre)}</a>"
+  },
+  {
+   "fr": "<span class=\"inc-tag\">incertain</span>",
+   "en": "<span class=\"inc-tag\">uncertain</span>"
+  },
+  {
+   "fr": "`<button class=\"plus\" type=\"button\">Afficher ${Math.min(PAGE,rows.length-n)} de plus (${rows.length-n} restants)</button>`",
+   "en": "`<button class=\"plus\" type=\"button\">Show ${Math.min(PAGE,rows.length-n)} more (${rows.length-n} remaining)</button>`"
+  },
+  {
+   "fr": "o.nom+(o.lat==null?\" (non placé)\":\"\")]),[NL,\"Lieu non précisé\"]]",
+   "en": "o.nom+(o.lat==null?\" (not placed)\":\"\")]),[NL,\"Place not specified\"]]"
+  },
+  {
+   "fr": "(V[c]&&V[c].lat!=null?\"\":\" (non placée)\")",
+   "en": "(V[c]&&V[c].lat!=null?\"\":\" (not placed)\")"
+  },
+  {
+   "fr": "$(\"refs\").innerHTML=\"Notices des lieux : \"",
+   "en": "$(\"refs\").innerHTML=\"Place records: \""
+  },
+  {
+   "fr": "$(\"t-sel\").textContent=\"La carte n'a pas pu être chargée. Rechargez la page.\"",
+   "en": "$(\"t-sel\").textContent=\"The map could not be loaded. Please reload the page.\""
+  }
+ ]
+}

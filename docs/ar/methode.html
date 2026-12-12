@@ -1,0 +1,292 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مصادرنا · التراث التونسي في الخارج</title>
+<!-- entete -->
+<meta name="description" content="كيف تُجمع بطاقات الجرد ويُتحقّق منها وتُصنّف، وما المصادر المعتمدة.">
+<link rel="canonical" href="https://benjello.github.io/inventaire-patrimoine-tunisien/ar/methode.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.ar">
+<link rel="alternate" hreflang="fr" href="https://benjello.github.io/inventaire-patrimoine-tunisien/methode.html">
+<link rel="alternate" hreflang="ar" href="https://benjello.github.io/inventaire-patrimoine-tunisien/ar/methode.html">
+<link rel="alternate" hreflang="en" href="https://benjello.github.io/inventaire-patrimoine-tunisien/en/methode.html">
+<link rel="alternate" hreflang="x-default" href="https://benjello.github.io/inventaire-patrimoine-tunisien/methode.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="التراث التونسي في الخارج">
+<meta property="og:locale" content="ar_TN">
+<meta property="og:title" content="مصادرنا · التراث التونسي في الخارج">
+<meta property="og:description" content="كيف تُجمع بطاقات الجرد ويُتحقّق منها وتُصنّف، وما المصادر المعتمدة.">
+<meta property="og:url" content="https://benjello.github.io/inventaire-patrimoine-tunisien/ar/methode.html">
+<meta property="og:image" content="https://benjello.github.io/inventaire-patrimoine-tunisien/apercu-ar.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="التراث التونسي في الخارج">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6b1f4f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../polices/polices.css">
+<link rel="stylesheet" href="../polices/polices-ar.css">
+<!-- /entete -->
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style><style>
+.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
+.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
+.doc .tw{overflow-x:auto}
+.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
+</style><link rel="stylesheet" href="../site.css">
+<style>
+/* Arabe, de droite à gauche */
+body,h1,h2,h3,h4,.site .nom,.btn,label,select,button,.sommaire b{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
+h1{line-height:1.35}h1 em{font-style:normal}
+[lang="fr"],[lang="en"]{font-family:var(--body)}
+.card{border-left:1px solid var(--rule);border-right:4px solid var(--c)}
+.sommaire{border-left:0;border-right:2px solid var(--rule);padding-left:0;padding-right:14px}
+@media (max-width:760px){.langs{right:auto;left:16px}.site .nom{padding-right:0;padding-left:150px}}
+.doc ol,.doc ul{padding-left:0;padding-right:22px}
+th,td{text-align:right}
+</style>
+</head><body>
+<a class="aller" href="#contenu">انتقل إلى المحتوى</a>
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html">الرئيسية</a><a href="inventaire.html">الجرد</a><a href="carte.html">الخريطة</a><a href="histoires.html">قصص الخروج</a><a href="textes.html">القانون</a><a href="presse.html">في الإعلام</a><a href="methode.html" aria-current="page">مصادرنا</a><a href="contribuer.html">شارك</a></nav><div class="langs" aria-label="اللغة"><a href="../methode.html" lang="fr" hreflang="fr">FR</a><a href="methode.html" lang="ar" hreflang="ar" aria-current="true">عربي</a><a href="../en/methode.html" lang="en" hreflang="en">EN</a></div></div></header>
+<main id="contenu" tabindex="-1" class="doc" data-sommaire><h1>مصادرنا</h1>
+<p>الوضع في 27 نوفمبر 2026. تصف هذه الوثيقة كيف جُمعت بطاقات الجرد وكيف تمّ التحقّق منها وتصنيفها، وما بقي إنجازه. وهي تُحيَّن مع تقدّم البحث.</p>
+<h2>1. المبدأ</h2>
+<p>تصف كلّ بطاقة قطعة خرجت من تونس وتُحفظ اليوم خارج البلاد. كلّ معلومة في البطاقة مأخوذة من مصدر مذكور، وفي المقام الأوّل البطاقة الرسمية للمؤسسة التي تحتفظ بالقطعة. لا يُستكمل شيء من الذاكرة: الخانة التي لا يذكرها المصدر تبقى فارغة.</p>
+<p>أُنجز الجمع بمساعدة أدوات الذكاء الاصطناعي، تحت إشراف صاحب المشروع. تبحث هذه الأدوات عن البطاقات وتقرؤها وتستخرج خاناتها؛ أمّا تصنيفات القيمة التراثية فهي مقترحات ينبغي أن يصادق عليها مختصّون.</p>
+<h2>2. المصادر التي رُجع إليها</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>المصدر</th>
+<th>الاستعمال</th>
+<th>طريقة الاطّلاع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الفهرس الإلكتروني لمتحف اللوفر (<bdi>collections.louvre.fr</bdi>)</td>
+<td>بطاقات مفصّلة: مكان الاكتشاف، طريقة الاقتناء وتاريخه، المالكون السابقون، المراجع، الصورة</td>
+<td>قراءة كلّ بطاقة</td>
+</tr>
+<tr>
+<td lang="fr" dir="ltr">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (édition en ligne)</td>
+<td>القائمة الكاملة للأنصاب الـ1383: رقم الفهرس، رقم الجرد، رقم «مدوّنة النقوش السامية» (<bdi>CIS</bdi>)، البعثة التي جلبتها؛ تاريخ المجموعة</td>
+<td>جدول الفهرس الإلكتروني</td>
+</tr>
+<tr>
+<td>الفهرس الإلكتروني للمتحف البريطاني (<bdi>britishmuseum.org/collection</bdi>)</td>
+<td>البطاقات: مكان العثور، الاقتناء، المنقّب، المراجع</td>
+<td>قُرئت 4 بطاقات؛ ثمّ يمنع الموقع القراءة الآلية</td>
+</tr>
+<tr>
+<td>الصحافة التونسية والدولية، التقارير البرلمانية، المنشورات الأكاديمية</td>
+<td>السياق، عمليات الاسترجاع الأخيرة، الفاعلون، الإطار القانوني</td>
+<td>قراءة المقالات المذكورة</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. المراحل</h2>
+<ol>
+<li><strong>الرصد.</strong> بحث على الويب مقصور على نطاق موقع كلّ متحف، بأسماء مواقع تونسية (قرطاج، أوتيك، حضرموت/سوسة، دقّة، الجمّ/تيسدروس، بولا ريجيا، القيروان، تونس)، وأسماء منقّبين (<bdi>Pricot de Sainte-Marie</bdi>، <bdi>Delattre</bdi>، <bdi>Hérisson</bdi>، <bdi>Davis</bdi>، <bdi>Reade</bdi>، <bdi>Daux</bdi>، <bdi>Marchant</bdi>)، وأنواع القطع (نصب، فسيفساء، تمثال، نقيشة).</li>
+<li><strong>قراءة البطاقات.</strong> تُفتح كلّ بطاقة مرصودة وتُقرأ كاملة. تُنقل الخانات كما وردت في البطاقة (مع اقتباسات قصيرة بلغتها الأصلية في ما يخصّ المصدر والمنشأ).</li>
+<li><strong>الفرز.</strong> تُستبعد القطع التي لا تذكر بطاقتها أصلًا تونسيًا (في إحدى سلاسل البحث، كانت 5 بطاقات من 19 تخصّ إيران أو تركيا أو الشرق الأدنى فحُذفت). ويُحتفظ بالأصل الذي يضع عليه المتحف علامة «؟» مع مستوى إثبات B أو C.</li>
+<li><strong>التوحيد.</strong> تُنقل الخانات إلى الشبكة المشتركة (29 خانة): التعريف، الأصل، المكان الحالي، الخروج من تونس، القيمة، الصورة، المصادر، المتابعة. وتُستنتج فترة الخروج من تاريخ الاقتناء أو من بعثة التنقيب.</li>
+<li><strong>التصنيف.</strong> تُمنح كلّ بطاقة قيمة تراثية (كبرى، مهمّة، عادية) ومستوى إثبات (من A إلى D)، معرّفين أدناه.</li>
+<li><strong>الأرشفة.</strong> تُحفظ كلّ بطاقة مذكورة في «آلة الزمن» (<bdi>Wayback Machine</bdi>) التابعة لأرشيف الإنترنت (<bdi>web.archive.org</bdi>)، لتبقى متاحة إن عدّل المتحف صفحته أو حذفها.</li>
+<li><strong>النشر.</strong> تُجمع البطاقات في ملفّ واحد يغذّي الموقع ويمكن لأيّ كان <a href="../data/fiches.csv">تنزيله</a>.</li>
+</ol>
+<h3 id="sortie">طريقة الخروج وفترته</h3>
+<p>تأخذ طريقة الخروج وفترته كلّ منهما قيمة من قائمة مغلقة، حتّى يمكن مقارنة البطاقات وتصفيتها. ويُحتفظ بنصّ المصدر إلى جانبها، في التفاصيل. لا تُعطى قيمة إلّا إذا كان المصدر يسوّغها: الفرضية («مرجّح»، «ربّما»، «يحتاج إلى تأكيد») تترك الطريقة غير معروفة، وتحفظها التفاصيل. وحين يصف المصدر سلسلة (عُثر عليها، ثمّ بيعت، ثمّ أوصي بها)، تُعتمد أوّل حلقة موثّقة. تظهر القيم بالفرنسية في البطاقات وفي التصفية؛ وأسماؤها الفرنسية مذكورة بين قوسين.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>طريقة الخروج</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تنقيب أو اكتشاف <small lang="fr" dir="ltr">(Fouille ou découverte)</small></td>
+<td>قطعة عُثر عليها خلال حفريات أو اكتشاف، ثمّ أخذها المنقّب أو أُخذت لفائدة مؤسسته</td>
+</tr>
+<tr>
+<td>قسمة الحفريات <small lang="fr" dir="ltr">(Partage de fouille)</small></td>
+<td>نصيب من اللُّقى يُسند رسميًّا إلى المؤسسة الأجنبية</td>
+</tr>
+<tr>
+<td>انتزاع <small lang="fr" dir="ltr">(Enlèvement)</small></td>
+<td>اقتطاع من معلم قائم في مكانه</td>
+</tr>
+<tr>
+<td>هديّة دبلوماسية <small lang="fr" dir="ltr">(Présent diplomatique)</small></td>
+<td>هبة من العاهل أو الحكومة التونسية إلى دولة أو عاهل أجنبي</td>
+</tr>
+<tr>
+<td>اقتناء خلال بعثة <small lang="fr" dir="ltr">(Acquisition en mission)</small></td>
+<td>اقتناء تمّ خلال بعثة علمية، دون تفاصيل أخرى (مصطلح اللوفر)</td>
+</tr>
+<tr>
+<td>شراء <small lang="fr" dir="ltr">(Achat)</small></td>
+<td>شراء من قبل المتحف أو وسيط مسمّى</td>
+</tr>
+<tr>
+<td>هبة <small lang="fr" dir="ltr">(Don)</small></td>
+<td>هبة إلى المتحف أو إلى وسيط مسمّى</td>
+</tr>
+<tr>
+<td>وصيّة <small lang="fr" dir="ltr">(Legs)</small></td>
+<td>وصيّة لفائدة المتحف</td>
+</tr>
+<tr>
+<td>نقل <small lang="fr" dir="ltr">(Transfert)</small></td>
+<td>نقل إلى مؤسسة أخرى أو إقليم آخر، دون بيع أو هبة موثّقين</td>
+</tr>
+<tr>
+<td>رصيد قديم <small lang="fr" dir="ltr">(Ancien fonds)</small></td>
+<td>موجود في المجموعات دون تاريخ أو طريقة دخول، كما يصفه المتحف</td>
+</tr>
+<tr>
+<td>غير معروف <small lang="fr" dir="ltr">(Inconnu)</small></td>
+<td>لا يذكر المصدر شيئًا، أو يذكر فرضية فقط</td>
+</tr>
+</tbody>
+</table></div>
+<p>تُقرأ الفترة من تاريخ الخروج حين يذكره المصدر (تنقيب، قسمة، انتزاع، هديّة دبلوماسية، بيع في تونس). وفي أغلب الأحيان، لا يذكر المصدر إلّا تاريخ الدخول إلى مجموعة خارج تونس: فتكون القطعة قد خرجت في ذلك التاريخ على أقصى تقدير. لذا فإنّ دخولًا سنة 1885 لا يُثبت خروجًا في عهد الحماية: يُصنَّف «قبل 1956 (دون تحديد)»، ويوضّح الموقع «على أقصى تقدير». ودخول بعد 1956 لا يحدّد تاريخ الخروج: فتبقى الفترة غير معروفة.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>فترة الخروج</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>العصور القديمة <small lang="fr" dir="ltr">(Antiquité)</small></td>
+<td>خرج من تونس في العصور القديمة</td>
+</tr>
+<tr>
+<td>قبل 1881 <small lang="fr" dir="ltr">(Avant 1881)</small></td>
+<td>خرج قبل معاهدة باردو</td>
+</tr>
+<tr>
+<td>الحماية <small lang="fr" dir="ltr">(Protectorat)</small></td>
+<td>خرج بين 1881 و1956</td>
+</tr>
+<tr>
+<td>قبل 1956 (دون تحديد) <small lang="fr" dir="ltr">(Avant 1956 (sans précision))</small></td>
+<td>خرج على أقصى تقدير في عهد الحماية، دون معرفة إن كان ذلك قبل 1881 أو بعدها</td>
+</tr>
+<tr>
+<td>بعد 1956 <small lang="fr" dir="ltr">(Après 1956)</small></td>
+<td>خرج بعد الاستقلال</td>
+</tr>
+<tr>
+<td>غير معروفة <small lang="fr" dir="ltr">(Inconnue)</small></td>
+<td>لا يوجد تاريخ يسمح بتحديد زمن الخروج</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. مستوى الإثبات</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>المستوى</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>الأصل التونسي وطريقة الخروج يشهد عليهما بطاقة المتحف أو وثيقة أرشيفية</td>
+</tr>
+<tr>
+<td>B</td>
+<td>الأصل ثابت؛ وطريقة الخروج مستنتجة من كتاب أو تقرير تنقيب، أو مكان يضع عليه المتحف علامة «؟»</td>
+</tr>
+<tr>
+<td>C</td>
+<td>أصل مرجّح، يحتاج إلى تأكيد</td>
+</tr>
+<tr>
+<td>D</td>
+<td>إشارة غير متحقَّق منها (صحافة، منتدى)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. القيمة التراثية</h2>
+<p>تصنيف مؤقّت في ثلاثة مستويات، انطلاقًا من عناصر البطاقات وحدها:</p>
+<ul>
+<li><strong>كبرى</strong>: قطعة ضخمة أو نادرة أو مرجعية (تمثال كامل، أرضية فسيفساء كبيرة، تابوت منحوت، نقيشة تاريخية مؤرّخة)، أو جزء من مجموعة مقسّمة بين تونس والخارج.</li>
+<li><strong>مهمّة</strong>: قطعة منقوشة ومنشورة (<bdi>CIL</bdi>، <bdi>CIS</bdi>)، معروضة، أو أُعيرت لمعارض.</li>
+<li><strong>عادية</strong>: قطعة من سلسلة (مصباح، جرّة، تمثال صغير مجزّأ)، ذات أهمية بوصفها شاهدًا على مجموعة.</li>
+</ul>
+<p>لا تُذكر القيمة المالية إلّا إذا وُجد بيع فعلي أو تقدير منشور؛ ولم يُسجَّل أيّ منهما بعدُ.</p>
+<h2>6. الصور</h2>
+<p>الصور ملك للمتاحف ولمصوّريها (أغلبها «جميع الحقوق محفوظة»). يعرضها الموقع مباشرة من موقع المتحف، مع ذكر مصدرها، دون الاحتفاظ بنسخة علنية منها. يمنع ملفّ <bdi>robots.txt</bdi> الخاصّ باللوفر أدوات الذكاء الاصطناعي من تنزيل صوره، لذلك لا يُنزّلها المشروع.</p>
+<h2>7. حدود معروفة</h2>
+<ul>
+<li><strong>تغطية جزئية.</strong> 260 بطاقة مفصّلة في نحو خمسين مؤسسة، و1383 نصبًا مُدرجًا في اللوفر. ولا يزال كثير من المتاحف بحاجة إلى البحث فيها.</li>
+<li><strong>المتحف البريطاني.</strong> بعد 4 بطاقات، يعرض الموقع اختبارًا لمنع الروبوتات. لم نتحايل عليه؛ ويجب نقل البطاقات المتبقّية يدويًّا.</li>
+<li><strong>أنصاب قرطاج.</strong> تنقل قائمة الأنصاب الـ1383 جدول فهرس اللوفر؛ ولا توجد بطاقات مفصّلة إلّا لعيّنة منها.</li>
+<li><strong>أرقام متباينة.</strong> لا تتّفق المصادر دائمًا (مثلًا 1383 نصبًا في فهرس 2024، و1420 في مقال للّوفر سنة 2023)؛ ويُذكر المصدر المعتمد.</li>
+<li><strong>المصطلحات.</strong> «قسمة بعد الحفريات» أو «هبة» أو «شراء» تصف الطريقة التي دخلت بها القطعة المتحف، لا مشروعيتها في ضوء القانون التونسي آنذاك. وهذه المسألة تحتاج إلى تحليل مستقلّ.</li>
+</ul>
+<h2>8. للتحقّق أو التصحيح</h2>
+<p>تحيل كلّ بطاقة إلى بطاقتها المصدر. يستطيع أيّ شخص التحقّق من خانة بفتح تلك البطاقة، أو نسختها في «آلة الزمن». التصحيحات مرحَّب بها: اذكر معرّف البطاقة (<bdi>TN-xxxx</bdi>) والخانة والمصدر.</p></main><script src="../site.js"></script></body></html>

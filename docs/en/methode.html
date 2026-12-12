@@ -1,0 +1,280 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our sources · Tunisian heritage abroad</title>
+<!-- entete -->
+<meta name="description" content="How the inventory records are gathered, checked and classified, and which sources are used.">
+<link rel="canonical" href="https://benjello.github.io/inventaire-patrimoine-tunisien/en/methode.html">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" hreflang="fr" href="https://benjello.github.io/inventaire-patrimoine-tunisien/methode.html">
+<link rel="alternate" hreflang="ar" href="https://benjello.github.io/inventaire-patrimoine-tunisien/ar/methode.html">
+<link rel="alternate" hreflang="en" href="https://benjello.github.io/inventaire-patrimoine-tunisien/en/methode.html">
+<link rel="alternate" hreflang="x-default" href="https://benjello.github.io/inventaire-patrimoine-tunisien/methode.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tunisian heritage abroad">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Our sources · Tunisian heritage abroad">
+<meta property="og:description" content="How the inventory records are gathered, checked and classified, and which sources are used.">
+<meta property="og:url" content="https://benjello.github.io/inventaire-patrimoine-tunisien/en/methode.html">
+<meta property="og:image" content="https://benjello.github.io/inventaire-patrimoine-tunisien/apercu.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tunisian heritage abroad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6b1f4f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../polices/polices.css">
+<!-- /entete -->
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style><style>
+.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
+.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
+.doc .tw{overflow-x:auto}
+.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
+</style><link rel="stylesheet" href="../site.css">
+</head><body>
+<a class="aller" href="#contenu">Skip to content</a>
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">Tunisian heritage abroad</a><nav aria-label="Sections"><a href="index.html">Home</a><a href="inventaire.html">Inventory</a><a href="carte.html">Map</a><a href="histoires.html">How they left</a><a href="textes.html">The law</a><a href="presse.html">In the press</a><a href="methode.html" aria-current="page">Our sources</a><a href="contribuer.html">Contribute</a></nav><div class="langs" aria-label="Language"><a href="../methode.html" lang="fr" hreflang="fr">FR</a><a href="../ar/methode.html" lang="ar" hreflang="ar">عربي</a><a href="methode.html" lang="en" hreflang="en" aria-current="true">EN</a></div></div></header>
+<main id="contenu" tabindex="-1" class="doc" data-sommaire><h1>Our sources</h1>
+<p>As of 27 November 2026. This document describes how the inventory records were gathered, checked and classified, and what remains to be done. It is updated as research progresses.</p>
+<h2>1. Principle</h2>
+<p>Each record describes an object that left Tunisia and is held outside the country today. Every piece of information in the record comes from a cited source, first of all the official record of the institution that holds the object. Nothing is filled in from memory: a field the source does not provide stays empty.</p>
+<p>The collection was carried out with the help of artificial intelligence tools, under the direction of the project lead. These tools search for the records, read them and extract their fields; the heritage value rankings are proposals to be validated by specialists.</p>
+<h2>2. Sources consulted</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Use</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Online catalogue of the Louvre (collections.louvre.fr)</td>
+<td>Detailed records: findspot, mode and date of acquisition, previous owners, bibliography, image</td>
+<td>Each record read</td>
+</tr>
+<tr>
+<td>H. Le Meaux (ed.), <em lang="fr">Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (online edition)</td>
+<td>Full list of the 1,383 stelae: catalogue no., inventory no., Corpus Inscriptionum Semiticarum (CIS) no., mission of origin; history of the collection</td>
+<td>Table of the online catalogue</td>
+</tr>
+<tr>
+<td>Online catalogue of the British Museum (britishmuseum.org/collection)</td>
+<td>Records: findspot, acquisition, excavator, bibliography</td>
+<td>4 records read; the site then blocks automated reading</td>
+</tr>
+<tr>
+<td>Tunisian and international press, parliamentary reports, academic publications</td>
+<td>Context, recent restitutions, actors, legal framework</td>
+<td>Cited articles read</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. Steps</h2>
+<ol>
+<li><strong>Identification.</strong> Web search limited to each museum's domain, using the names of Tunisian sites (Carthage, Utica, Hadrumetum/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), of excavators (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) and of object types (stele, mosaic, statue, inscription).</li>
+<li><strong>Reading the records.</strong> Each record found is opened and read in full. The fields are taken down as the record gives them (short quotations in the original language for provenance).</li>
+<li><strong>Sorting.</strong> Objects whose Tunisian origin is not stated in the record are set aside (in one of the search series, 5 records out of 19 concerned Iran, Turkey or the Near East and were removed). An origin marked “?” by the museum is kept with evidence level B or C.</li>
+<li><strong>Standardisation.</strong> The fields are entered in the common grid (29 fields): identification, origin, current location, export from Tunisia, value, image, sources, follow-up. The mode and period of export each follow a closed list (below).</li>
+<li><strong>Classification.</strong> Each record is given a heritage value (major, significant, common) and an evidence level (A to D), defined below.</li>
+<li><strong>Archiving.</strong> Each cited record is saved on the Internet Archive's Wayback Machine (web.archive.org), so that it remains available if the museum changes or removes its page.</li>
+<li><strong>Publication.</strong> The records are gathered in a single file that feeds the site and that anyone can <a href="../data/fiches.csv">download</a>.</li>
+</ol>
+<h3 id="sortie">Mode and period of export</h3>
+<p>The mode and the period of export each take a value from a closed list, so that records can be compared and filtered. The source's own wording is kept alongside, as a detail. A value is only given if the source supports it: a hypothesis (“probable”, “perhaps”, “to be confirmed”) leaves the mode unknown, and the detail keeps it. When the source describes a chain (found, then sold, then bequeathed), the mode used is the first documented link. The values appear in French in the records and filters; their French names are given in brackets.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mode of export</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Excavation or discovery <small lang="fr">(Fouille ou découverte)</small></td>
+<td>Object found during excavations or a discovery, then taken away by the excavator or for their institution</td>
+</tr>
+<tr>
+<td>Division of finds <small lang="fr">(Partage de fouille)</small></td>
+<td>Share of the finds officially allotted to the foreign institution</td>
+</tr>
+<tr>
+<td>Removal <small lang="fr">(Enlèvement)</small></td>
+<td>Taken from a monument still standing</td>
+</tr>
+<tr>
+<td>Diplomatic gift <small lang="fr">(Présent diplomatique)</small></td>
+<td>Gift from the Tunisian sovereign or government to a foreign State or sovereign</td>
+</tr>
+<tr>
+<td>Acquired on a mission <small lang="fr">(Acquisition en mission)</small></td>
+<td>Acquired during a scientific mission, with no further detail (the Louvre's term)</td>
+</tr>
+<tr>
+<td>Purchase <small lang="fr">(Achat)</small></td>
+<td>Purchase by the museum or by a named intermediary</td>
+</tr>
+<tr>
+<td>Gift <small lang="fr">(Don)</small></td>
+<td>Gift to the museum or to a named intermediary</td>
+</tr>
+<tr>
+<td>Bequest <small lang="fr">(Legs)</small></td>
+<td>Bequest to the museum</td>
+</tr>
+<tr>
+<td>Transfer <small lang="fr">(Transfert)</small></td>
+<td>Moved to another institution or territory, with no documented sale or gift</td>
+</tr>
+<tr>
+<td>Old holdings <small lang="fr">(Ancien fonds)</small></td>
+<td>In the collections with no date or mode of entry, as described by the museum</td>
+</tr>
+<tr>
+<td>Unknown <small lang="fr">(Inconnu)</small></td>
+<td>The source says nothing, or only a hypothesis</td>
+</tr>
+</tbody>
+</table></div>
+<p>The period is read from the date of export when the source gives it (excavation, division, removal, diplomatic gift, sale in Tunis). Most often, the source only gives the date of entry into a collection outside Tunisia: the object therefore left at the latest on that date. An entry in 1885 thus does not prove an export under the Protectorate: it is classed as “Before 1956 (unspecified)”, and the site says “at the latest”. An entry after 1956 does not date the export: the period remains unknown.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Period of export</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antiquity <small lang="fr">(Antiquité)</small></td>
+<td>Left Tunisia in Antiquity</td>
+</tr>
+<tr>
+<td>Before 1881 <small lang="fr">(Avant 1881)</small></td>
+<td>Left before the Treaty of Bardo</td>
+</tr>
+<tr>
+<td>Protectorate <small lang="fr">(Protectorat)</small></td>
+<td>Left between 1881 and 1956</td>
+</tr>
+<tr>
+<td>Before 1956 (unspecified) <small lang="fr">(Avant 1956 (sans précision))</small></td>
+<td>Left during the Protectorate at the latest, without knowing whether before or after 1881</td>
+</tr>
+<tr>
+<td>After 1956 <small lang="fr">(Après 1956)</small></td>
+<td>Left after independence</td>
+</tr>
+<tr>
+<td>Unknown <small lang="fr">(Inconnue)</small></td>
+<td>No date allows the export to be dated</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. Evidence level</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Tunisian origin and mode of export attested by the museum's record or an archive</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Origin attested; mode of export deduced from a publication or an excavation report, or place marked “?” by the museum</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Probable origin, to be confirmed</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Unverified report (press, forum)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Heritage value</h2>
+<p>A provisional three-level ranking, based only on what the records say:</p>
+<ul>
+<li><strong>Major</strong>: a monumental, rare or reference piece (full-length statue, large pavement, carved sarcophagus, dated historical inscription), or a fragment of a whole split between Tunisia and abroad.</li>
+<li><strong>Significant</strong>: an inscribed and published piece (CIL, CIS), on display, or lent to exhibitions.</li>
+<li><strong>Common</strong>: a series object (lamp, amphora, fragmentary figurine), of interest as evidence of a larger group.</li>
+</ul>
+<p>Monetary value is only given where an actual sale or a published estimate exists; none has been recorded yet.</p>
+<h2>6. Images</h2>
+<p>The images belong to the museums and their photographers (most are “all rights reserved”). The site displays them directly from the museum's website, with their credit, without keeping a public copy. The Louvre's robots.txt file forbids artificial intelligence tools from downloading its images, so the project does not download them.</p>
+<h2>7. Known limitations</h2>
+<ul>
+<li><strong>Partial coverage.</strong> 260 detailed records in some fifty institutions, and 1,383 stelae listed at the Louvre. Many museums have yet to be examined.</li>
+<li><strong>British Museum.</strong> After 4 records, the site returns an anti-bot check. It was not bypassed; the remaining records must be taken down by hand.</li>
+<li><strong>Carthage stelae.</strong> The list of 1,383 stelae reproduces the table of the Louvre catalogue; detailed records exist only for a sample.</li>
+<li><strong>Diverging figures.</strong> Sources do not always agree (for example 1,383 stelae in the 2024 catalogue, 1,420 in a 2023 Louvre article); the source used is stated.</li>
+<li><strong>Vocabulary.</strong> “Division of finds”, “gift” or “purchase” describe how the object entered the museum, not whether it was lawful under the Tunisian law of the time. That question calls for a separate analysis.</li>
+</ul>
+<h2>8. To reproduce or correct</h2>
+<p>Each record links to its source record. Anyone can check a field by opening that record, or its copy on the Wayback Machine. Corrections are welcome: give the record's identifier (TN-xxxx), the field and the source.</p></main><script src="../site.js"></script></body></html>

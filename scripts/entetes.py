@@ -2,14 +2,16 @@
 adresse canonique, versions linguistiques, icône d'onglet, polices servies par le site. Ajoute aussi le lien
 « Aller au contenu » au début du corps, et écrit docs/sitemap.xml (à déclarer dans Google Search Console :
 un site de projet GitHub Pages n'a pas de robots.txt à la racine du domaine).
-Usage : python3 -I scripts/entetes.py. Les scripts qui génèrent des pages (histoires.py, accueil_ar.py,
-contribuer_ar.py) le relancent eux-mêmes. Pour une nouvelle page, l'ajouter à PAGES ci-dessous.
+Usage : python3 -I scripts/entetes.py. Les scripts qui génèrent des pages (histoires.py, traduire.py)
+le relancent eux-mêmes. Pour une nouvelle page, l'ajouter à PAGES ci-dessous.
 Le bloc est encadré par <!-- entete --> … <!-- /entete --> : il est remplacé à chaque passage, ne pas le modifier à la main."""
 import datetime, html, os, re, subprocess
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 BASE = 'https://benjello.github.io/inventaire-patrimoine-tunisien/'
-NOM = {'fr': "Patrimoine tunisien à l'étranger", 'ar': 'التراث التونسي في الخارج'}
-ALLER = {'fr': 'Aller au contenu', 'ar': 'انتقل إلى المحتوى'}
+NOM = {'fr': "Patrimoine tunisien à l'étranger", 'ar': 'التراث التونسي في الخارج', 'en': 'Tunisian heritage abroad'}
+ALLER = {'fr': 'Aller au contenu', 'ar': 'انتقل إلى المحتوى', 'en': 'Skip to content'}
+LOCALE = {'fr': 'fr_FR', 'ar': 'ar_TN', 'en': 'en_GB'}
+LANGUES = ['fr', 'ar', 'en']
 
 # chemin (sous docs/) : description
 PAGES = {
@@ -24,12 +26,26 @@ PAGES = {
     'ar/index.html': "جرد موثّق بالمصادر للممتلكات الثقافية التي خرجت من تونس وتحتفظ بها متاحف أجنبية.",
     'ar/histoires.html': "كيف غادرت قطع تونس: قصص موثّقة تفصل بين الثابت وما لا يزال محلّ نقاش.",
     'ar/contribuer.html': "ساعد الجرد: أبلغ عن قطعة أو صورة أو أرشيف أو مقال، أو راجع ترجمة.",
+    'ar/inventaire.html': "بطاقات الجرد: قطع خرجت من تونس، والمتحف الذي يحتفظ بها، ورقم جردها، وبطاقتها الرسمية.",
+    'ar/textes.html': "القانون التونسي للتراث، والاتفاقيات الدولية، وقانون البلدان التي تحتفظ بالقطع، مع مصادرها.",
+    'ar/presse.html': "مقالات صحفية عن التراث التونسي المحفوظ في الخارج، والبيوع المتنازع عليها، والاسترجاع.",
+    'ar/methode.html': "كيف تُجمع بطاقات الجرد ويُتحقّق منها وتُصنّف، وما المصادر المعتمدة.",
+    'ar/carte.html': "خريطة القطع التونسية المحفوظة في الخارج: أماكن منشئها في تونس ومدن المتاحف التي تحتفظ بها.",
+    'en/carte.html': "Map of Tunisian objects held abroad: places of origin in Tunisia and the cities of the museums that hold them.",
+    'en/index.html': "A sourced inventory of cultural property that left Tunisia and is held in museums abroad.",
+    'en/inventaire.html': "The inventory records: objects that left Tunisia, the museum that holds them, inventory number and official record.",
+    'en/histoires.html': "How objects left Tunisia: sourced stories that separate what is established from what is still disputed.",
+    'en/textes.html': "Tunisian heritage law, international conventions and the law of the countries holding the objects, with their sources.",
+    'en/presse.html': "Press articles about Tunisian heritage held abroad, contested sales and restitutions.",
+    'en/methode.html': "How the inventory records are gathered, checked and classified, and which sources are used.",
+    'en/contribuer.html': "Help the inventory: report an object, a photo, an archive or an article, or review a translation.",
 }
 
 def bloc(chemin, titre, desc):
-    ar = chemin.startswith('ar/')
-    lang, pre = ('ar', '../') if ar else ('fr', '')
-    base_page = chemin[3:] if ar else chemin
+    lang = chemin[:2] if chemin[:3] in ('ar/', 'en/') else 'fr'
+    ar = lang == 'ar'
+    pre = '' if lang == 'fr' else '../'
+    base_page = chemin[3:] if lang != 'fr' else chemin
     url = BASE + ('' if chemin == 'index.html' else chemin.replace('index.html', ''))
     e = lambda s: s.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
     img = BASE + ('apercu-ar.png' if ar else 'apercu.png')
@@ -37,17 +53,17 @@ def bloc(chemin, titre, desc):
         '<!-- entete -->',
         '<meta name="description" content="%s">' % e(desc),
         '<link rel="canonical" href="%s">' % url,
-        '<link rel="license" href="https://creativecommons.org/licenses/by/4.0/%s">' % ('deed.ar' if ar else 'deed.fr'),
+        '<link rel="license" href="https://creativecommons.org/licenses/by/4.0/%s">' % {'fr': 'deed.fr', 'ar': 'deed.ar', 'en': ''}[lang],
     ]
-    if ('ar/' + base_page) in PAGES:
-        fr = BASE + ('' if base_page == 'index.html' else base_page)
-        arv = BASE + 'ar/' + ('' if base_page == 'index.html' else base_page)
-        L += ['<link rel="alternate" hreflang="fr" href="%s">' % fr, '<link rel="alternate" hreflang="ar" href="%s">' % arv,
-              '<link rel="alternate" hreflang="x-default" href="%s">' % fr]
+    versions = [l for l in LANGUES if (base_page if l == 'fr' else l + '/' + base_page) in PAGES]
+    if len(versions) > 1:
+        adr = lambda l: BASE + ('' if l == 'fr' else l + '/') + ('' if base_page == 'index.html' else base_page)
+        L += ['<link rel="alternate" hreflang="%s" href="%s">' % (l, adr(l)) for l in versions]
+        L += ['<link rel="alternate" hreflang="x-default" href="%s">' % adr('fr')]
     L += [
         '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="%s">' % e(NOM[lang]),
-        '<meta property="og:locale" content="%s">' % ('ar_TN' if ar else 'fr_FR'),
+        '<meta property="og:locale" content="%s">' % LOCALE[lang],
         '<meta property="og:title" content="%s">' % e(titre),
         '<meta property="og:description" content="%s">' % e(desc),
         '<meta property="og:url" content="%s">' % url,
@@ -61,7 +77,7 @@ def bloc(chemin, titre, desc):
         '<link rel="apple-touch-icon" href="%sapple-touch-icon.png">' % pre,
         '<link rel="stylesheet" href="%spolices/polices.css">' % pre,
     ]
-    if ar or chemin == 'contribuer.html':  # contribuer.html affiche aussi des termes arabes
+    if ar or base_page == 'contribuer.html':  # la page Participer affiche aussi des termes arabes
         L.append('<link rel="stylesheet" href="%spolices/polices-ar.css">' % pre)
     L.append('<!-- /entete -->')
     return '\n'.join(L)
@@ -69,7 +85,7 @@ def bloc(chemin, titre, desc):
 def traiter(chemin, desc):
     p = R + 'docs/' + chemin
     t = open(p, encoding='utf-8').read()
-    lang = 'ar' if chemin.startswith('ar/') else 'fr'
+    lang = chemin[:2] if chemin[:3] in ('ar/', 'en/') else 'fr'
     # anciens éléments remplacés par le bloc
     t = re.sub(r'<!-- entete -->.*?<!-- /entete -->\n?', '', t, flags=re.S)
     t = re.sub(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com/[^"]*">\n?', '', t)

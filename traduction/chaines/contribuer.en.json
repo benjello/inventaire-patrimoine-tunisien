@@ -1,0 +1,297 @@
+{
+ "css": "",
+ "paires": [
+  {
+   "fr": "Participer · Patrimoine tunisien à l'étranger",
+   "en": "Contribute · Tunisian heritage abroad"
+  },
+  {
+   "fr": "<h1>Participer à l'inventaire</h1>",
+   "en": "<h1>Contribute to the inventory</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Il manque une photo à certaines fiches, et beaucoup ne disent pas encore comment l'objet a quitté la Tunisie. Si vous avez vu l'un de ces objets, si vous connaissez une archive, un article ou une ancienne photographie, votre aide compte. Chaque contribution est vérifiée avant d'entrer dans l'inventaire, et sa source est citée.</p>",
+   "en": "<p class=\"lede\">Some records lack a photo, and many do not yet say how the object left Tunisia. If you have seen one of these objects, or know of an archive, an article or an old photograph, your help matters. Every contribution is checked before it enters the inventory, and its source is cited.</p><p class=\"lede\">You can write in English, French or Arabic. The task list and the record titles are in French for now.</p>"
+  },
+  {
+   "fr": "<h2 id=\"t-form\">Envoyer sans compte</h2>",
+   "en": "<h2 id=\"t-form\">Send without an account</h2>"
+  },
+  {
+   "fr": "<p class=\"sub\">Remplissez ce formulaire : votre envoi devient un ticket public sur le dépôt du projet, où chacun peut suivre ce qui en est fait. Aucune adresse électronique n'est demandée.</p>",
+   "en": "<p class=\"sub\">Fill in this form: your submission becomes a public ticket on the project's repository, where anyone can follow what is done with it. No email address is asked for.</p>"
+  },
+  {
+   "fr": "<p class=\"form-off\" id=\"form-off\">Ce formulaire sera ouvert très prochainement. En attendant, les boutons ci-dessous passent par GitHub (compte gratuit).</p>",
+   "en": "<p class=\"form-off\" id=\"form-off\">This form will open very soon. In the meantime, the buttons below go through GitHub (free account).</p>"
+  },
+  {
+   "fr": "<legend>Vous envoyez</legend>",
+   "en": "<legend>You are sending</legend>"
+  },
+  {
+   "fr": "checked> Un renseignement</label>",
+   "en": "checked> Information</label>"
+  },
+  {
+   "fr": "value=\"photo\"> Une photo</label>",
+   "en": "value=\"photo\"> A photo</label>"
+  },
+  {
+   "fr": "value=\"page\"> Une page que le projet ne peut pas lire</label>",
+   "en": "value=\"page\"> A page the project cannot read</label>"
+  },
+  {
+   "fr": "Fiche concernée <small>(facultatif, ex. TN-0010)</small>",
+   "en": "Record concerned <small>(optional, e.g. TN-0010)</small>"
+  },
+  {
+   "fr": "Votre message<textarea",
+   "en": "Your message<textarea"
+  },
+  {
+   "fr": "placeholder=\"Ce que vous savez, ce que vous avez vu, l'erreur à corriger…\"",
+   "en": "placeholder=\"What you know, what you have seen, the error to correct…\""
+  },
+  {
+   "fr": "Source <small>(livre et page, article, archive, lien)</small><input name=\"source\" placeholder=\"Auteur, titre, année, page, ou une adresse web\">",
+   "en": "Source <small>(book and page, article, archive, link)</small><input name=\"source\" placeholder=\"Author, title, year, page, or a web address\">"
+  },
+  {
+   "fr": "Photo <small>(JPEG, PNG ou WebP, 6 Mo au plus ; ou un lien Wikimedia Commons dans « Source »)</small>",
+   "en": "Photo <small>(JPEG, PNG or WebP, 6 MB at most; or a Wikimedia Commons link in “Source”)</small>"
+  },
+  {
+   "fr": "Licence<select name=\"licence\"><option value=\"\">Choisir</option>",
+   "en": "Licence<select name=\"licence\"><option value=\"\">Choose</option>"
+  },
+  {
+   "fr": "<option>CC0 (domaine public)</option><option>Photo ancienne du domaine public</option>",
+   "en": "<option value=\"CC0 (domaine public)\">CC0 (public domain)</option><option value=\"Photo ancienne du domaine public\">Old photo in the public domain</option>"
+  },
+  {
+   "fr": "Crédit à afficher <small>(facultatif, public : un pseudonyme suffit)</small>",
+   "en": "Credit to display <small>(optional, public: a pseudonym is enough)</small>"
+  },
+  {
+   "fr": "J'ai compris que mon envoi sera public, et je n'y mets pas de données personnelles (les miennes ou celles d'autrui).",
+   "en": "I understand that my submission will be public, and I am not including any personal data (mine or anyone else's)."
+  },
+  {
+   "fr": "<button class=\"btn\" type=\"submit\">Envoyer</button>",
+   "en": "<button class=\"btn\" type=\"submit\">Send</button>"
+  },
+  {
+   "fr": "<h3>Un renseignement</h3>",
+   "en": "<h3>Information</h3>"
+  },
+  {
+   "fr": "<p>Une date de sortie, le nom d'un fouilleur ou d'un donateur, une erreur dans une fiche, un objet absent de l'inventaire.</p>",
+   "en": "<p>A date of export, the name of an excavator or a donor, an error in a record, an object missing from the inventory.</p>"
+  },
+  {
+   "fr": "<ul><li>Indiquez toujours votre source : livre, article, archive, page web, avec la page ou le lien.</li>\n<li>Ce qui ne peut pas être sourcé est noté comme hypothèse, pas comme un fait.</li></ul>",
+   "en": "<ul><li>Always give your source: book, article, archive, web page, with the page or the link.</li>\n<li>Anything that cannot be sourced is recorded as a hypothesis, not as a fact.</li></ul>"
+  },
+  {
+   "fr": ">Envoyer un renseignement</a>",
+   "en": ">Send information</a>"
+  },
+  {
+   "fr": "<h3>Une photo</h3>",
+   "en": "<h3>A photo</h3>"
+  },
+  {
+   "fr": "<p>Une photo que vous avez prise vous-même dans un musée, ou une photographie ancienne libre de droits.</p>",
+   "en": "<p>A photo you took yourself in a museum, or an old copyright-free photograph.</p>"
+  },
+  {
+   "fr": "<ul><li>Respectez le règlement de photographie du musée.</li>",
+   "en": "<ul><li>Follow the museum's photography rules.</li>"
+  },
+  {
+   "fr": "<li>Le plus simple : déposez-la sur <a href=\"https://commons.wikimedia.org/wiki/Special:UploadWizard\" rel=\"noopener\">Wikimedia Commons</a> sous licence libre (CC BY-SA 4.0 ou CC0), puis envoyez-nous le lien.</li>",
+   "en": "<li>The simplest way: upload it to <a href=\"https://commons.wikimedia.org/wiki/Special:UploadWizard\" rel=\"noopener\">Wikimedia Commons</a> under a free licence (CC BY-SA 4.0 or CC0), then send us the link.</li>"
+  },
+  {
+   "fr": "<li>Pas d'image reprise des sites des musées ou des maisons de vente : elles sont sous droits.</li><li>Pas de photo de personnes reconnaissables.</li></ul>",
+   "en": "<li>No images taken from museum or auction house websites: they are under copyright.</li><li>No photos of recognisable people.</li></ul>"
+  },
+  {
+   "fr": ">Proposer une photo</a>",
+   "en": ">Suggest a photo</a>"
+  },
+  {
+   "fr": "<h3>Une page que nous ne pouvons pas lire</h3>",
+   "en": "<h3>A page we cannot read</h3>"
+  },
+  {
+   "fr": "<p>Certains sites refusent la lecture automatique (British Museum, Drouot, Millon). Si vous consultez une de leurs notices ou un de leurs lots, enregistrez la page (Ctrl+S ou « Imprimer en PDF ») et joignez-la à un renseignement, avec son adresse.</p>",
+   "en": "<p>Some websites refuse automated reading (British Museum, Drouot, Millon). If you look at one of their records or lots, save the page (Ctrl+S or “Print to PDF”) and attach it to an information submission, with its address.</p>"
+  },
+  {
+   "fr": ">Envoyer une page</a>",
+   "en": ">Send a page</a>"
+  },
+  {
+   "fr": "<h3>Comment ça marche</h3>",
+   "en": "<h3>How it works</h3>"
+  },
+  {
+   "fr": "<p>Chaque contribution devient un ticket public et horodaté du dépôt GitHub du projet : chacun peut voir ce qui a été proposé et ce qui en a été fait. Le plus simple est le formulaire, sans compte. Si vous avez un compte GitHub, vous pouvez aussi ouvrir un ticket directement.</p>",
+   "en": "<p>Every contribution becomes a public, time-stamped ticket on the project's GitHub repository: anyone can see what was proposed and what was done with it. The simplest way is the form, with no account. If you have a GitHub account, you can also open a ticket directly.</p>"
+  },
+  {
+   "fr": "<p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p>",
+   "en": "<p>Do not include personal data, neither yours nor anyone else's (buyers, private sellers): the ticket is public. A pseudonym is enough to credit a photo.</p>"
+  },
+  {
+   "fr": "<h2>Missions</h2>",
+   "en": "<h2>Missions</h2>"
+  },
+  {
+   "fr": "<p class=\"counts\">Des tâches précises, à faire à la main, que nous ne pouvons pas faire nous-mêmes. Choisissez-en une, puis envoyez le résultat avec le bouton de la mission.</p>",
+   "en": "<p class=\"counts\">Specific tasks, to be done by hand, that we cannot do ourselves. Pick one, then send the result with the mission's button. The missions are written in French.</p>"
+  },
+  {
+   "fr": "<div class=\"missions\" id=\"missions\">",
+   "en": "<div class=\"missions\" id=\"missions\" lang=\"fr\">"
+  },
+  {
+   "fr": "<h2>Ce qui manque</h2>",
+   "en": "<h2>What is missing</h2>"
+  },
+  {
+   "fr": "id=\"counts\">Chargement des fiches…</p>",
+   "en": "id=\"counts\">Loading records…</p>"
+  },
+  {
+   "fr": "aria-label=\"Type de manque\"",
+   "en": "aria-label=\"Kind of gap\""
+  },
+  {
+   "fr": "aria-pressed=\"true\">Sans image</button>",
+   "en": "aria-pressed=\"true\">No image</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Sortie non documentée</button>",
+   "en": "aria-pressed=\"false\">Export not documented</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Sans acteur connu</button>",
+   "en": "aria-pressed=\"false\">No known actor</button>"
+  },
+  {
+   "fr": "<p class=\"counts\">Liste calculée à chaque ouverture de la page à partir de l'inventaire publié : elle est toujours à jour. Les fiches de valeur majeure sont en tête.</p>",
+   "en": "<p class=\"counts\">This list is computed from the published inventory each time the page opens, so it is always up to date. Records of major value come first.</p>"
+  },
+  {
+   "fr": "<footer><p>Les images des musées leur appartiennent ; l'inventaire n'affiche que des liens vers leurs pages ou des fichiers sous licence libre.</p></footer>",
+   "en": "<footer><p>Museum images belong to the museums; the inventory only shows links to their pages or files under a free licence.</p></footer>"
+  },
+  {
+   "fr": "language:\"fr\"",
+   "en": "language:\"en\""
+  },
+  {
+   "fr": "msg.textContent=\"Envoi en cours…\"",
+   "en": "msg.textContent=\"Sending…\""
+  },
+  {
+   "fr": "`Merci ! Votre envoi est en ligne : <a href=\"${j.url}\" rel=\"noopener\">ticket n° ${j.numero}</a>.`:\"Merci !\"",
+   "en": "`Thank you! Your submission is online: <a href=\"${j.url}\" rel=\"noopener\">ticket no. ${j.numero}</a>.`:\"Thank you!\""
+  },
+  {
+   "fr": "msg.textContent=\"Envoi refusé : \"+(j.erreur||\"erreur inconnue\")+\".\"",
+   "en": "msg.textContent=\"Submission refused: \"+(j.erreur||\"unknown error\")+\".\""
+  },
+  {
+   "fr": "msg.textContent=\"L'envoi n'a pas abouti. Réessayez dans un moment.\"",
+   "en": "msg.textContent=\"The submission failed. Please try again in a moment.\""
+  },
+  {
+   "fr": "<span class=\"t\">${esc(r.titre)}</span>",
+   "en": "<span class=\"t\" lang=\"fr\">${esc(r.titre)}</span>"
+  },
+  {
+   "fr": "${cur===\"img\"?\"Proposer une photo\":\"Envoyer un renseignement\"}</a> <a href=\"${esc(r.url_fiche)}\" rel=\"noopener\">Notice</a>",
+   "en": "${cur===\"img\"?\"Suggest a photo\":\"Send information\"}</a> <a href=\"${esc(r.url_fiche)}\" rel=\"noopener\">Museum record</a>"
+  },
+  {
+   "fr": "\"<li>Rien ne manque dans cette catégorie.</li>\"",
+   "en": "\"<li>Nothing is missing in this category.</li>\""
+  },
+  {
+   "fr": "`${d.length} fiches : ${n(\"img\")} sans image, ${n(\"sortie\")} sans date ni mode de sortie, ${n(\"acteurs\")} sans acteur connu.`",
+   "en": "`${d.length} records: ${n(\"img\")} without an image, ${n(\"sortie\")} without a date or mode of export, ${n(\"acteurs\")} without a known actor.`"
+  },
+  {
+   "fr": "textContent=\"Impossible de charger les fiches.\"",
+   "en": "textContent=\"The records could not be loaded.\""
+  },
+  {
+   "fr": "value=\"traduction\"> Une traduction</label>",
+   "en": "value=\"traduction\"> A translation</label>"
+  },
+  {
+   "fr": "Terme ou passage à traduire <small>(en français, tel qu'il apparaît sur le site)</small>",
+   "en": "Term or passage to translate <small>(in French, as it appears on the site)</small>"
+  },
+  {
+   "fr": "Langue<select name=\"langue\"><option value=\"arabe\">Arabe</option><option value=\"anglais\">Anglais</option></select>",
+   "en": "Language<select name=\"langue\"><option value=\"arabe\">Arabic</option><option value=\"anglais\">English</option></select>"
+  },
+  {
+   "fr": "<h2>Aider à traduire</h2>",
+   "en": "<h2>Help translate</h2>"
+  },
+  {
+   "fr": "<p class=\"counts\">Le site existe aussi en arabe et en anglais. La traduction arabe n'a pas encore été relue : si un terme sonne faux, ou si vous connaissez l'usage tunisien, proposez mieux. Vous pouvez aussi proposer la traduction d'un terme ou d'un passage qui n'est pas dans la liste.</p>",
+   "en": "<p class=\"counts\">The site also exists in Arabic and English. These translations have not yet been reviewed: if a term sounds wrong, or if you know the usual Tunisian or English term, suggest a better one. You can also suggest a translation for a term or passage that is not in the list. The list below covers the Arabic version.</p>"
+  },
+  {
+   "fr": "data-tpl=\"traduction\">Proposer une traduction</a>",
+   "en": "data-tpl=\"traduction\">Suggest a translation</a>"
+  },
+  {
+   "fr": "id=\"t-counts\">Chargement des termes…</p>",
+   "en": "id=\"t-counts\">Loading terms…</p>"
+  },
+  {
+   "fr": "const ST={\"à traduire\":\"à traduire\",\"à relire\":\"à relire\",\"relu\":\"relu\"};",
+   "en": "const ST={\"à traduire\":\"to translate\",\"à relire\":\"to review\",\"relu\":\"reviewed\"};"
+  },
+  {
+   "fr": "`${T.length} termes de la version arabe : ${n(\"à traduire\")} à traduire, ${n(\"à relire\")} à relire, ${n(\"relu\")} relus. Liste mise à jour à chaque changement du site.`",
+   "en": "`${T.length} terms in the Arabic version: ${n(\"à traduire\")} to translate, ${n(\"à relire\")} to review, ${n(\"relu\")} reviewed. The list is updated with every change to the site.`"
+  },
+  {
+   "fr": "<span class=\"t\">${esc(t.fr)}</span>",
+   "en": "<span class=\"t\" lang=\"fr\">${esc(t.fr)}</span>"
+  },
+  {
+   "fr": "<span class=\"m\">${esc(t.note||\"\")}</span><a href=\"${esc(link(\"traduction\",null,{terme:t.fr}))}\" rel=\"noopener\">Proposer</a>",
+   "en": "<span class=\"m\" lang=\"fr\">${esc(t.note||\"\")}</span><a href=\"${esc(link(\"traduction\",null,{terme:t.fr}))}\" rel=\"noopener\">Suggest</a>"
+  },
+  {
+   "fr": "textContent=\"Impossible de charger les termes.\"",
+   "en": "textContent=\"The terms could not be loaded.\""
+  },
+  {
+   "fr": "s.innerHTML=`ou, avec un compte GitHub, <a href=\"${esc(gh(a.dataset.tpl))}\" rel=\"noopener\">ouvrir un ticket</a>`",
+   "en": "s.innerHTML=`or, with a GitHub account, <a href=\"${esc(gh(a.dataset.tpl))}\" rel=\"noopener\">open a ticket</a>`"
+  },
+  {
+   "fr": "`<small class=\"gh\">ou, avec un compte GitHub, <a href=\"${esc(gh(\"renseignement\",null,{mission:m.titre}))}\" rel=\"noopener\">ouvrir un ticket</a></small>`",
+   "en": "`<small class=\"gh\">or, with a GitHub account, <a href=\"${esc(gh(\"renseignement\",null,{mission:m.titre}))}\" rel=\"noopener\">open a ticket</a></small>`"
+  },
+  {
+   "fr": ">Envoyer le résultat</a>",
+   "en": ">Send the result</a>"
+  },
+  {
+   "fr": "<summary>Objets concernés</summary>",
+   "en": "<summary>Objects concerned</summary>"
+  }
+ ]
+}

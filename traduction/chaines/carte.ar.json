@@ -1,0 +1,113 @@
+{
+ "css": "svg{direction:ltr}\n.objets .meta{direction:ltr;text-align:right}\n#ch-origines,#ch-villes,#refs{unicode-bidi:plaintext}",
+ "paires": [
+  {
+   "fr": "<title>Carte · Patrimoine tunisien à l'étranger</title>",
+   "ar": "<title>الخريطة · التراث التونسي في الخارج</title>"
+  },
+  {
+   "fr": "<h1>D'où viennent ces objets, et où sont-ils aujourd'hui ?</h1>",
+   "ar": "<h1>من أين جاءت هذه القطع، وأين هي اليوم؟</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Chaque trait relie la Tunisie à une ville dont les musées conservent des objets de l'inventaire ; son épaisseur suit le nombre d'objets. Choisissez un lieu d'origine en Tunisie pour voir où ses objets sont partis, ou une ville pour voir d'où viennent ceux qu'elle détient.</p>",
+   "ar": "<p class=\"lede\">يربط كلّ خطّ تونس بمدينة تحتفظ متاحفها بقطع من الجرد؛ ويتناسب سُمكه مع عدد القطع. اختر مكان منشأ في تونس لترى إلى أين ذهبت قطعه، أو مدينة لترى من أين جاءت القطع التي تحتفظ بها. أسماء الأماكن بالفرنسية.</p>"
+  },
+  {
+   "fr": "aria-label=\"Cadrage de la carte\"><button type=\"button\" data-cadre=\"monde\">Monde</button><button type=\"button\" data-cadre=\"europe\">Europe et Méditerranée</button>",
+   "ar": "aria-label=\"تأطير الخريطة\"><button type=\"button\" data-cadre=\"monde\">العالم</button><button type=\"button\" data-cadre=\"europe\">أوروبا والمتوسّط</button>"
+  },
+  {
+   "fr": "aria-label=\"Carte du monde : villes qui conservent des objets tunisiens\"",
+   "ar": "aria-label=\"خريطة العالم: المدن التي تحتفظ بقطع تونسية\""
+  },
+  {
+   "fr": "aria-label=\"Carte de la Tunisie : lieux d'origine des objets\"",
+   "ar": "aria-label=\"خريطة تونس: أماكن منشأ القطع\""
+  },
+  {
+   "fr": "<span>lieu d'origine (surface selon le nombre d'objets)</span><span class=\"i\">dont attributions incertaines</span>",
+   "ar": "<span>مكان المنشأ (المساحة حسب عدد القطع)</span><span class=\"i\">منها نسبة غير مؤكّدة</span>"
+  },
+  {
+   "fr": "<h3>Lieux d'origine</h3>",
+   "ar": "<h3>أماكن المنشأ</h3>"
+  },
+  {
+   "fr": "<h3>Villes des musées</h3>",
+   "ar": "<h3>مدن المتاحف</h3>"
+  },
+  {
+   "fr": "<p><b>Comment les objets sont placés.</b> Le lieu d'origine est celui qu'indique la fiche de l'objet, d'après la notice du musée. Quand la notice reste prudente (« probablement », « attribué à », point d'interrogation), l'objet est placé mais signalé comme incertain. Les objets dont la notice dit seulement « Tunisie » ou « Afrique du Nord » ne sont pas placés sur la carte de la Tunisie ; on les retrouve sous « Lieu non précisé ». Les musées sont placés au centre de leur ville.</p>",
+   "ar": "<p><b>كيف توضع القطع.</b> مكان المنشأ هو الذي تذكره بطاقة القطعة، استنادًا إلى بطاقة المتحف. وحين تكون البطاقة متحفّظة («على الأرجح»، «منسوب إلى»، علامة استفهام)، توضع القطعة مع الإشارة إلى أنّها غير مؤكّدة. القطع التي لا تذكر بطاقتها سوى «تونس» أو «شمال إفريقيا» لا توضع على خريطة تونس، وتجدها تحت «مكان غير محدّد». وتوضع المتاحف في وسط مدنها.</p>"
+  },
+  {
+   "fr": "<p><b>Sources des coordonnées.</b> Sites antiques et villes de Tunisie : <a href=\"https://pleiades.stoa.org/\">Pleiades</a>, gazetier des lieux antiques (licence CC BY 3.0), chaque lieu renvoyant à sa notice ; Kairouan et villes des musées : <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (domaine public). Fond de carte : Made with Natural Earth. Quelques villes n'ont pas encore de coordonnées sourcées : elles figurent dans la liste mais pas sur la carte.</p>",
+   "ar": "<p><b>مصادر الإحداثيات.</b> المواقع الأثرية ومدن تونس: <a href=\"https://pleiades.stoa.org/\">Pleiades</a>، معجم الأماكن القديمة (رخصة <bdi>CC BY 3.0</bdi>)، وكلّ مكان يحيل إلى بطاقته؛ القيروان ومدن المتاحف: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a> (ملك عامّ). الخريطة الأساسية: <bdi>Made with Natural Earth</bdi>. بعض المدن ليست لها بعدُ إحداثيات موثّقة: تظهر في القائمة لا على الخريطة.</p>"
+  },
+  {
+   "fr": "<p><a href=\"inventaire.html\">Inventaire complet</a> · <a href=\"methode.html\">Nos sources</a> · <a href=\"contribuer.html\">Participer</a>.</p>",
+   "ar": "<p><a href=\"inventaire.html\">الجرد الكامل</a> · <a href=\"methode.html\">مصادرنا</a> · <a href=\"contribuer.html\">شارك</a>.</p>"
+  },
+  {
+   "fr": "aria-label=\"${esc(v.nom)} : ${k} objet${k>1?\"s\":\"\"}\"",
+   "ar": "aria-label=\"${esc(v.nom)}: ${k} قطعة\""
+  },
+  {
+   "fr": "y=\"${(T[1]+16).toFixed(1)}\">Tunisie</text>",
+   "ar": "y=\"${(T[1]+16).toFixed(1)}\">تونس</text>"
+  },
+  {
+   "fr": "`Pas encore placées sur la carte (coordonnées à sourcer) : ${",
+   "ar": "`لم توضع بعدُ على الخريطة (إحداثيات تحتاج إلى مصدر): ${"
+  },
+  {
+   "fr": "aria-label=\"${esc(o.nom)} : ${k} objet${k>1?\"s\":\"\"}${ki?`, dont ${ki} d'attribution incertaine`:\"\"}\"",
+   "ar": "aria-label=\"${esc(o.nom)}: ${k} قطعة${ki?`، منها ${ki} غير مؤكّدة`:\"\"}\""
+  },
+  {
+   "fr": "etat.o===NL?\"Lieu non précisé\":O[etat.o].nom",
+   "ar": "etat.o===NL?\"مكان غير محدّد\":O[etat.o].nom"
+  },
+  {
+   "fr": "aria-label=\"Retirer ce choix : ${esc(t)}\"",
+   "ar": "aria-label=\"إلغاء هذا الاختيار: ${esc(t)}\""
+  },
+  {
+   "fr": "`<b>${rows.length} objet${rows.length>1?\"s\":\"\"}</b>`+(nomO?` <span>venant de</span> ${tag(nomO,\"o\")}`:\"\")+(nomV?` <span>conservés à</span> ${tag(nomV,\"v\")}`:\"\")+(!nomO&&!nomV?\" <span>dans l'inventaire</span>\":\"\")",
+   "ar": "`<b>${rows.length} قطعة</b>`+(nomO?` <span>من</span> ${tag(nomO,\"o\")}`:\"\")+(nomV?` <span>محفوظة في</span> ${tag(nomV,\"v\")}`:\"\")+(!nomO&&!nomV?\" <span>في الجرد</span>\":\"\")"
+  },
+  {
+   "fr": "x.p.o===NL?\"lieu non précisé\":O[x.p.o].nom",
+   "ar": "x.p.o===NL?\"مكان غير محدّد\":O[x.p.o].nom"
+  },
+  {
+   "fr": "<a href=\"inventaire.html#${esc(f.id)}\">${esc(f.titre)}</a>",
+   "ar": "<a href=\"inventaire.html#${esc(f.id)}\" lang=\"fr\" dir=\"ltr\">${esc(f.titre)}</a>"
+  },
+  {
+   "fr": "<span class=\"inc-tag\">incertain</span>",
+   "ar": "<span class=\"inc-tag\">غير مؤكّد</span>"
+  },
+  {
+   "fr": "`<button class=\"plus\" type=\"button\">Afficher ${Math.min(PAGE,rows.length-n)} de plus (${rows.length-n} restants)</button>`",
+   "ar": "`<button class=\"plus\" type=\"button\">عرض ${Math.min(PAGE,rows.length-n)} أخرى (${rows.length-n} متبقّية)</button>`"
+  },
+  {
+   "fr": "o.nom+(o.lat==null?\" (non placé)\":\"\")]),[NL,\"Lieu non précisé\"]]",
+   "ar": "o.nom+(o.lat==null?\" (غير موضوع)\":\"\")]),[NL,\"مكان غير محدّد\"]]"
+  },
+  {
+   "fr": "(V[c]&&V[c].lat!=null?\"\":\" (non placée)\")",
+   "ar": "(V[c]&&V[c].lat!=null?\"\":\" (غير موضوعة)\")"
+  },
+  {
+   "fr": "$(\"refs\").innerHTML=\"Notices des lieux : \"",
+   "ar": "$(\"refs\").innerHTML=\"بطاقات الأماكن: \""
+  },
+  {
+   "fr": "$(\"t-sel\").textContent=\"La carte n'a pas pu être chargée. Rechargez la page.\"",
+   "ar": "$(\"t-sel\").textContent=\"تعذّر تحميل الخريطة. أعد تحميل الصفحة.\""
+  }
+ ]
+}

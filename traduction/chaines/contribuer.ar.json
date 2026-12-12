@@ -1,0 +1,297 @@
+{
+ "css": "body,h1,h2,h3,.site .nom,.btn,#form,.tabs button{font-family:\"Noto Naskh Arabic\",\"IBM Plex Sans\",serif}\nh1{line-height:1.35}\n.way ul{padding-left:0;padding-right:18px}\n.hp{left:auto;right:-9999px}\n[lang=\"fr\"]{font-family:var(--body)}\n.mission ol,.mission ul{padding-left:20px;padding-right:0}",
+ "paires": [
+  {
+   "fr": "Participer · Patrimoine tunisien à l'étranger",
+   "ar": "شارك · التراث التونسي في الخارج"
+  },
+  {
+   "fr": "<h1>Participer à l'inventaire</h1>",
+   "ar": "<h1>شارك في الجرد</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Il manque une photo à certaines fiches, et beaucoup ne disent pas encore comment l'objet a quitté la Tunisie. Si vous avez vu l'un de ces objets, si vous connaissez une archive, un article ou une ancienne photographie, votre aide compte. Chaque contribution est vérifiée avant d'entrer dans l'inventaire, et sa source est citée.</p>",
+   "ar": "<p class=\"lede\">بعض البطاقات تنقصها صورة، وكثير منها لا يذكر بعدُ كيف غادرت القطعة تونس. إن رأيت إحدى هذه القطع، أو كنت تعرف أرشيفًا أو مقالًا أو صورة قديمة، فمساعدتك مهمّة. كلّ مساهمة تُراجَع قبل دخولها الجرد، ويُذكر مصدرها.</p><p class=\"lede\">يمكنك الكتابة بالعربية أو بالفرنسية. قائمة المهامّ وعناوين البطاقات بالفرنسية حاليًا.</p>"
+  },
+  {
+   "fr": "<h2 id=\"t-form\">Envoyer sans compte</h2>",
+   "ar": "<h2 id=\"t-form\">أرسل دون حساب</h2>"
+  },
+  {
+   "fr": "<p class=\"sub\">Remplissez ce formulaire : votre envoi devient un ticket public sur le dépôt du projet, où chacun peut suivre ce qui en est fait. Aucune adresse électronique n'est demandée.</p>",
+   "ar": "<p class=\"sub\">املأ هذه الاستمارة: تصبح رسالتك تذكرة علنية في مستودع المشروع، يستطيع كلّ واحد أن يتابع ما يُفعل بها. لا نطلب أيّ عنوان بريد إلكتروني.</p>"
+  },
+  {
+   "fr": "<p class=\"form-off\" id=\"form-off\">Ce formulaire sera ouvert très prochainement. En attendant, les boutons ci-dessous passent par GitHub (compte gratuit).</p>",
+   "ar": "<p class=\"form-off\" id=\"form-off\">ستُفتح هذه الاستمارة قريبًا جدًّا. وفي الأثناء، تمرّ الأزرار أدناه عبر GitHub (حساب مجاني).</p>"
+  },
+  {
+   "fr": "<legend>Vous envoyez</legend>",
+   "ar": "<legend>ترسل</legend>"
+  },
+  {
+   "fr": "checked> Un renseignement</label>",
+   "ar": "checked> معلومة</label>"
+  },
+  {
+   "fr": "value=\"photo\"> Une photo</label>",
+   "ar": "value=\"photo\"> صورة</label>"
+  },
+  {
+   "fr": "value=\"page\"> Une page que le projet ne peut pas lire</label>",
+   "ar": "value=\"page\"> صفحة لا يستطيع المشروع قراءتها</label>"
+  },
+  {
+   "fr": "Fiche concernée <small>(facultatif, ex. TN-0010)</small>",
+   "ar": "البطاقة المعنيّة <small>(اختياري، مثلًا TN-0010)</small>"
+  },
+  {
+   "fr": "Votre message<textarea",
+   "ar": "رسالتك<textarea"
+  },
+  {
+   "fr": "placeholder=\"Ce que vous savez, ce que vous avez vu, l'erreur à corriger…\"",
+   "ar": "placeholder=\"ما تعرفه، ما رأيته، الخطأ الذي يجب تصحيحه…\""
+  },
+  {
+   "fr": "Source <small>(livre et page, article, archive, lien)</small><input name=\"source\" placeholder=\"Auteur, titre, année, page, ou une adresse web\">",
+   "ar": "المصدر <small>(كتاب وصفحة، مقال، أرشيف، رابط)</small><input name=\"source\" placeholder=\"المؤلّف، العنوان، السنة، الصفحة، أو عنوان موقع\">"
+  },
+  {
+   "fr": "Photo <small>(JPEG, PNG ou WebP, 6 Mo au plus ; ou un lien Wikimedia Commons dans « Source »)</small>",
+   "ar": "الصورة <small>(JPEG أو PNG أو WebP، بحدّ أقصى 6 ميغابايت؛ أو رابط من ويكيميديا كومنز في خانة «المصدر»)</small>"
+  },
+  {
+   "fr": "Licence<select name=\"licence\"><option value=\"\">Choisir</option>",
+   "ar": "الرخصة<select name=\"licence\"><option value=\"\">اختر</option>"
+  },
+  {
+   "fr": "<option>CC0 (domaine public)</option><option>Photo ancienne du domaine public</option>",
+   "ar": "<option value=\"CC0 (domaine public)\">CC0 (ملك عامّ)</option><option value=\"Photo ancienne du domaine public\">صورة قديمة في الملك العامّ</option>"
+  },
+  {
+   "fr": "Crédit à afficher <small>(facultatif, public : un pseudonyme suffit)</small>",
+   "ar": "اسم صاحب الصورة <small>(اختياري وعلني: يكفي اسم مستعار)</small>"
+  },
+  {
+   "fr": "J'ai compris que mon envoi sera public, et je n'y mets pas de données personnelles (les miennes ou celles d'autrui).",
+   "ar": "فهمت أنّ رسالتي ستكون علنية، ولن أضع فيها معطيات شخصية (معطياتي أو معطيات غيري)."
+  },
+  {
+   "fr": "<button class=\"btn\" type=\"submit\">Envoyer</button>",
+   "ar": "<button class=\"btn\" type=\"submit\">أرسل</button>"
+  },
+  {
+   "fr": "<h3>Un renseignement</h3>",
+   "ar": "<h3>معلومة</h3>"
+  },
+  {
+   "fr": "<p>Une date de sortie, le nom d'un fouilleur ou d'un donateur, une erreur dans une fiche, un objet absent de l'inventaire.</p>",
+   "ar": "<p>تاريخ خروج، اسم منقّب أو واهب، خطأ في بطاقة، قطعة غائبة عن الجرد.</p>"
+  },
+  {
+   "fr": "<ul><li>Indiquez toujours votre source : livre, article, archive, page web, avec la page ou le lien.</li>\n<li>Ce qui ne peut pas être sourcé est noté comme hypothèse, pas comme un fait.</li></ul>",
+   "ar": "<ul><li>اذكر مصدرك دائمًا: كتاب، مقال، أرشيف، صفحة ويب، مع رقم الصفحة أو الرابط.</li>\n<li>ما لا يمكن توثيقه يُسجَّل فرضيةً لا حقيقةً.</li></ul>"
+  },
+  {
+   "fr": ">Envoyer un renseignement</a>",
+   "ar": ">أرسل معلومة</a>"
+  },
+  {
+   "fr": "<h3>Une photo</h3>",
+   "ar": "<h3>صورة</h3>"
+  },
+  {
+   "fr": "<p>Une photo que vous avez prise vous-même dans un musée, ou une photographie ancienne libre de droits.</p>",
+   "ar": "<p>صورة التقطتها بنفسك في متحف، أو صورة قديمة حرّة الحقوق.</p>"
+  },
+  {
+   "fr": "<ul><li>Respectez le règlement de photographie du musée.</li>",
+   "ar": "<ul><li>احترم قواعد التصوير في المتحف.</li>"
+  },
+  {
+   "fr": "<li>Le plus simple : déposez-la sur <a href=\"https://commons.wikimedia.org/wiki/Special:UploadWizard\" rel=\"noopener\">Wikimedia Commons</a> sous licence libre (CC BY-SA 4.0 ou CC0), puis envoyez-nous le lien.</li>",
+   "ar": "<li>الأبسط: ارفعها على <a href=\"https://commons.wikimedia.org/wiki/Special:UploadWizard\" rel=\"noopener\">ويكيميديا كومنز</a> برخصة حرّة (<bdi>CC BY-SA 4.0</bdi> أو <bdi>CC0</bdi>)، ثمّ أرسل إلينا الرابط.</li>"
+  },
+  {
+   "fr": "<li>Pas d'image reprise des sites des musées ou des maisons de vente : elles sont sous droits.</li><li>Pas de photo de personnes reconnaissables.</li></ul>",
+   "ar": "<li>لا صور مأخوذة من مواقع المتاحف أو دور المزادات: فهي محميّة بحقوق.</li><li>لا صور لأشخاص يمكن التعرّف عليهم.</li></ul>"
+  },
+  {
+   "fr": ">Proposer une photo</a>",
+   "ar": ">اقترح صورة</a>"
+  },
+  {
+   "fr": "<h3>Une page que nous ne pouvons pas lire</h3>",
+   "ar": "<h3>صفحة لا نستطيع قراءتها</h3>"
+  },
+  {
+   "fr": "<p>Certains sites refusent la lecture automatique (British Museum, Drouot, Millon). Si vous consultez une de leurs notices ou un de leurs lots, enregistrez la page (Ctrl+S ou « Imprimer en PDF ») et joignez-la à un renseignement, avec son adresse.</p>",
+   "ar": "<p>بعض المواقع ترفض القراءة الآلية (المتحف البريطاني، دروو، ميلون). إن اطّلعت على إحدى بطاقاتها أو قطعها المعروضة للبيع، احفظ الصفحة (<bdi>Ctrl+S</bdi> أو «طباعة بصيغة PDF») وأرفقها بمعلومة، مع عنوانها.</p>"
+  },
+  {
+   "fr": ">Envoyer une page</a>",
+   "ar": ">أرسل صفحة</a>"
+  },
+  {
+   "fr": "<h3>Comment ça marche</h3>",
+   "ar": "<h3>كيف يعمل ذلك</h3>"
+  },
+  {
+   "fr": "<p>Chaque contribution devient un ticket public et horodaté du dépôt GitHub du projet : chacun peut voir ce qui a été proposé et ce qui en a été fait. Le plus simple est le formulaire, sans compte. Si vous avez un compte GitHub, vous pouvez aussi ouvrir un ticket directement.</p>",
+   "ar": "<p>تصبح كلّ مساهمة تذكرة علنية مؤرّخة في مستودع المشروع على GitHub: يستطيع كلّ واحد أن يرى ما اقتُرح وما فُعل به. الأبسط هو الاستمارة، دون حساب. وإن كان لديك حساب على GitHub، يمكنك أيضًا فتح تذكرة مباشرة.</p>"
+  },
+  {
+   "fr": "<p>N'y mettez pas de données personnelles, ni les vôtres ni celles de tiers (acheteurs, vendeurs particuliers) : le ticket est public. Un pseudonyme suffit pour le crédit d'une photo.</p>",
+   "ar": "<p>لا تضع فيها معطيات شخصية، لا معطياتك ولا معطيات غيرك (مشترون، باعة خواصّ): التذكرة علنية. يكفي اسم مستعار لنسبة الصورة.</p>"
+  },
+  {
+   "fr": "<h2>Missions</h2>",
+   "ar": "<h2>مهامّ</h2>"
+  },
+  {
+   "fr": "<p class=\"counts\">Des tâches précises, à faire à la main, que nous ne pouvons pas faire nous-mêmes. Choisissez-en une, puis envoyez le résultat avec le bouton de la mission.</p>",
+   "ar": "<p class=\"counts\">مهامّ محدّدة تُنجز يدويًّا ولا نستطيع القيام بها بأنفسنا. اختر واحدة، ثمّ أرسل النتيجة بزرّ المهمّة. نصوص المهامّ بالفرنسية.</p>"
+  },
+  {
+   "fr": "<div class=\"missions\" id=\"missions\">",
+   "ar": "<div class=\"missions\" id=\"missions\" lang=\"fr\" dir=\"ltr\">"
+  },
+  {
+   "fr": "<h2>Ce qui manque</h2>",
+   "ar": "<h2>ما ينقص</h2>"
+  },
+  {
+   "fr": "id=\"counts\">Chargement des fiches…</p>",
+   "ar": "id=\"counts\">جارٍ تحميل البطاقات…</p>"
+  },
+  {
+   "fr": "aria-label=\"Type de manque\"",
+   "ar": "aria-label=\"نوع النقص\""
+  },
+  {
+   "fr": "aria-pressed=\"true\">Sans image</button>",
+   "ar": "aria-pressed=\"true\">دون صورة</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Sortie non documentée</button>",
+   "ar": "aria-pressed=\"false\">خروج غير موثّق</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Sans acteur connu</button>",
+   "ar": "aria-pressed=\"false\">دون فاعل معروف</button>"
+  },
+  {
+   "fr": "<p class=\"counts\">Liste calculée à chaque ouverture de la page à partir de l'inventaire publié : elle est toujours à jour. Les fiches de valeur majeure sont en tête.</p>",
+   "ar": "<p class=\"counts\">قائمة تُحسب عند كلّ فتح للصفحة انطلاقًا من الجرد المنشور، فهي محيَّنة دائمًا. البطاقات ذات القيمة الكبرى في المقدّمة.</p>"
+  },
+  {
+   "fr": "<footer><p>Les images des musées leur appartiennent ; l'inventaire n'affiche que des liens vers leurs pages ou des fichiers sous licence libre.</p></footer>",
+   "ar": "<footer><p>صور المتاحف ملك لها؛ ولا يعرض الجرد إلّا روابط إلى صفحاتها أو ملفّات برخصة حرّة.</p></footer>"
+  },
+  {
+   "fr": "language:\"fr\"",
+   "ar": "language:\"ar\""
+  },
+  {
+   "fr": "msg.textContent=\"Envoi en cours…\"",
+   "ar": "msg.textContent=\"جارٍ الإرسال…\""
+  },
+  {
+   "fr": "`Merci ! Votre envoi est en ligne : <a href=\"${j.url}\" rel=\"noopener\">ticket n° ${j.numero}</a>.`:\"Merci !\"",
+   "ar": "`شكرًا! رسالتك منشورة: <a href=\"${j.url}\" rel=\"noopener\">التذكرة رقم ${j.numero}</a>.`:\"شكرًا!\""
+  },
+  {
+   "fr": "msg.textContent=\"Envoi refusé : \"+(j.erreur||\"erreur inconnue\")+\".\"",
+   "ar": "msg.textContent=\"رُفض الإرسال: \"+(j.erreur||\"خطأ غير معروف\")+\".\""
+  },
+  {
+   "fr": "msg.textContent=\"L'envoi n'a pas abouti. Réessayez dans un moment.\"",
+   "ar": "msg.textContent=\"لم يتمّ الإرسال. أعد المحاولة بعد قليل.\""
+  },
+  {
+   "fr": "<span class=\"t\">${esc(r.titre)}</span>",
+   "ar": "<span class=\"t\" lang=\"fr\">${esc(r.titre)}</span>"
+  },
+  {
+   "fr": "${cur===\"img\"?\"Proposer une photo\":\"Envoyer un renseignement\"}</a> <a href=\"${esc(r.url_fiche)}\" rel=\"noopener\">Notice</a>",
+   "ar": "${cur===\"img\"?\"اقترح صورة\":\"أرسل معلومة\"}</a> <a href=\"${esc(r.url_fiche)}\" rel=\"noopener\">بطاقة المتحف</a>"
+  },
+  {
+   "fr": "\"<li>Rien ne manque dans cette catégorie.</li>\"",
+   "ar": "\"<li>لا ينقص شيء في هذه الفئة.</li>\""
+  },
+  {
+   "fr": "`${d.length} fiches : ${n(\"img\")} sans image, ${n(\"sortie\")} sans date ni mode de sortie, ${n(\"acteurs\")} sans acteur connu.`",
+   "ar": "`${d.length} بطاقة: ${n(\"img\")} دون صورة، ${n(\"sortie\")} دون تاريخ أو طريقة خروج، ${n(\"acteurs\")} دون فاعل معروف.`"
+  },
+  {
+   "fr": "textContent=\"Impossible de charger les fiches.\"",
+   "ar": "textContent=\"تعذّر تحميل البطاقات.\""
+  },
+  {
+   "fr": "value=\"traduction\"> Une traduction</label>",
+   "ar": "value=\"traduction\"> ترجمة</label>"
+  },
+  {
+   "fr": "Terme ou passage à traduire <small>(en français, tel qu'il apparaît sur le site)</small>",
+   "ar": "المصطلح أو المقطع المراد ترجمته <small>(بالفرنسية، كما يظهر في الموقع)</small>"
+  },
+  {
+   "fr": "Langue<select name=\"langue\"><option value=\"arabe\">Arabe</option><option value=\"anglais\">Anglais</option></select>",
+   "ar": "اللغة<select name=\"langue\"><option value=\"arabe\">العربية</option><option value=\"anglais\">الإنجليزية</option></select>"
+  },
+  {
+   "fr": "<h2>Aider à traduire</h2>",
+   "ar": "<h2>ساعد في الترجمة</h2>"
+  },
+  {
+   "fr": "<p class=\"counts\">Le site existe aussi en arabe et en anglais. La traduction arabe n'a pas encore été relue : si un terme sonne faux, ou si vous connaissez l'usage tunisien, proposez mieux. Vous pouvez aussi proposer la traduction d'un terme ou d'un passage qui n'est pas dans la liste.</p>",
+   "ar": "<p class=\"counts\">للموقع نسخة عربية ونسخة إنجليزية. لم تُراجَع الترجمة العربية بعدُ: إن بدا لك مصطلح غير موفّق، أو كنت تعرف الاستعمال التونسي، فاقترح أفضل منه. يمكنك أيضًا اقتراح ترجمة مصطلح أو مقطع غير موجود في القائمة.</p>"
+  },
+  {
+   "fr": "data-tpl=\"traduction\">Proposer une traduction</a>",
+   "ar": "data-tpl=\"traduction\">اقترح ترجمة</a>"
+  },
+  {
+   "fr": "id=\"t-counts\">Chargement des termes…</p>",
+   "ar": "id=\"t-counts\">جارٍ تحميل المصطلحات…</p>"
+  },
+  {
+   "fr": "const ST={\"à traduire\":\"à traduire\",\"à relire\":\"à relire\",\"relu\":\"relu\"};",
+   "ar": "const ST={\"à traduire\":\"للترجمة\",\"à relire\":\"للمراجعة\",\"relu\":\"رُوجع\"};"
+  },
+  {
+   "fr": "`${T.length} termes de la version arabe : ${n(\"à traduire\")} à traduire, ${n(\"à relire\")} à relire, ${n(\"relu\")} relus. Liste mise à jour à chaque changement du site.`",
+   "ar": "`${T.length} مصطلحًا في النسخة العربية: ${n(\"à traduire\")} للترجمة، ${n(\"à relire\")} للمراجعة، ${n(\"relu\")} رُوجع. تُحيَّن القائمة مع كلّ تغيير في الموقع.`"
+  },
+  {
+   "fr": "<span class=\"t\">${esc(t.fr)}</span>",
+   "ar": "<span class=\"t\" lang=\"fr\" dir=\"ltr\">${esc(t.fr)}</span>"
+  },
+  {
+   "fr": "<span class=\"m\">${esc(t.note||\"\")}</span><a href=\"${esc(link(\"traduction\",null,{terme:t.fr}))}\" rel=\"noopener\">Proposer</a>",
+   "ar": "<span class=\"m\" lang=\"fr\" dir=\"ltr\">${esc(t.note||\"\")}</span><a href=\"${esc(link(\"traduction\",null,{terme:t.fr}))}\" rel=\"noopener\">اقترح</a>"
+  },
+  {
+   "fr": "textContent=\"Impossible de charger les termes.\"",
+   "ar": "textContent=\"تعذّر تحميل المصطلحات.\""
+  },
+  {
+   "fr": "s.innerHTML=`ou, avec un compte GitHub, <a href=\"${esc(gh(a.dataset.tpl))}\" rel=\"noopener\">ouvrir un ticket</a>`",
+   "ar": "s.innerHTML=`أو، إن كان لديك حساب على GitHub، <a href=\"${esc(gh(a.dataset.tpl))}\" rel=\"noopener\">افتح تذكرة</a>`"
+  },
+  {
+   "fr": "`<small class=\"gh\">ou, avec un compte GitHub, <a href=\"${esc(gh(\"renseignement\",null,{mission:m.titre}))}\" rel=\"noopener\">ouvrir un ticket</a></small>`",
+   "ar": "`<small class=\"gh\" lang=\"ar\" dir=\"rtl\">أو، إن كان لديك حساب على GitHub، <a href=\"${esc(gh(\"renseignement\",null,{mission:m.titre}))}\" rel=\"noopener\">افتح تذكرة</a></small>`"
+  },
+  {
+   "fr": ">Envoyer le résultat</a>",
+   "ar": ">أرسل النتيجة</a>"
+  },
+  {
+   "fr": "<summary>Objets concernés</summary>",
+   "ar": "<summary>القطع المعنيّة</summary>"
+  }
+ ]
+}

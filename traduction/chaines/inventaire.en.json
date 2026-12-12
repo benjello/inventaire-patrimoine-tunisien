@@ -1,0 +1,329 @@
+{
+ "css": "",
+ "paires": [
+  {
+   "fr": "<title>Inventaire · Patrimoine tunisien à l'étranger</title>",
+   "en": "<title>Inventory · Tunisian heritage abroad</title>"
+  },
+  {
+   "fr": "<h1>L'inventaire complet</h1>",
+   "en": "<h1>The full inventory</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante. Inventaire en cours, enrichi au fil des recherches.</p>",
+   "en": "<p class=\"lede\">Each record links to the official record of the museum that holds the object. Records are grouped by heritage value: major, significant, common. A work in progress, expanded as research continues. The content of the records (titles, descriptions, history) is in French, as given in the museums' records and the sources.</p>"
+  },
+  {
+   "fr": "<div class=\"st-chiffre\"><b>1 383</b>",
+   "en": "<div class=\"st-chiffre\"><b>1,383</b>"
+  },
+  {
+   "fr": "<span>stèles puniques de Carthage au Louvre</span>",
+   "en": "<span>Punic stelae from Carthage in the Louvre</span>"
+  },
+  {
+   "fr": "<h2 id=\"t-steles\">Les stèles de Carthage</h2>",
+   "en": "<h2 id=\"t-steles\">The Carthage stelae</h2>"
+  },
+  {
+   "fr": "<p>Le Louvre a publié en 2024 le catalogue de ses 1 383 stèles puniques de Carthage. La plupart sont sorties de Tunisie en 1874-1875 (mission Pricot de Sainte-Marie) et en 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros sont téléchargeables ci-dessous ; les fiches de l'inventaire en détaillent un échantillon.</p>",
+   "en": "<p>In 2024 the Louvre published the catalogue of its 1,383 Punic stelae from Carthage. Most left Tunisia in 1874-1875 (Pricot de Sainte-Marie mission) and in 1883-1884 (Reinach and Babelon mission). The 1,383 entries can be downloaded below; the inventory records describe a sample in detail.</p>"
+  },
+  {
+   "fr": "aria-label=\"Répartition des 1 383 stèles par provenance\"",
+   "en": "aria-label=\"Breakdown of the 1,383 stelae by provenance\""
+  },
+  {
+   "fr": "<span>Provenance</span><span>Sortie</span><span></span><b>Stèles</b>",
+   "en": "<span>Provenance</span><span>Export</span><span></span><b>Stelae</b>"
+  },
+  {
+   "fr": "<i class=\"m1\"></i>Mission Pricot de Sainte-Marie</span>",
+   "en": "<i class=\"m1\"></i>Pricot de Sainte-Marie mission</span>"
+  },
+  {
+   "fr": "<i class=\"m2\"></i>Mission Reinach et Babelon</span>",
+   "en": "<i class=\"m2\"></i>Reinach and Babelon mission</span>"
+  },
+  {
+   "fr": "<i class=\"m3\"></i>L'une ou l'autre (incertain)</span>",
+   "en": "<i class=\"m3\"></i>One or the other (uncertain)</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Comte d'Hérisson</span>",
+   "en": "<i class=\"m4\"></i>Count d'Hérisson</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Commandant Marchant</span>",
+   "en": "<i class=\"m4\"></i>Commander Marchant</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Palais de la Manouba</span>",
+   "en": "<i class=\"m4\"></i>La Manouba palace</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Autres collections</span>",
+   "en": "<i class=\"m4\"></i>Other collections</span>"
+  },
+  {
+   "fr": "<span class=\"when\">entrée 1882</span>",
+   "en": "<span class=\"when\">entered 1882</span>"
+  },
+  {
+   "fr": "<span class=\"when\">entrée 1888-1891</span>",
+   "en": "<span class=\"when\">entered 1888-1891</span>"
+  },
+  {
+   "fr": "<span class=\"when\">non précisée</span>",
+   "en": "<span class=\"when\">not stated</span>"
+  },
+  {
+   "fr": "<span class=\"when\">don 1874</span>",
+   "en": "<span class=\"when\">gift 1874</span>"
+  },
+  {
+   "fr": "<span class=\"when\">diverses</span>",
+   "en": "<span class=\"when\">various</span>"
+  },
+  {
+   "fr": "title=\"Mission Pricot de Sainte-Marie : 817\"",
+   "en": "title=\"Pricot de Sainte-Marie mission: 817\""
+  },
+  {
+   "fr": "title=\"Mission Reinach et Babelon : 274\"",
+   "en": "title=\"Reinach and Babelon mission: 274\""
+  },
+  {
+   "fr": "title=\"L'une ou l'autre (incertain) : 150\"",
+   "en": "title=\"One or the other (uncertain): 150\""
+  },
+  {
+   "fr": "title=\"Comte d'Hérisson : 78\"",
+   "en": "title=\"Count d'Hérisson: 78\""
+  },
+  {
+   "fr": "title=\"Commandant Marchant : 38\"",
+   "en": "title=\"Commander Marchant: 38\""
+  },
+  {
+   "fr": "title=\"Palais de la Manouba : 12\"",
+   "en": "title=\"La Manouba palace: 12\""
+  },
+  {
+   "fr": "title=\"Héron de Villefosse : 9\"",
+   "en": "title=\"Héron de Villefosse: 9\""
+  },
+  {
+   "fr": "title=\"Autres collections : 5\"",
+   "en": "title=\"Other collections: 5\""
+  },
+  {
+   "fr": "<div class=\"st-magenta\"><b>400 à 600</b><p>stèles de la mission Pricot de Sainte-Marie seraient encore au fond de la rade de Toulon, où le cuirassé <em>Magenta</em> a sombré dans la nuit du 30 au 31 octobre 1875 avec 2 080 stèles à bord. Les estimations varient : plus de 600 selon le bilan du DRASSM en 1994, près de 400 selon M. Guérout en 1999 (",
+   "en": "<div class=\"st-magenta\"><b>400 to 600</b><p>stelae from the Pricot de Sainte-Marie mission are thought to still lie at the bottom of Toulon harbour, where the ironclad <em>Magenta</em> sank on the night of 30 to 31 October 1875 with 2,080 stelae on board. Estimates vary: more than 600 according to the DRASSM's 1994 assessment, nearly 400 according to M. Guérout in 1999 ("
+  },
+  {
+   "fr": "<a href=\"histoires.html#magenta\">Lire l'histoire</a></p></div>",
+   "en": "<a href=\"histoires.html#magenta\">Read the story</a></p></div>"
+  },
+  {
+   "fr": "<p class=\"st-src\">Source : <a href=\"https://livres.louvre.fr/steles-puniques-carthage/\" target=\"_blank\" rel=\"noopener\">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href=\"data/louvre_steles_carthage.csv\">Télécharger les 1 383 lignes (CSV)</a></p>",
+   "en": "<p class=\"st-src\">Source: <a href=\"https://livres.louvre.fr/steles-puniques-carthage/\" target=\"_blank\" rel=\"noopener\">H. Le Meaux (ed.), <em lang=\"fr\">Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href=\"data/louvre_steles_carthage.csv\">Download the 1,383 rows (CSV, in French)</a></p>"
+  },
+  {
+   "fr": "<label for=\"fv\">Valeur<select id=\"fv\"><option value=\"\">Toutes</option><option value=\"3\">Majeure</option><option value=\"2\">Importante</option><option value=\"1\">Courante</option></select></label>",
+   "en": "<label for=\"fv\">Value<select id=\"fv\"><option value=\"\">All</option><option value=\"3\">Major</option><option value=\"2\">Significant</option><option value=\"1\">Common</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"fi\">Institution<select id=\"fi\"><option value=\"\">Toutes</option></select></label>",
+   "en": "<label for=\"fi\">Institution<select id=\"fi\"><option value=\"\">All</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"fp\">Sortie de Tunisie<select id=\"fp\"><option value=\"\">Toutes périodes</option></select></label>",
+   "en": "<label for=\"fp\">Left Tunisia<select id=\"fp\"><option value=\"\">All periods</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"ft\">Type<select id=\"ft\"><option value=\"\">Tous</option></select></label>",
+   "en": "<label for=\"ft\">Type<select id=\"ft\"><option value=\"\">All</option></select></label>"
+  },
+  {
+   "fr": "<p class=\"empty\">Chargement des fiches…</p>",
+   "en": "<p class=\"empty\">Loading records…</p>"
+  },
+  {
+   "fr": "<h2 id=\"t-chiffres\">En chiffres</h2>",
+   "en": "<h2 id=\"t-chiffres\">In figures</h2>"
+  },
+  {
+   "fr": "<p><strong>Valeur patrimoniale.</strong> Évaluation provisoire faite à partir des notices : rareté, taille et état, importance des inscriptions, nombre de publications et d'expositions, intégrité d'un ensemble dispersé. Elle sera revue avec des spécialistes.</p>",
+   "en": "<p><strong>Heritage value.</strong> A provisional assessment based on the records: rarity, size and condition, importance of the inscriptions, number of publications and exhibitions, integrity of a dispersed group. It will be reviewed with specialists.</p>"
+  },
+  {
+   "fr": "<p><strong>Images.</strong> Les images appartiennent aux musées (droits réservés pour la plupart) ; les vignettes sont affichées directement depuis le site du musée, sans copie, avec leur crédit.</p>",
+   "en": "<p><strong>Images.</strong> The images belong to the museums (most are all rights reserved); thumbnails are displayed directly from the museum's website, without copying, with their credit.</p>"
+  },
+  {
+   "fr": "<p><strong>Données.</strong> Télécharger l'inventaire (<a href=\"data/fiches.csv\">tableur CSV</a> ou <a href=\"fiches.json\">JSON</a>) et la <a href=\"data/louvre_steles_carthage.csv\">liste des 1 383 stèles de Carthage au Louvre</a>.</p>",
+   "en": "<p><strong>Data.</strong> Download the inventory (<a href=\"data/fiches.csv\">CSV spreadsheet</a> or <a href=\"fiches.json\">JSON</a>) and the <a href=\"data/louvre_steles_carthage.csv\">list of the 1,383 Carthage stelae in the Louvre</a>. The files are in French.</p>"
+  },
+  {
+   "fr": "<p><strong>Niveau de preuve.</strong> A : origine et mode de sortie attestés par la notice du musée. B : origine attestée, sortie déduite. C : origine probable.</p>",
+   "en": "<p><strong>Evidence level.</strong> A: origin and mode of export attested by the museum's record. B: origin attested, export deduced. C: probable origin.</p>"
+  },
+  {
+   "fr": "const TIERS={3:[\"Valeur majeure\",\"pièces rares, monumentales ou de référence\"],2:[\"Valeur importante\",\"pièces inscrites, publiées ou exposées\"],1:[\"Valeur courante\",\"témoins d'une série\"]};",
+   "en": "const TIERS={3:[\"Major value\",\"rare, monumental or reference pieces\"],2:[\"Significant value\",\"inscribed, published or exhibited pieces\"],1:[\"Common value\",\"examples from a series\"]};"
+  },
+  {
+   "fr": "`<p class=\"wiki\">Wikipédia : ${w.map(x=>`<a href=\"${esc(x.url)}\" target=\"_blank\" rel=\"noopener\">${esc(x.terme)}</a>${x.langue!==\"fr\"?' <small>(en)</small>':\"\"}`).join(\" · \")}</p>`",
+   "en": "`<p class=\"wiki\">Wikipedia: ${w.map(x=>`<a href=\"${esc(x.url)}\" target=\"_blank\" rel=\"noopener\" lang=\"${esc(x.langue)}\">${esc(x.terme)}</a>${x.langue!==\"en\"?` <small>(${esc(x.langue)})</small>`:\"\"}`).join(\" · \")}</p>`"
+  },
+  {
+   "fr": ".filter(Boolean).join(\" · \")||\"non précisée\";",
+   "en": ".filter(Boolean).join(\" · \")||\"not stated\";"
+  },
+  {
+   "fr": "rel=\"noopener\">Voir l'image</a>`",
+   "en": "rel=\"noopener\">See the image</a>`"
+  },
+  {
+   "fr": "${esc(r.licence_image||('Image : '+r.institution))}",
+   "en": "${esc(r.licence_image||('Image: '+r.institution))}"
+  },
+  {
+   "fr": "<div class=\"top\"><h3>${esc(r.titre)}</h3><span class=\"id\">${esc(r.id)} <span class=\"chip\">preuve ${esc(r.fiabilite)}</span></span></div>",
+   "en": "<div class=\"top\"><h3 lang=\"fr\">${esc(r.titre)}</h3><span class=\"id\">${esc(r.id)} <span class=\"chip\">evidence ${esc(r.fiabilite)}</span></span></div>"
+  },
+  {
+   "fr": "<div class=\"meta\">",
+   "en": "<div class=\"meta\" lang=\"fr\">"
+  },
+  {
+   "fr": "<p class=\"why\">",
+   "en": "<p class=\"why\" lang=\"fr\">"
+  },
+  {
+   "fr": "<dd>",
+   "en": "<dd lang=\"fr\">"
+  },
+  {
+   "fr": "<dt>Origine</dt>",
+   "en": "<dt>Origin</dt>"
+  },
+  {
+   "fr": "<dt>Aujourd'hui</dt>",
+   "en": "<dt>Today</dt>"
+  },
+  {
+   "fr": "<dt>Sortie</dt>",
+   "en": "<dt>Left Tunisia</dt>"
+  },
+  {
+   "fr": "<dt>Acteurs</dt>",
+   "en": "<dt>Actors</dt>"
+  },
+  {
+   "fr": "<dt>Historique</dt>",
+   "en": "<dt>History</dt>"
+  },
+  {
+   "fr": "<dt>Ouvrages</dt>",
+   "en": "<dt>Publications</dt>"
+  },
+  {
+   "fr": "${r.url_image?\"Compléter cette fiche\":\"Proposer une photo\"}",
+   "en": "${r.url_image?\"Add to this record\":\"Suggest a photo\"}"
+  },
+  {
+   "fr": "`<a href=\"histoires.html#${esc(h.id)}\">Récit : ${esc(h.titre)}</a>`",
+   "en": "`<a href=\"histoires.html#${esc(h.id)}\">Story: ${esc(h.titre_en||h.titre)}</a>`"
+  },
+  {
+   "fr": "`<a href=\"presse.html#${esc(a.id)}\">On en parle : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`",
+   "en": "`<a href=\"presse.html#${esc(a.id)}\">In the press: ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`"
+  },
+  {
+   "fr": "`Objets conservés : <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href=\"inventaire.html\">tout afficher</a>`",
+   "en": "`Objects held: <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href=\"inventaire.html\">show all</a>`"
+  },
+  {
+   "fr": "<span>objets décrits</span>",
+   "en": "<span>objects described</span>"
+  },
+  {
+   "fr": "<span>pays</span>",
+   "en": "<span>countries</span>"
+  },
+  {
+   "fr": "<span>pièces de ${TIERS[v][0].replace(\"Valeur \",\"valeur \")}</span>",
+   "en": "<span>pieces of ${TIERS[v][0].toLowerCase()}</span>"
+  },
+  {
+   "fr": "'<p class=\"empty\">Les fiches n\\'ont pas pu être chargées. Rechargez la page.</p>'",
+   "en": "'<p class=\"empty\">The records could not be loaded. Please reload the page.</p>'"
+  },
+  {
+   "fr": "<label for=\"fq\" class=\"q\">Rechercher<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\"></label>",
+   "en": "<label for=\"fq\" class=\"q\">Search (in French)<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\"></label>"
+  },
+  {
+   "fr": "aria-label=\"Affichage\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">Fiches</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">Liste</button>",
+   "en": "aria-label=\"Display\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">Records</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">List</button>"
+  },
+  {
+   "fr": "rel=\"noopener\">Notice du musée</a><a class=\"lien\"",
+   "en": "rel=\"noopener\">Museum record</a><a class=\"lien\""
+  },
+  {
+   "fr": "data-lien=\"${esc(r.id)}\">Lien vers cette fiche</a>",
+   "en": "data-lien=\"${esc(r.id)}\">Link to this record</a>"
+  },
+  {
+   "fr": "a.textContent=\"Lien copié\"",
+   "en": "a.textContent=\"Link copied\""
+  },
+  {
+   "fr": "a.textContent=\"Lien vers cette fiche\"",
+   "en": "a.textContent=\"Link to this record\""
+  },
+  {
+   "fr": "<b>${esc(r.titre)}</b><span class=\"r-ori\">${esc(r.site_origine)}</span><span class=\"r-ins\">${esc(r.institution)}</span><span class=\"chip\">preuve ${esc(r.fiabilite)}</span>",
+   "en": "<b lang=\"fr\">${esc(r.titre)}</b><span class=\"r-ori\" lang=\"fr\">${esc(r.site_origine)}</span><span class=\"r-ins\">${esc(r.institution)}</span><span class=\"chip\">evidence ${esc(r.fiabilite)}</span>"
+  },
+  {
+   "fr": "`Fiche ${esc(r.id)} · <button type=\"button\" id=\"tout\">voir tout l'inventaire</button>`",
+   "en": "`Record ${esc(r.id)} · <button type=\"button\" id=\"tout\">see the whole inventory</button>`"
+  },
+  {
+   "fr": "rows.length===DATA.length?`${DATA.length} fiches`:`${rows.length} fiche${rows.length>1?\"s\":\"\"} sur ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">effacer la recherche et les filtres</button>':\"\")",
+   "en": "rows.length===DATA.length?`${DATA.length} records`:`${rows.length} record${rows.length>1?\"s\":\"\"} out of ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">clear the search and filters</button>':\"\")"
+  },
+  {
+   "fr": "`Afficher ${Math.min(PAS,rows.length-LIMITE)} fiche${Math.min(PAS,rows.length-LIMITE)>1?\"s\":\"\"} de plus (${rows.length-LIMITE} restante${rows.length-LIMITE>1?\"s\":\"\"})`",
+   "en": "`Show ${Math.min(PAS,rows.length-LIMITE)} more record${Math.min(PAS,rows.length-LIMITE)>1?\"s\":\"\"} (${rows.length-LIMITE} remaining)`"
+  },
+  {
+   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à cette recherche.</p>'",
+   "en": "'<p class=\"empty\">No record matches this search.</p>'"
+  },
+  {
+   "fr": "<span>Fiche</span><span>Objet</span><span>Origine</span><span>Aujourd'hui</span><span>Preuve</span>",
+   "en": "<span>Record</span><span>Object</span><span>Origin</span><span>Today</span><span>Evidence</span>"
+  },
+  {
+   "fr": "<small>${n} fiche${n>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
+   "en": "<small>${n} record${n>1?\"s\":\"\"} · ${TIERS[v][1]}</small>"
+  },
+  {
+   "fr": "opts($(\"fp\"),d.map(r=>r.periode_sortie));",
+   "en": "opts($(\"fp\"),d.map(r=>r.periode_sortie));[...$(\"fp\").options].forEach(o=>{if(PER[o.value])o.textContent=PER[o.value]});"
+  },
+  {
+   "fr": "\" (\"+esc(r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\", au plus tard\":\"\")+\")\"",
+   "en": "\" (\"+esc(PER[r.periode_sortie]||r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\", at the latest\":\"\")+\")\""
+  },
+  {
+   "fr": "const $=id=>document.getElementById(id);",
+   "en": "const $=id=>document.getElementById(id);\nconst PER={\"Antiquité\":\"Antiquity\",\"Avant 1881\":\"Before 1881\",\"Protectorat\":\"Protectorate\",\"Avant 1956 (sans précision)\":\"Before 1956 (unspecified)\",\"Après 1956\":\"After 1956\",\"Inconnue\":\"Unknown\"};"
+  }
+ ]
+}
