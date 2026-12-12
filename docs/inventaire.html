@@ -176,7 +176,7 @@ function wiki(r){const s=[r.titre,r.site_origine,r.acteurs,r.institution,r.histo
   return w.length?`<p class="wiki">Wikipédia : ${w.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.terme)}</a>${x.langue!=="fr"?' <small>(en)</small>':""}`).join(" · ")}</p>`:""}
 function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
 function card(r){
-  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"non précisée";
+  const sortie=[r.date_sortie,r.mode_sortie!=="Inconnu"?r.mode_sortie:"",r.mode_sortie_detail].filter(Boolean).join(" · ")||"non précisée";
   const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">Voir l'image</a>`:"";
   const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image : '+r.institution))}</figcaption></figure>`:"";
   return `<article class="card${r.url_image?' has-img':''}" id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
@@ -186,7 +186,7 @@ function card(r){
     <dl class="route">
       <dt>Origine</dt><dd>${esc(r.site_origine)}</dd>
       <dt>Aujourd'hui</dt><dd>${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
-      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
+      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie&&r.periode_sortie!=="Inconnue"?" ("+esc(r.periode_sortie)+(r.periode_sortie_base==="entrée"?", au plus tard":"")+")":""}</dd>
       ${r.acteurs?`<dt>Acteurs</dt><dd>${esc(r.acteurs)}</dd>`:""}
       ${r.historique?`<dt>Historique</dt><dd>${esc(r.historique)}</dd>`:""}
       ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
