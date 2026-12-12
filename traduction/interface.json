@@ -1,10 +1,58 @@
 {
  "_note": "Chaînes communes à toutes les pages : nom du site, menu, sélecteur de langue. Lu par scripts/entete.py (traduire.py et histoires.py).",
- "pages": ["index.html", "inventaire.html", "histoires.html", "textes.html", "presse.html", "methode.html", "contribuer.html"],
- "fr": {"nom": "Patrimoine tunisien à l'étranger", "menu": "Rubriques", "langue": "Langue",
-        "nav": ["Accueil", "Inventaire", "Récits de départ", "Le droit", "On en parle", "Nos sources", "Participer"]},
- "ar": {"nom": "التراث التونسي في الخارج", "menu": "الأبواب", "langue": "اللغة",
-        "nav": ["الرئيسية", "الجرد", "قصص الخروج", "القانون", "في الإعلام", "مصادرنا", "شارك"]},
- "en": {"nom": "Tunisian heritage abroad", "menu": "Sections", "langue": "Language",
-        "nav": ["Home", "Inventory", "How they left", "The law", "In the press", "Our sources", "Contribute"]}
+ "pages": [
+  "index.html",
+  "inventaire.html",
+  "carte.html",
+  "histoires.html",
+  "textes.html",
+  "presse.html",
+  "methode.html",
+  "contribuer.html"
+ ],
+ "fr": {
+  "nom": "Patrimoine tunisien à l'étranger",
+  "menu": "Rubriques",
+  "langue": "Langue",
+  "nav": [
+   "Accueil",
+   "Inventaire",
+   "Carte",
+   "Récits de départ",
+   "Le droit",
+   "On en parle",
+   "Nos sources",
+   "Participer"
+  ]
+ },
+ "ar": {
+  "nom": "التراث التونسي في الخارج",
+  "menu": "الأبواب",
+  "langue": "اللغة",
+  "nav": [
+   "الرئيسية",
+   "الجرد",
+   "الخريطة",
+   "قصص الخروج",
+   "القانون",
+   "في الإعلام",
+   "مصادرنا",
+   "شارك"
+  ]
+ },
+ "en": {
+  "nom": "Tunisian heritage abroad",
+  "menu": "Sections",
+  "langue": "Language",
+  "nav": [
+   "Home",
+   "Inventory",
+   "Map",
+   "How they left",
+   "The law",
+   "In the press",
+   "Our sources",
+   "Contribute"
+  ]
+ }
 }

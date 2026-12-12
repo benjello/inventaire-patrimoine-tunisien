@@ -2,7 +2,7 @@
 
 Fichier généré par `scripts/termes.py` à partir de `traduction/termes.json`. Modifier le fichier JSON, pas celui-ci.
 
-Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 0 à traduire, 39 à relire, 0 relus.
+Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 0 à traduire, 40 à relire, 0 relus.
 
 Les visiteurs proposent une traduction depuis la page Participer (section « Aider à traduire ») : la proposition arrive comme ticket GitHub avec l'étiquette « traduction ».
 
@@ -43,6 +43,7 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 | Monument détruit | معلم مدمَّر | à relire | étiquette de récit |
 | Provenance inexacte | مصدر غير صحيح | à relire | étiquette de récit ; « منشأ » ? |
 | Don contesté | هبة مطعون فيها | à relire | étiquette de récit |
+| Carte (des objets) | الخريطة | à relire | menu ; « خريطة القطع » sur l'accueil |
 | Sortie non documentée | إخراج غير موثّق | à relire | étiquette de récit |
 | Code du patrimoine (loi 94-35) | مجلة حماية التراث الأثري والتاريخي والفنون التقليدية | à relire | intitulé officiel arabe à vérifier au JORT 1994 n° 17 |
 | Journal officiel (JORT) | الرائد الرسمي | à relire | « الرائد الرسمي للجمهورية التونسية » |

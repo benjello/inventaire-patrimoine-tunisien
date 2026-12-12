@@ -17,6 +17,7 @@ LANGUES = ['fr', 'ar', 'en']
 PAGES = {
     'index.html': "Inventaire sourcé des biens culturels sortis de Tunisie et conservés dans les musées étrangers.",
     'inventaire.html': "Les fiches de l'inventaire : objets sortis de Tunisie, musée qui les conserve, numéro d'inventaire et notice officielle.",
+    'carte.html': "Carte des objets tunisiens conservés à l'étranger : lieux d'origine en Tunisie et villes des musées qui les détiennent.",
     'histoires.html': "Comment des objets ont quitté la Tunisie : récits sourcés, qui séparent ce qui est établi de ce qui reste discuté.",
     'textes.html': "Droit tunisien du patrimoine, conventions internationales et droit des pays qui détiennent les objets, avec leurs sources.",
     'presse.html': "Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions.",
@@ -29,6 +30,8 @@ PAGES = {
     'ar/textes.html': "القانون التونسي للتراث، والاتفاقيات الدولية، وقانون البلدان التي تحتفظ بالقطع، مع مصادرها.",
     'ar/presse.html': "مقالات صحفية عن التراث التونسي المحفوظ في الخارج، والبيوع المتنازع عليها، والاسترجاع.",
     'ar/methode.html': "كيف تُجمع بطاقات الجرد ويُتحقّق منها وتُصنّف، وما المصادر المعتمدة.",
+    'ar/carte.html': "خريطة القطع التونسية المحفوظة في الخارج: أماكن منشئها في تونس ومدن المتاحف التي تحتفظ بها.",
+    'en/carte.html': "Map of Tunisian objects held abroad: places of origin in Tunisia and the cities of the museums that hold them.",
     'en/index.html': "A sourced inventory of cultural property that left Tunisia and is held in museums abroad.",
     'en/inventaire.html': "The inventory records: objects that left Tunisia, the museum that holds them, inventory number and official record.",
     'en/histoires.html': "How objects left Tunisia: sourced stories that separate what is established from what is still disputed.",

@@ -112,6 +112,10 @@
   {
    "fr": "<span>pièces de valeur importante</span>",
    "en": "<span>pieces of significant value</span>"
+  },
+  {
+   "fr": "<a href=\"carte.html\">Voir la carte des objets →</a>",
+   "en": "<a href=\"carte.html\">See the map of the objects →</a>"
   }
  ]
 }

@@ -2,7 +2,7 @@
 // Usage : (cd docs && python3 -m http.server 8765 &) ; node scripts/verifier_site.js
 const {chromium} = require('playwright');
 const base = [
-  ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
+  ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['carte.html', '.objets li, #monde .pt'], ['histoires.html', '.story'], ['textes.html', 'h2'],
   ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission, .termes li'], ['presse.html', '.art'],
 ];
 // Chaque page existe aussi en arabe (docs/ar/) et en anglais (docs/en/), générées par scripts/traduire.py et scripts/histoires.py.
@@ -17,6 +17,8 @@ const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\
   if (!a.equals(d)) { ok = false; console.log('ÉCHEC docs/fiches.json diffère de data/fiches.json'); } else console.log('ok    docs/fiches.json à jour');
   const ta = JSON.parse(fs.readFileSync(path.join(R, 'traduction/termes.json'))), td = JSON.parse(fs.readFileSync(path.join(R, 'docs/termes.json')));
   if (JSON.stringify(ta) !== JSON.stringify(td)) { ok = false; console.log('ÉCHEC docs/termes.json diffère de traduction/termes.json (lancer scripts/termes.py)'); } else console.log('ok    docs/termes.json à jour');
+  const la = fs.readFileSync(path.join(R, 'data/lieux.json')), ld = fs.readFileSync(path.join(R, 'docs/lieux.json'));
+  if (!la.equals(ld)) { ok = false; console.log('ÉCHEC docs/lieux.json diffère de data/lieux.json (lancer scripts/lieux.py)'); } else console.log('ok    docs/lieux.json à jour');
   const b = await chromium.launch();
   for (const [u, sel] of pages) {
     for (const w of [390, 1280]) {

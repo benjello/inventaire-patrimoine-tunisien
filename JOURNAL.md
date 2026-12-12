@@ -69,3 +69,11 @@ Une ligne par tentative : ce qui a été essayé, le résultat et la décision. 
 | 2026-11-27 | archive.org catalogueofsculp03brit (Smith 1904, vol. III) | Relevé des autres sculptures « Carthage » | 27 objets non encore recensés (sculptures, reliefs, éléments d'architecture), surtout des fouilles Davis 1857-1859 | Lot `data/brut/smith_carthage_lot1.json` |
 | 2026-11-27 | bonhams.com, sothebys.com (lots trouvés par moteur de recherche) | Élargissement du marché de l'art | 3 lots : boîte en or du bey Muhammad III as-Sadiq (Bonhams 2019), panneau de carreaux de Tunis (Sotheby's 2017), épi de faîtage fatimide « North Africa » (Sotheby's 2024) ; Gorny & Mosch, Lempertz, Hermann Historica : rien de tunisien trouvé | `data/brut/marche_art_lot2.csv` |
 | 2026-11-28 | Formulaire sans compte (Cloudflare Worker) | Configuration par le porteur du projet ; tests OPTIONS et POST sans jeton depuis cette machine, puis envoi réel depuis le site | Relais actif (origine reconnue, anti-robot appliqué) ; première issue créée (#1, étiquette via-formulaire) | Formulaire en service |
+
+## 12 décembre 2026 (carte des objets)
+
+| Date | Cible | Méthode | Résultat | Décision |
+|---|---|---|---|---|
+| 2026-12-12 | www.wikidata.org, fr.wikipedia.org, download.geonames.org | Coordonnées des lieux (session en ligne) | Hôtes refusés par le réseau de la session (403 du proxy), pas par les sites | Non réessayé ; sources de repli ci-dessous |
+| 2026-12-12 | Pleiades (dépôt GitHub isawnyu/pleiades.datasets, data/gis/places.csv) | Lecture du jeu de données publié (CC BY 3.0) | Coordonnées de 11 lieux antiques de Tunisie ; Kairouan et Sabra al-Mansuriya absentes | `scripts/lieux.py` |
+| 2026-12-12 | Natural Earth (dépôt GitHub nvkelso/natural-earth-vector, geojson/) | Populated places 1:10m, terres 1:110m, pays 1:50m (domaine public) | 29 villes de musées sur 35 ; Leyde, Massa Lombarda, Cambridge (MA), Chantilly, Princeton, Laon absentes | Villes absentes laissées sans coordonnées (BACKLOG) |

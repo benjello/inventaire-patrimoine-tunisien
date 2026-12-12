@@ -27,6 +27,7 @@ Lancer Python avec `-I` quand le script lit des fichiers téléchargés.
 | `polices.py` | Télécharge une fois les polices (Google Fonts, licence OFL) dans `docs/polices/` pour les servir depuis le site |
 | `images_partage.js` | Produit l'image d'aperçu de partage (FR et AR) et les icônes PNG à partir de `docs/favicon.svg`. Même serveur local que `verifier_site.js` |
 | `doublons.py` | Liste les doublons probables (même numéro d'inventaire, titres très proches), sans rien modifier |
+| `lieux.py` | Coordonnées sourcées de la carte : contrôle que chaque fiche trouve son lieu et recopie `data/lieux.json` dans `docs/lieux.json` ; avec `--pleiades places.csv --ne dossier`, reconstruit aussi les coordonnées et le fond de carte (`docs/fond_carte.json`) |
 | `verifier_site.js` | Contrôle toutes les pages à 390 et 1280 px : erreurs JavaScript, contenu présent, pas de débordement horizontal. Lancer d'abord `(cd docs && python3 -m http.server 8765 &)` |
 
 - `sync_agents.py` : recopie les agents de `.claude/agents/` vers `.opencode/agent/` et met à jour la liste des agents dans `AGENTS.md`. À relancer après toute modification d'un agent.

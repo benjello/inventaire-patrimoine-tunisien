@@ -124,6 +124,10 @@
   {
    "fr": "<span>pièces de valeur importante</span>",
    "ar": "<span>قطعة ذات قيمة مهمّة</span>"
+  },
+  {
+   "fr": "<a href=\"carte.html\">Voir la carte des objets →</a>",
+   "ar": "<a href=\"carte.html\">خريطة القطع ←</a>"
   }
  ]
 }

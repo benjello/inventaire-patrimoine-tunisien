@@ -26,6 +26,7 @@
  {"id":"tag-detruit","fr":"Monument détruit","ar":"معلم مدمَّر","statut":"à relire","note":"étiquette de récit"},
  {"id":"tag-provenance","fr":"Provenance inexacte","ar":"مصدر غير صحيح","statut":"à relire","note":"étiquette de récit ; « منشأ » ?"},
  {"id":"tag-don","fr":"Don contesté","ar":"هبة مطعون فيها","statut":"à relire","note":"étiquette de récit"},
+ {"id":"carte","fr":"Carte (des objets)","ar":"الخريطة","statut":"à relire","note":"menu ; « خريطة القطع » sur l'accueil"},
  {"id":"tag-sortie","fr":"Sortie non documentée","ar":"إخراج غير موثّق","statut":"à relire","note":"étiquette de récit"},
  {"id":"code-patrimoine","fr":"Code du patrimoine (loi 94-35)","ar":"مجلة حماية التراث الأثري والتاريخي والفنون التقليدية","statut":"à relire","note":"intitulé officiel arabe à vérifier au JORT 1994 n° 17"},
  {"id":"jort","fr":"Journal officiel (JORT)","ar":"الرائد الرسمي","statut":"à relire","note":"« الرائد الرسمي للجمهورية التونسية »"},

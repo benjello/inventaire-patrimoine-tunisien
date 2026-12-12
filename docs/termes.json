@@ -189,6 +189,13 @@
   "note": "étiquette de récit"
  },
  {
+  "id": "carte",
+  "fr": "Carte (des objets)",
+  "ar": "الخريطة",
+  "statut": "à relire",
+  "note": "menu ; « خريطة القطع » sur l'accueil"
+ },
+ {
   "id": "tag-sortie",
   "fr": "Sortie non documentée",
   "ar": "إخراج غير موثّق",
