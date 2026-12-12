@@ -18,7 +18,7 @@
 
   /* tout ce qui n'est pas une fiche disparaît */
   .tess,header.site,.filters,.steles,.inv-head .lede,.outils-dossier,.musee-sel,#stats,.sec,main>footer,footer,
-  .btn-impr,.links a[href^="contribuer"],.links a[data-lien],nav,.pager,.plus,button{display:none!important}
+  .btn-impr,#compte,.vue,#plus-wrap,.r-entete,.links a[href^="contribuer"],.links a[data-lien],nav,.pager,.plus,button{display:none!important}
   #list summary{display:none}
   .tier header{break-after:avoid}
 
