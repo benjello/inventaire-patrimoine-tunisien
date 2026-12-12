@@ -1,0 +1,173 @@
+{
+ "css": ".doc ol,.doc ul{padding-left:0;padding-right:22px}\nth,td{text-align:right}",
+ "paires": [
+  {
+   "fr": "<title>Nos sources · Patrimoine tunisien à l'étranger</title>",
+   "ar": "<title>مصادرنا · التراث التونسي في الخارج</title>"
+  },
+  {
+   "fr": "<h1>Nos sources</h1>",
+   "ar": "<h1>مصادرنا</h1>"
+  },
+  {
+   "fr": "<p>État au 27 novembre 2026. Ce document décrit comment les fiches de l'inventaire ont été réunies, vérifiées et classées, et ce qui reste à faire. Il est mis à jour au fil des recherches.</p>",
+   "ar": "<p>الوضع في 27 نوفمبر 2026. تصف هذه الوثيقة كيف جُمعت بطاقات الجرد وكيف تمّ التحقّق منها وتصنيفها، وما بقي إنجازه. وهي تُحيَّن مع تقدّم البحث.</p>"
+  },
+  {
+   "fr": "<h2>1. Principe</h2>",
+   "ar": "<h2>1. المبدأ</h2>"
+  },
+  {
+   "fr": "<p>Chaque fiche décrit un objet sorti de Tunisie et conservé aujourd'hui hors du pays. Toute information de la fiche provient d'une source citée, en priorité la notice officielle de l'institution qui conserve l'objet. Rien n'est complété de mémoire : un champ que la source ne renseigne pas reste vide.</p>",
+   "ar": "<p>تصف كلّ بطاقة قطعة خرجت من تونس وتُحفظ اليوم خارج البلاد. كلّ معلومة في البطاقة مأخوذة من مصدر مذكور، وفي المقام الأوّل البطاقة الرسمية للمؤسسة التي تحتفظ بالقطعة. لا يُستكمل شيء من الذاكرة: الخانة التي لا يذكرها المصدر تبقى فارغة.</p>"
+  },
+  {
+   "fr": "<p>La collecte a été conduite avec l'aide d'outils d'intelligence artificielle, sous la direction du porteur du projet. Ces outils cherchent les notices, les lisent et en extraient les champs ; les classements de valeur patrimoniale sont des propositions à faire valider par des spécialistes.</p>",
+   "ar": "<p>أُنجز الجمع بمساعدة أدوات الذكاء الاصطناعي، تحت إشراف صاحب المشروع. تبحث هذه الأدوات عن البطاقات وتقرؤها وتستخرج خاناتها؛ أمّا تصنيفات القيمة التراثية فهي مقترحات ينبغي أن يصادق عليها مختصّون.</p>"
+  },
+  {
+   "fr": "<h2>2. Sources consultées</h2>",
+   "ar": "<h2>2. المصادر التي رُجع إليها</h2>"
+  },
+  {
+   "fr": "<th>Source</th>\n<th>Usage</th>\n<th>Accès</th>",
+   "ar": "<th>المصدر</th>\n<th>الاستعمال</th>\n<th>طريقة الاطّلاع</th>"
+  },
+  {
+   "fr": "<td>Catalogue en ligne du musée du Louvre (collections.louvre.fr)</td>\n<td>Notices détaillées : lieu de découverte, mode et date d'acquisition, détenteurs précédents, bibliographie, image</td>\n<td>Lecture de chaque notice</td>",
+   "ar": "<td>الفهرس الإلكتروني لمتحف اللوفر (<bdi>collections.louvre.fr</bdi>)</td>\n<td>بطاقات مفصّلة: مكان الاكتشاف، طريقة الاقتناء وتاريخه، المالكون السابقون، المراجع، الصورة</td>\n<td>قراءة كلّ بطاقة</td>"
+  },
+  {
+   "fr": "<td>H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (édition en ligne)</td>\n<td>Liste complète des 1 383 stèles : n° de catalogue, n° d'inventaire, n° du Corpus des inscriptions sémitiques (CIS), mission d'origine ; histoire de la collection</td>\n<td>Table du catalogue en ligne</td>",
+   "ar": "<td lang=\"fr\" dir=\"ltr\">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (édition en ligne)</td>\n<td>القائمة الكاملة للأنصاب الـ1383: رقم الفهرس، رقم الجرد، رقم «مدوّنة النقوش السامية» (<bdi>CIS</bdi>)، البعثة التي جلبتها؛ تاريخ المجموعة</td>\n<td>جدول الفهرس الإلكتروني</td>"
+  },
+  {
+   "fr": "<td>Catalogue en ligne du British Museum (britishmuseum.org/collection)</td>\n<td>Notices : findspot, acquisition, fouilleur, bibliographie</td>\n<td>4 notices lues ; le site bloque ensuite les lectures automatisées</td>",
+   "ar": "<td>الفهرس الإلكتروني للمتحف البريطاني (<bdi>britishmuseum.org/collection</bdi>)</td>\n<td>البطاقات: مكان العثور، الاقتناء، المنقّب، المراجع</td>\n<td>قُرئت 4 بطاقات؛ ثمّ يمنع الموقع القراءة الآلية</td>"
+  },
+  {
+   "fr": "<td>Presse tunisienne et internationale, rapports parlementaires, publications académiques</td>\n<td>Contexte, restitutions récentes, acteurs, cadre juridique</td>\n<td>Lecture des articles cités</td>",
+   "ar": "<td>الصحافة التونسية والدولية، التقارير البرلمانية، المنشورات الأكاديمية</td>\n<td>السياق، عمليات الاسترجاع الأخيرة، الفاعلون، الإطار القانوني</td>\n<td>قراءة المقالات المذكورة</td>"
+  },
+  {
+   "fr": "<h2>3. Étapes</h2>",
+   "ar": "<h2>3. المراحل</h2>"
+  },
+  {
+   "fr": "<li><strong>Repérage.</strong> Recherche web limitée au domaine de chaque musée, avec des noms de sites tunisiens (Carthage, Utique, Hadrumète/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), de fouilleurs (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) et de types d'objets (stèle, mosaïque, statue, inscription).</li>",
+   "ar": "<li><strong>الرصد.</strong> بحث على الويب مقصور على نطاق موقع كلّ متحف، بأسماء مواقع تونسية (قرطاج، أوتيك، حضرموت/سوسة، دقّة، الجمّ/تيسدروس، بولا ريجيا، القيروان، تونس)، وأسماء منقّبين (<bdi>Pricot de Sainte-Marie</bdi>، <bdi>Delattre</bdi>، <bdi>Hérisson</bdi>، <bdi>Davis</bdi>، <bdi>Reade</bdi>، <bdi>Daux</bdi>، <bdi>Marchant</bdi>)، وأنواع القطع (نصب، فسيفساء، تمثال، نقيشة).</li>"
+  },
+  {
+   "fr": "<li><strong>Lecture des notices.</strong> Chaque notice repérée est ouverte et lue en entier. Les champs sont relevés tels que la notice les donne (citations courtes en langue originale pour la provenance).</li>",
+   "ar": "<li><strong>قراءة البطاقات.</strong> تُفتح كلّ بطاقة مرصودة وتُقرأ كاملة. تُنقل الخانات كما وردت في البطاقة (مع اقتباسات قصيرة بلغتها الأصلية في ما يخصّ المصدر والمنشأ).</li>"
+  },
+  {
+   "fr": "<li><strong>Tri.</strong> Les objets dont l'origine tunisienne n'est pas indiquée par la notice sont écartés (dans une des séries de recherche, 5 notices sur 19 concernaient l'Iran, la Turquie ou le Proche-Orient et ont été retirées). Une origine marquée « ? » par le musée est conservée avec le niveau de preuve B ou C.</li>",
+   "ar": "<li><strong>الفرز.</strong> تُستبعد القطع التي لا تذكر بطاقتها أصلًا تونسيًا (في إحدى سلاسل البحث، كانت 5 بطاقات من 19 تخصّ إيران أو تركيا أو الشرق الأدنى فحُذفت). ويُحتفظ بالأصل الذي يضع عليه المتحف علامة «؟» مع مستوى إثبات B أو C.</li>"
+  },
+  {
+   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>",
+   "ar": "<li><strong>التوحيد.</strong> تُنقل الخانات إلى الشبكة المشتركة (29 خانة): التعريف، الأصل، المكان الحالي، الخروج من تونس، القيمة، الصورة، المصادر، المتابعة. وتُستنتج فترة الخروج من تاريخ الاقتناء أو من بعثة التنقيب.</li>"
+  },
+  {
+   "fr": "<li><strong>Classement.</strong> Chaque fiche reçoit une valeur patrimoniale (majeure, importante, courante) et un niveau de preuve (A à D), définis ci-dessous.</li>",
+   "ar": "<li><strong>التصنيف.</strong> تُمنح كلّ بطاقة قيمة تراثية (كبرى، مهمّة، عادية) ومستوى إثبات (من A إلى D)، معرّفين أدناه.</li>"
+  },
+  {
+   "fr": "<li><strong>Archivage.</strong> Chaque notice citée est enregistrée sur la Wayback Machine d'Internet Archive (web.archive.org), pour qu'elle reste consultable si le musée modifie ou retire sa page.</li>",
+   "ar": "<li><strong>الأرشفة.</strong> تُحفظ كلّ بطاقة مذكورة في «آلة الزمن» (<bdi>Wayback Machine</bdi>) التابعة لأرشيف الإنترنت (<bdi>web.archive.org</bdi>)، لتبقى متاحة إن عدّل المتحف صفحته أو حذفها.</li>"
+  },
+  {
+   "fr": "<li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href=\"data/fiches.csv\">télécharger</a>.</li>",
+   "ar": "<li><strong>النشر.</strong> تُجمع البطاقات في ملفّ واحد يغذّي الموقع ويمكن لأيّ كان <a href=\"data/fiches.csv\">تنزيله</a>.</li>"
+  },
+  {
+   "fr": "<h2>4. Niveau de preuve</h2>",
+   "ar": "<h2>4. مستوى الإثبات</h2>"
+  },
+  {
+   "fr": "<th>Niveau</th>\n<th>Signification</th>",
+   "ar": "<th>المستوى</th>\n<th>المعنى</th>"
+  },
+  {
+   "fr": "<td>Origine tunisienne et mode de sortie attestés par la notice du musée ou une archive</td>",
+   "ar": "<td>الأصل التونسي وطريقة الخروج يشهد عليهما بطاقة المتحف أو وثيقة أرشيفية</td>"
+  },
+  {
+   "fr": "<td>Origine attestée ; mode de sortie déduit d'un ouvrage ou d'un rapport de fouille, ou lieu marqué « ? » par le musée</td>",
+   "ar": "<td>الأصل ثابت؛ وطريقة الخروج مستنتجة من كتاب أو تقرير تنقيب، أو مكان يضع عليه المتحف علامة «؟»</td>"
+  },
+  {
+   "fr": "<td>Origine probable, à confirmer</td>",
+   "ar": "<td>أصل مرجّح، يحتاج إلى تأكيد</td>"
+  },
+  {
+   "fr": "<td>Signalement non vérifié (presse, forum)</td>",
+   "ar": "<td>إشارة غير متحقَّق منها (صحافة، منتدى)</td>"
+  },
+  {
+   "fr": "<h2>5. Valeur patrimoniale</h2>",
+   "ar": "<h2>5. القيمة التراثية</h2>"
+  },
+  {
+   "fr": "<p>Classement provisoire en trois niveaux, à partir des seuls éléments des notices :</p>",
+   "ar": "<p>تصنيف مؤقّت في ثلاثة مستويات، انطلاقًا من عناصر البطاقات وحدها:</p>"
+  },
+  {
+   "fr": "<li><strong>Majeure</strong> : pièce monumentale, rare ou de référence (statue en pied, grand pavement, sarcophage sculpté, inscription historique datée), ou fragment d'un ensemble coupé entre la Tunisie et l'étranger.</li>",
+   "ar": "<li><strong>كبرى</strong>: قطعة ضخمة أو نادرة أو مرجعية (تمثال كامل، أرضية فسيفساء كبيرة، تابوت منحوت، نقيشة تاريخية مؤرّخة)، أو جزء من مجموعة مقسّمة بين تونس والخارج.</li>"
+  },
+  {
+   "fr": "<li><strong>Importante</strong> : pièce inscrite et publiée (CIL, CIS), exposée, ou prêtée à des expositions.</li>",
+   "ar": "<li><strong>مهمّة</strong>: قطعة منقوشة ومنشورة (<bdi>CIL</bdi>، <bdi>CIS</bdi>)، معروضة، أو أُعيرت لمعارض.</li>"
+  },
+  {
+   "fr": "<li><strong>Courante</strong> : objet de série (lampe, amphore, figurine fragmentaire), intéressant comme témoin d'un ensemble.</li>",
+   "ar": "<li><strong>عادية</strong>: قطعة من سلسلة (مصباح، جرّة، تمثال صغير مجزّأ)، ذات أهمية بوصفها شاهدًا على مجموعة.</li>"
+  },
+  {
+   "fr": "<p>La valeur monétaire n'est indiquée que si une vente réelle ou une estimation publiée existe ; aucune n'a encore été relevée.</p>",
+   "ar": "<p>لا تُذكر القيمة المالية إلّا إذا وُجد بيع فعلي أو تقدير منشور؛ ولم يُسجَّل أيّ منهما بعدُ.</p>"
+  },
+  {
+   "fr": "<h2>6. Images</h2>",
+   "ar": "<h2>6. الصور</h2>"
+  },
+  {
+   "fr": "<p>Les images appartiennent aux musées et à leurs photographes (la plupart sous « droits réservés »). Le site les affiche directement depuis le site du musée, avec leur crédit, sans en conserver de copie publique. Le fichier robots.txt du Louvre interdit aux outils d'intelligence artificielle de télécharger ses images : le projet ne les télécharge donc pas.</p>",
+   "ar": "<p>الصور ملك للمتاحف ولمصوّريها (أغلبها «جميع الحقوق محفوظة»). يعرضها الموقع مباشرة من موقع المتحف، مع ذكر مصدرها، دون الاحتفاظ بنسخة علنية منها. يمنع ملفّ <bdi>robots.txt</bdi> الخاصّ باللوفر أدوات الذكاء الاصطناعي من تنزيل صوره، لذلك لا يُنزّلها المشروع.</p>"
+  },
+  {
+   "fr": "<h2>7. Limites connues</h2>",
+   "ar": "<h2>7. حدود معروفة</h2>"
+  },
+  {
+   "fr": "<li><strong>Couverture partielle.</strong> 260 fiches détaillées dans une cinquantaine d'institutions, et 1 383 stèles listées au Louvre. Beaucoup de musées restent à dépouiller.</li>",
+   "ar": "<li><strong>تغطية جزئية.</strong> 260 بطاقة مفصّلة في نحو خمسين مؤسسة، و1383 نصبًا مُدرجًا في اللوفر. ولا يزال كثير من المتاحف بحاجة إلى البحث فيها.</li>"
+  },
+  {
+   "fr": "<li><strong>British Museum.</strong> Après 4 notices, le site renvoie une vérification anti-robot. Elle n'a pas été contournée ; les notices restantes doivent être relevées manuellement.</li>",
+   "ar": "<li><strong>المتحف البريطاني.</strong> بعد 4 بطاقات، يعرض الموقع اختبارًا لمنع الروبوتات. لم نتحايل عليه؛ ويجب نقل البطاقات المتبقّية يدويًّا.</li>"
+  },
+  {
+   "fr": "<li><strong>Stèles de Carthage.</strong> La liste des 1 383 stèles reprend la table du catalogue du Louvre ; les fiches détaillées n'existent que pour un échantillon.</li>",
+   "ar": "<li><strong>أنصاب قرطاج.</strong> تنقل قائمة الأنصاب الـ1383 جدول فهرس اللوفر؛ ولا توجد بطاقات مفصّلة إلّا لعيّنة منها.</li>"
+  },
+  {
+   "fr": "<li><strong>Chiffres divergents.</strong> Les sources ne s'accordent pas toujours (par exemple 1 383 stèles dans le catalogue de 2024, 1 420 dans un article du Louvre de 2023) ; la source retenue est indiquée.</li>",
+   "ar": "<li><strong>أرقام متباينة.</strong> لا تتّفق المصادر دائمًا (مثلًا 1383 نصبًا في فهرس 2024، و1420 في مقال للّوفر سنة 2023)؛ ويُذكر المصدر المعتمد.</li>"
+  },
+  {
+   "fr": "<li><strong>Vocabulaire.</strong> « Partage après fouilles », « don » ou « achat » décrivent la manière dont l'objet est entré au musée, pas sa légalité au regard du droit tunisien de l'époque. Cette question relève d'une analyse séparée.</li>",
+   "ar": "<li><strong>المصطلحات.</strong> «قسمة بعد الحفريات» أو «هبة» أو «شراء» تصف الطريقة التي دخلت بها القطعة المتحف، لا مشروعيتها في ضوء القانون التونسي آنذاك. وهذه المسألة تحتاج إلى تحليل مستقلّ.</li>"
+  },
+  {
+   "fr": "<h2>8. Pour reproduire ou corriger</h2>",
+   "ar": "<h2>8. للتحقّق أو التصحيح</h2>"
+  },
+  {
+   "fr": "<p>Chaque fiche renvoie à la notice source. Toute personne peut vérifier un champ en ouvrant cette notice, ou sa copie sur la Wayback Machine. Les corrections sont bienvenues : signaler l'identifiant de la fiche (TN-xxxx), le champ et la source.</p>",
+   "ar": "<p>تحيل كلّ بطاقة إلى بطاقتها المصدر. يستطيع أيّ شخص التحقّق من خانة بفتح تلك البطاقة، أو نسختها في «آلة الزمن». التصحيحات مرحَّب بها: اذكر معرّف البطاقة (<bdi>TN-xxxx</bdi>) والخانة والمصدر.</p>"
+  }
+ ]
+}

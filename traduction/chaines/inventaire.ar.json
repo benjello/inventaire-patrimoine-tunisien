@@ -1,0 +1,293 @@
+{
+ "css": ".chip{font-family:\"Noto Naskh Arabic\",\"IBM Plex Sans\",sans-serif}\n.route dt{text-align:right}\n.st-liste b{text-align:left}\n.filters label{font-family:\"Noto Naskh Arabic\",\"IBM Plex Sans\",serif}\n.chiffres div{padding:22px 0 22px 12px}",
+ "paires": [
+  {
+   "fr": "<title>Inventaire · Patrimoine tunisien à l'étranger</title>",
+   "ar": "<title>الجرد · التراث التونسي في الخارج</title>"
+  },
+  {
+   "fr": "content=\"Inventaire sourcé des biens culturels sortis de Tunisie et conservés dans les musées étrangers.\"",
+   "ar": "content=\"جرد موثّق بالمصادر للممتلكات الثقافية التي خرجت من تونس وتحتفظ بها متاحف أجنبية.\""
+  },
+  {
+   "fr": "<h1>L'inventaire complet</h1>",
+   "ar": "<h1>الجرد الكامل</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les fiches sont classées par valeur patrimoniale : majeure, importante, courante. Inventaire en cours, enrichi au fil des recherches.</p>",
+   "ar": "<p class=\"lede\">تحيل كلّ بطاقة إلى البطاقة الرسمية للمتحف الذي يحتفظ بالقطعة. البطاقات مصنّفة حسب القيمة التراثية: كبرى، مهمّة، عادية. جرد قيد الإنجاز، يُثرى مع تقدّم البحث. محتوى البطاقات (العناوين والأوصاف والتاريخ) بالفرنسية، كما ورد في بطاقات المتاحف وفي المصادر.</p>"
+  },
+  {
+   "fr": "<div class=\"st-chiffre\"><b>1 383</b>",
+   "ar": "<div class=\"st-chiffre\"><b>1383</b>"
+  },
+  {
+   "fr": "<span>stèles puniques de Carthage au Louvre</span>",
+   "ar": "<span>نصبًا بونيًا من قرطاج في اللوفر</span>"
+  },
+  {
+   "fr": "<h2 id=\"t-steles\">Les stèles de Carthage</h2>",
+   "ar": "<h2 id=\"t-steles\">أنصاب قرطاج</h2>"
+  },
+  {
+   "fr": "<p>Le Louvre a publié en 2024 le catalogue de ses 1 383 stèles puniques de Carthage. La plupart sont sorties de Tunisie en 1874-1875 (mission Pricot de Sainte-Marie) et en 1883-1884 (mission Reinach et Babelon). Les 1 383 numéros sont téléchargeables ci-dessous ; les fiches de l'inventaire en détaillent un échantillon.</p>",
+   "ar": "<p>نشر اللوفر سنة 2024 فهرس أنصابه البونية القادمة من قرطاج وعددها 1383. خرج أغلبها من تونس في 1874-1875 (بعثة <bdi>Pricot de Sainte-Marie</bdi>) وفي 1883-1884 (بعثة <bdi>Reinach</bdi> و<bdi>Babelon</bdi>). يمكن تنزيل الأرقام الـ1383 أدناه؛ وتفصّل بطاقات الجرد عيّنة منها.</p>"
+  },
+  {
+   "fr": "aria-label=\"Répartition des 1 383 stèles par provenance\"",
+   "ar": "aria-label=\"توزيع الأنصاب الـ1383 حسب المصدر\""
+  },
+  {
+   "fr": "<span>Provenance</span><span>Sortie</span><span></span><b>Stèles</b>",
+   "ar": "<span>المصدر</span><span>الخروج</span><span></span><b>الأنصاب</b>"
+  },
+  {
+   "fr": "<i class=\"m1\"></i>Mission Pricot de Sainte-Marie</span>",
+   "ar": "<i class=\"m1\"></i>بعثة <bdi>Pricot de Sainte-Marie</bdi></span>"
+  },
+  {
+   "fr": "<i class=\"m2\"></i>Mission Reinach et Babelon</span>",
+   "ar": "<i class=\"m2\"></i>بعثة <bdi>Reinach</bdi> و<bdi>Babelon</bdi></span>"
+  },
+  {
+   "fr": "<i class=\"m3\"></i>L'une ou l'autre (incertain)</span>",
+   "ar": "<i class=\"m3\"></i>إحدى البعثتين (غير مؤكّد)</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Comte d'Hérisson</span>",
+   "ar": "<i class=\"m4\"></i>الكونت <bdi>d'Hérisson</bdi></span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Commandant Marchant</span>",
+   "ar": "<i class=\"m4\"></i>القائد <bdi>Marchant</bdi></span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Palais de la Manouba</span>",
+   "ar": "<i class=\"m4\"></i>قصر منّوبة</span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Héron de Villefosse</span>",
+   "ar": "<i class=\"m4\"></i><bdi>Héron de Villefosse</bdi></span>"
+  },
+  {
+   "fr": "<i class=\"m4\"></i>Autres collections</span>",
+   "ar": "<i class=\"m4\"></i>مجموعات أخرى</span>"
+  },
+  {
+   "fr": "<span class=\"when\">entrée 1882</span>",
+   "ar": "<span class=\"when\">دخول 1882</span>"
+  },
+  {
+   "fr": "<span class=\"when\">entrée 1888-1891</span>",
+   "ar": "<span class=\"when\">دخول 1888-1891</span>"
+  },
+  {
+   "fr": "<span class=\"when\">non précisée</span>",
+   "ar": "<span class=\"when\">غير محدّد</span>"
+  },
+  {
+   "fr": "<span class=\"when\">don 1874</span>",
+   "ar": "<span class=\"when\">هبة 1874</span>"
+  },
+  {
+   "fr": "<span class=\"when\">diverses</span>",
+   "ar": "<span class=\"when\">متنوّعة</span>"
+  },
+  {
+   "fr": "title=\"Mission Pricot de Sainte-Marie : 817\"",
+   "ar": "title=\"بعثة Pricot de Sainte-Marie: 817\""
+  },
+  {
+   "fr": "title=\"Mission Reinach et Babelon : 274\"",
+   "ar": "title=\"بعثة Reinach وBabelon: 274\""
+  },
+  {
+   "fr": "title=\"L'une ou l'autre (incertain) : 150\"",
+   "ar": "title=\"إحدى البعثتين (غير مؤكّد): 150\""
+  },
+  {
+   "fr": "title=\"Comte d'Hérisson : 78\"",
+   "ar": "title=\"الكونت d'Hérisson: 78\""
+  },
+  {
+   "fr": "title=\"Commandant Marchant : 38\"",
+   "ar": "title=\"القائد Marchant: 38\""
+  },
+  {
+   "fr": "title=\"Palais de la Manouba : 12\"",
+   "ar": "title=\"قصر منّوبة: 12\""
+  },
+  {
+   "fr": "title=\"Héron de Villefosse : 9\"",
+   "ar": "title=\"Héron de Villefosse: 9\""
+  },
+  {
+   "fr": "title=\"Autres collections : 5\"",
+   "ar": "title=\"مجموعات أخرى: 5\""
+  },
+  {
+   "fr": "<div class=\"st-magenta\"><b>400 à 600</b><p>stèles de la mission Pricot de Sainte-Marie seraient encore au fond de la rade de Toulon, où le cuirassé <em>Magenta</em> a sombré dans la nuit du 30 au 31 octobre 1875 avec 2 080 stèles à bord. Les estimations varient : plus de 600 selon le bilan du DRASSM en 1994, près de 400 selon M. Guérout en 1999 (",
+   "ar": "<div class=\"st-magenta\"><b>400 إلى 600</b><p>نصب من بعثة <bdi>Pricot de Sainte-Marie</bdi> يُرجَّح أنّها لا تزال في قاع ميناء طولون، حيث غرقت المدرّعة «ماجنتا» ليلة 30 إلى 31 أكتوبر 1875 وعلى متنها 2080 نصبًا. تتباين التقديرات: أكثر من 600 حسب حصيلة إدارة الأبحاث الأثرية تحت الماء الفرنسية (<bdi>DRASSM</bdi>) سنة 1994، ونحو 400 حسب <bdi>M. Guérout</bdi> سنة 1999 ("
+  },
+  {
+   "fr": "<a href=\"histoires.html#magenta\">Lire l'histoire</a></p></div>",
+   "ar": "<a href=\"histoires.html#magenta\">اقرأ القصة</a></p></div>"
+  },
+  {
+   "fr": "<p class=\"st-src\">Source : <a href=\"https://livres.louvre.fr/steles-puniques-carthage/\" target=\"_blank\" rel=\"noopener\">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href=\"data/louvre_steles_carthage.csv\">Télécharger les 1 383 lignes (CSV)</a></p>",
+   "ar": "<p class=\"st-src\">المصدر: <a href=\"https://livres.louvre.fr/steles-puniques-carthage/\" target=\"_blank\" rel=\"noopener\" lang=\"fr\" dir=\"ltr\">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href=\"data/louvre_steles_carthage.csv\">تنزيل الأسطر الـ1383 (CSV، بالفرنسية)</a></p>"
+  },
+  {
+   "fr": "<label for=\"fv\">Valeur<select id=\"fv\"><option value=\"\">Toutes</option><option value=\"3\">Majeure</option><option value=\"2\">Importante</option><option value=\"1\">Courante</option></select></label>",
+   "ar": "<label for=\"fv\">القيمة<select id=\"fv\"><option value=\"\">الكلّ</option><option value=\"3\">كبرى</option><option value=\"2\">مهمّة</option><option value=\"1\">عادية</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"fi\">Institution<select id=\"fi\"><option value=\"\">Toutes</option></select></label>",
+   "ar": "<label for=\"fi\">المؤسسة<select id=\"fi\"><option value=\"\">الكلّ</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"fp\">Sortie de Tunisie<select id=\"fp\"><option value=\"\">Toutes périodes</option></select></label>",
+   "ar": "<label for=\"fp\">الخروج من تونس<select id=\"fp\"><option value=\"\">كلّ الفترات</option></select></label>"
+  },
+  {
+   "fr": "<label for=\"ft\">Type<select id=\"ft\"><option value=\"\">Tous</option></select></label>",
+   "ar": "<label for=\"ft\">النوع<select id=\"ft\"><option value=\"\">الكلّ</option></select></label>"
+  },
+  {
+   "fr": "<p class=\"empty\">Chargement des fiches…</p>",
+   "ar": "<p class=\"empty\">جارٍ تحميل البطاقات…</p>"
+  },
+  {
+   "fr": "<h2 id=\"t-chiffres\">En chiffres</h2>",
+   "ar": "<h2 id=\"t-chiffres\">بالأرقام</h2>"
+  },
+  {
+   "fr": "<p><strong>Valeur patrimoniale.</strong> Évaluation provisoire faite à partir des notices : rareté, taille et état, importance des inscriptions, nombre de publications et d'expositions, intégrité d'un ensemble dispersé. Elle sera revue avec des spécialistes.</p>",
+   "ar": "<p><strong>القيمة التراثية.</strong> تقييم مؤقّت انطلاقًا من البطاقات: الندرة، الحجم والحالة، أهمية النقوش، عدد المنشورات والمعارض، تكامل مجموعة مشتّتة. وستُراجع مع مختصّين.</p>"
+  },
+  {
+   "fr": "<p><strong>Images.</strong> Les images appartiennent aux musées (droits réservés pour la plupart) ; les vignettes sont affichées directement depuis le site du musée, sans copie, avec leur crédit.</p>",
+   "ar": "<p><strong>الصور.</strong> الصور ملك للمتاحف (أغلبها محفوظة الحقوق)؛ وتُعرض الصور المصغّرة مباشرة من موقع المتحف، دون نسخ، مع ذكر مصدرها.</p>"
+  },
+  {
+   "fr": "<p><strong>Données.</strong> Télécharger l'inventaire (<a href=\"data/fiches.csv\">tableur CSV</a> ou <a href=\"fiches.json\">JSON</a>) et la <a href=\"data/louvre_steles_carthage.csv\">liste des 1 383 stèles de Carthage au Louvre</a>.</p>",
+   "ar": "<p><strong>البيانات.</strong> تنزيل الجرد (<a href=\"data/fiches.csv\">جدول CSV</a> أو <a href=\"fiches.json\">JSON</a>) و<a href=\"data/louvre_steles_carthage.csv\">قائمة أنصاب قرطاج الـ1383 في اللوفر</a>. الملفّات بالفرنسية.</p>"
+  },
+  {
+   "fr": "<p><strong>Niveau de preuve.</strong> A : origine et mode de sortie attestés par la notice du musée. B : origine attestée, sortie déduite. C : origine probable.</p>",
+   "ar": "<p><strong>مستوى الإثبات.</strong> A: الأصل وطريقة الخروج تشهد عليهما بطاقة المتحف. B: الأصل ثابت، والخروج مستنتج. C: أصل مرجّح.</p>"
+  },
+  {
+   "fr": "const TIERS={3:[\"Valeur majeure\",\"pièces rares, monumentales ou de référence\"],2:[\"Valeur importante\",\"pièces inscrites, publiées ou exposées\"],1:[\"Valeur courante\",\"témoins d'une série\"]};",
+   "ar": "const TIERS={3:[\"قيمة كبرى\",\"قطع نادرة أو ضخمة أو مرجعية\"],2:[\"قيمة مهمّة\",\"قطع منقوشة أو منشورة أو معروضة\"],1:[\"قيمة عادية\",\"شواهد من سلسلة\"]};"
+  },
+  {
+   "fr": "`<p class=\"wiki\">Wikipédia : ${w.map(x=>`<a href=\"${esc(x.url)}\" target=\"_blank\" rel=\"noopener\">${esc(x.terme)}</a>${x.langue!==\"fr\"?' <small>(en)</small>':\"\"}`).join(\" · \")}</p>`",
+   "ar": "`<p class=\"wiki\">ويكيبيديا: ${w.map(x=>`<a href=\"${esc(x.url)}\" target=\"_blank\" rel=\"noopener\" lang=\"${esc(x.langue)}\">${esc(x.terme)}</a> <small>(${x.langue===\"fr\"?\"بالفرنسية\":\"بالإنجليزية\"})</small>`).join(\" · \")}</p>`"
+  },
+  {
+   "fr": ".filter(Boolean).join(\" · \")||\"non précisée\";",
+   "ar": ".filter(Boolean).join(\" · \")||\"غير محدّد\";"
+  },
+  {
+   "fr": "rel=\"noopener\">Voir l'image</a>`",
+   "ar": "rel=\"noopener\">شاهد الصورة</a>`"
+  },
+  {
+   "fr": "${esc(r.licence_image||('Image : '+r.institution))}",
+   "ar": "${esc(r.licence_image||('الصورة: '+r.institution))}"
+  },
+  {
+   "fr": "<div class=\"top\"><h3>${esc(r.titre)}</h3><span class=\"id\">${esc(r.id)} <span class=\"chip\">preuve ${esc(r.fiabilite)}</span></span></div>",
+   "ar": "<div class=\"top\"><h3 lang=\"fr\" dir=\"ltr\">${esc(r.titre)}</h3><span class=\"id\">${esc(r.id)} <span class=\"chip\">إثبات ${esc(r.fiabilite)}</span></span></div>"
+  },
+  {
+   "fr": "<div class=\"meta\">",
+   "ar": "<div class=\"meta\" lang=\"fr\" dir=\"ltr\">"
+  },
+  {
+   "fr": "<p class=\"why\">",
+   "ar": "<p class=\"why\" lang=\"fr\" dir=\"ltr\">"
+  },
+  {
+   "fr": "<dd>",
+   "ar": "<dd lang=\"fr\" dir=\"ltr\">"
+  },
+  {
+   "fr": "<dt>Origine</dt>",
+   "ar": "<dt>الأصل</dt>"
+  },
+  {
+   "fr": "<dt>Aujourd'hui</dt>",
+   "ar": "<dt>اليوم</dt>"
+  },
+  {
+   "fr": "<dt>Sortie</dt>",
+   "ar": "<dt>الخروج</dt>"
+  },
+  {
+   "fr": "<dt>Acteurs</dt>",
+   "ar": "<dt>الفاعلون</dt>"
+  },
+  {
+   "fr": "<dt>Historique</dt>",
+   "ar": "<dt>التاريخ</dt>"
+  },
+  {
+   "fr": "<dt>Note</dt>",
+   "ar": "<dt>ملاحظة</dt>"
+  },
+  {
+   "fr": "<dt>Ouvrages</dt>",
+   "ar": "<dt>المراجع</dt>"
+  },
+  {
+   "fr": "rel=\"noopener\">Notice du musée</a>${img}",
+   "ar": "rel=\"noopener\">بطاقة المتحف</a>${img}"
+  },
+  {
+   "fr": "${r.url_image?\"Compléter cette fiche\":\"Proposer une photo\"}",
+   "ar": "${r.url_image?\"أكمل هذه البطاقة\":\"اقترح صورة\"}"
+  },
+  {
+   "fr": "`<a href=\"histoires.html#${esc(h.id)}\">Récit : ${esc(h.titre)}</a>`",
+   "ar": "`<a href=\"histoires.html#${esc(h.id)}\">القصة: ${esc(h.titre_ar||h.titre)}</a>`"
+  },
+  {
+   "fr": "`<a href=\"presse.html#${esc(a.id)}\">On en parle : ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`",
+   "ar": "`<a href=\"presse.html#${esc(a.id)}\">في الإعلام: ${esc(a.media)}، ${esc(a.date.slice(0,4))}</a>`"
+  },
+  {
+   "fr": "`Objets conservés : <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href=\"inventaire.html\">tout afficher</a>`",
+   "ar": "`القطع المحفوظة: <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href=\"inventaire.html\">عرض الكلّ</a>`"
+  },
+  {
+   "fr": "<span>objets décrits</span>",
+   "ar": "<span>قطعة موصوفة</span>"
+  },
+  {
+   "fr": "<span>institutions</span>",
+   "ar": "<span>مؤسسة</span>"
+  },
+  {
+   "fr": "<span>pays</span>",
+   "ar": "<span>بلدًا</span>"
+  },
+  {
+   "fr": "<span>pièces de ${TIERS[v][0].replace(\"Valeur \",\"valeur \")}</span>",
+   "ar": "<span>قطعة ذات ${TIERS[v][0]}</span>"
+  },
+  {
+   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à ces filtres.</p>'",
+   "ar": "'<p class=\"empty\">لا توجد بطاقة تطابق هذه المعايير.</p>'"
+  },
+  {
+   "fr": "<small>${g.length} fiche${g.length>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
+   "ar": "<small>${g.length} بطاقة · ${TIERS[v][1]}</small>"
+  },
+  {
+   "fr": "'<p class=\"empty\">Les fiches n\\'ont pas pu être chargées. Rechargez la page.</p>'",
+   "ar": "'<p class=\"empty\">تعذّر تحميل البطاقات. أعد تحميل الصفحة.</p>'"
+  }
+ ]
+}

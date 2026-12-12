@@ -1,10 +1,12 @@
-// Vérifie les pages du site : erreurs JavaScript, nombre d'éléments, débordement horizontal à 390 px.
+// Vérifie les pages du site (français, arabe, anglais) : erreurs JavaScript, nombre d'éléments, débordement horizontal à 390 px.
 // Usage : (cd docs && python3 -m http.server 8765 &) ; node scripts/verifier_site.js
 const {chromium} = require('playwright');
-const pages = [
+const base = [
   ['index.html', '.pc, .chrono li'], ['inventaire.html', '.card'], ['histoires.html', '.story'], ['textes.html', 'h2'],
-  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission, .termes li'], ['presse.html', '.art'], ['ar/index.html', '.pc, .chrono li'], ['ar/histoires.html', '.story'], ['ar/contribuer.html', '.todo li, .mission, .termes li'],
+  ['methode.html', 'h2'], ['contribuer.html', '.todo li, .mission, .termes li'], ['presse.html', '.art'],
 ];
+// Chaque page existe aussi en arabe (docs/ar/) et en anglais (docs/en/), générées par scripts/traduire.py et scripts/histoires.py.
+const pages = [...base, ...['ar', 'en'].flatMap(l => base.map(([u, sel]) => [l + '/' + u, sel]))];
 // Texte visible interdit sur le site public : chemins internes du dépôt et jargon de travail.
 const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\.md|BACKLOG\.md|\.py\b|tableur du projet|lot de recherche)/;
 (async () => {

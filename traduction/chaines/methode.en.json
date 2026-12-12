@@ -1,0 +1,169 @@
+{
+ "css": "",
+ "paires": [
+  {
+   "fr": "<title>Nos sources · Patrimoine tunisien à l'étranger</title>",
+   "en": "<title>Our sources · Tunisian heritage abroad</title>"
+  },
+  {
+   "fr": "<h1>Nos sources</h1>",
+   "en": "<h1>Our sources</h1>"
+  },
+  {
+   "fr": "<p>État au 27 novembre 2026. Ce document décrit comment les fiches de l'inventaire ont été réunies, vérifiées et classées, et ce qui reste à faire. Il est mis à jour au fil des recherches.</p>",
+   "en": "<p>As of 27 November 2026. This document describes how the inventory records were gathered, checked and classified, and what remains to be done. It is updated as research progresses.</p>"
+  },
+  {
+   "fr": "<h2>1. Principe</h2>",
+   "en": "<h2>1. Principle</h2>"
+  },
+  {
+   "fr": "<p>Chaque fiche décrit un objet sorti de Tunisie et conservé aujourd'hui hors du pays. Toute information de la fiche provient d'une source citée, en priorité la notice officielle de l'institution qui conserve l'objet. Rien n'est complété de mémoire : un champ que la source ne renseigne pas reste vide.</p>",
+   "en": "<p>Each record describes an object that left Tunisia and is held outside the country today. Every piece of information in the record comes from a cited source, first of all the official record of the institution that holds the object. Nothing is filled in from memory: a field the source does not provide stays empty.</p>"
+  },
+  {
+   "fr": "<p>La collecte a été conduite avec l'aide d'outils d'intelligence artificielle, sous la direction du porteur du projet. Ces outils cherchent les notices, les lisent et en extraient les champs ; les classements de valeur patrimoniale sont des propositions à faire valider par des spécialistes.</p>",
+   "en": "<p>The collection was carried out with the help of artificial intelligence tools, under the direction of the project lead. These tools search for the records, read them and extract their fields; the heritage value rankings are proposals to be validated by specialists.</p>"
+  },
+  {
+   "fr": "<h2>2. Sources consultées</h2>",
+   "en": "<h2>2. Sources consulted</h2>"
+  },
+  {
+   "fr": "<th>Source</th>\n<th>Usage</th>\n<th>Accès</th>",
+   "en": "<th>Source</th>\n<th>Use</th>\n<th>Access</th>"
+  },
+  {
+   "fr": "<td>Catalogue en ligne du musée du Louvre (collections.louvre.fr)</td>\n<td>Notices détaillées : lieu de découverte, mode et date d'acquisition, détenteurs précédents, bibliographie, image</td>\n<td>Lecture de chaque notice</td>",
+   "en": "<td>Online catalogue of the Louvre (collections.louvre.fr)</td>\n<td>Detailed records: findspot, mode and date of acquisition, previous owners, bibliography, image</td>\n<td>Each record read</td>"
+  },
+  {
+   "fr": "<td>H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (édition en ligne)</td>\n<td>Liste complète des 1 383 stèles : n° de catalogue, n° d'inventaire, n° du Corpus des inscriptions sémitiques (CIS), mission d'origine ; histoire de la collection</td>\n<td>Table du catalogue en ligne</td>",
+   "en": "<td>H. Le Meaux (ed.), <em lang=\"fr\">Les stèles puniques de Carthage au musée du Louvre</em>, Louvre éditions, 2024 (online edition)</td>\n<td>Full list of the 1,383 stelae: catalogue no., inventory no., Corpus Inscriptionum Semiticarum (CIS) no., mission of origin; history of the collection</td>\n<td>Table of the online catalogue</td>"
+  },
+  {
+   "fr": "<td>Catalogue en ligne du British Museum (britishmuseum.org/collection)</td>\n<td>Notices : findspot, acquisition, fouilleur, bibliographie</td>\n<td>4 notices lues ; le site bloque ensuite les lectures automatisées</td>",
+   "en": "<td>Online catalogue of the British Museum (britishmuseum.org/collection)</td>\n<td>Records: findspot, acquisition, excavator, bibliography</td>\n<td>4 records read; the site then blocks automated reading</td>"
+  },
+  {
+   "fr": "<td>Presse tunisienne et internationale, rapports parlementaires, publications académiques</td>\n<td>Contexte, restitutions récentes, acteurs, cadre juridique</td>\n<td>Lecture des articles cités</td>",
+   "en": "<td>Tunisian and international press, parliamentary reports, academic publications</td>\n<td>Context, recent restitutions, actors, legal framework</td>\n<td>Cited articles read</td>"
+  },
+  {
+   "fr": "<h2>3. Étapes</h2>",
+   "en": "<h2>3. Steps</h2>"
+  },
+  {
+   "fr": "<li><strong>Repérage.</strong> Recherche web limitée au domaine de chaque musée, avec des noms de sites tunisiens (Carthage, Utique, Hadrumète/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), de fouilleurs (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) et de types d'objets (stèle, mosaïque, statue, inscription).</li>",
+   "en": "<li><strong>Identification.</strong> Web search limited to each museum's domain, using the names of Tunisian sites (Carthage, Utica, Hadrumetum/Sousse, Dougga, El Djem/Thysdrus, Bulla Regia, Kairouan, Tunis), of excavators (Pricot de Sainte-Marie, Delattre, Hérisson, Davis, Reade, Daux, Marchant) and of object types (stele, mosaic, statue, inscription).</li>"
+  },
+  {
+   "fr": "<li><strong>Lecture des notices.</strong> Chaque notice repérée est ouverte et lue en entier. Les champs sont relevés tels que la notice les donne (citations courtes en langue originale pour la provenance).</li>",
+   "en": "<li><strong>Reading the records.</strong> Each record found is opened and read in full. The fields are taken down as the record gives them (short quotations in the original language for provenance).</li>"
+  },
+  {
+   "fr": "<li><strong>Tri.</strong> Les objets dont l'origine tunisienne n'est pas indiquée par la notice sont écartés (dans une des séries de recherche, 5 notices sur 19 concernaient l'Iran, la Turquie ou le Proche-Orient et ont été retirées). Une origine marquée « ? » par le musée est conservée avec le niveau de preuve B ou C.</li>",
+   "en": "<li><strong>Sorting.</strong> Objects whose Tunisian origin is not stated in the record are set aside (in one of the search series, 5 records out of 19 concerned Iran, Turkey or the Near East and were removed). An origin marked “?” by the museum is kept with evidence level B or C.</li>"
+  },
+  {
+   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>",
+   "en": "<li><strong>Standardisation.</strong> The fields are entered in the common grid (29 fields): identification, origin, current location, export from Tunisia, value, image, sources, follow-up. The period of export is deduced from the date of acquisition or from the excavation mission.</li>"
+  },
+  {
+   "fr": "<li><strong>Classement.</strong> Chaque fiche reçoit une valeur patrimoniale (majeure, importante, courante) et un niveau de preuve (A à D), définis ci-dessous.</li>",
+   "en": "<li><strong>Classification.</strong> Each record is given a heritage value (major, significant, common) and an evidence level (A to D), defined below.</li>"
+  },
+  {
+   "fr": "<li><strong>Archivage.</strong> Chaque notice citée est enregistrée sur la Wayback Machine d'Internet Archive (web.archive.org), pour qu'elle reste consultable si le musée modifie ou retire sa page.</li>",
+   "en": "<li><strong>Archiving.</strong> Each cited record is saved on the Internet Archive's Wayback Machine (web.archive.org), so that it remains available if the museum changes or removes its page.</li>"
+  },
+  {
+   "fr": "<li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href=\"data/fiches.csv\">télécharger</a>.</li>",
+   "en": "<li><strong>Publication.</strong> The records are gathered in a single file that feeds the site and that anyone can <a href=\"data/fiches.csv\">download</a>.</li>"
+  },
+  {
+   "fr": "<h2>4. Niveau de preuve</h2>",
+   "en": "<h2>4. Evidence level</h2>"
+  },
+  {
+   "fr": "<th>Niveau</th>\n<th>Signification</th>",
+   "en": "<th>Level</th>\n<th>Meaning</th>"
+  },
+  {
+   "fr": "<td>Origine tunisienne et mode de sortie attestés par la notice du musée ou une archive</td>",
+   "en": "<td>Tunisian origin and mode of export attested by the museum's record or an archive</td>"
+  },
+  {
+   "fr": "<td>Origine attestée ; mode de sortie déduit d'un ouvrage ou d'un rapport de fouille, ou lieu marqué « ? » par le musée</td>",
+   "en": "<td>Origin attested; mode of export deduced from a publication or an excavation report, or place marked “?” by the museum</td>"
+  },
+  {
+   "fr": "<td>Origine probable, à confirmer</td>",
+   "en": "<td>Probable origin, to be confirmed</td>"
+  },
+  {
+   "fr": "<td>Signalement non vérifié (presse, forum)</td>",
+   "en": "<td>Unverified report (press, forum)</td>"
+  },
+  {
+   "fr": "<h2>5. Valeur patrimoniale</h2>",
+   "en": "<h2>5. Heritage value</h2>"
+  },
+  {
+   "fr": "<p>Classement provisoire en trois niveaux, à partir des seuls éléments des notices :</p>",
+   "en": "<p>A provisional three-level ranking, based only on what the records say:</p>"
+  },
+  {
+   "fr": "<li><strong>Majeure</strong> : pièce monumentale, rare ou de référence (statue en pied, grand pavement, sarcophage sculpté, inscription historique datée), ou fragment d'un ensemble coupé entre la Tunisie et l'étranger.</li>",
+   "en": "<li><strong>Major</strong>: a monumental, rare or reference piece (full-length statue, large pavement, carved sarcophagus, dated historical inscription), or a fragment of a whole split between Tunisia and abroad.</li>"
+  },
+  {
+   "fr": "<li><strong>Importante</strong> : pièce inscrite et publiée (CIL, CIS), exposée, ou prêtée à des expositions.</li>",
+   "en": "<li><strong>Significant</strong>: an inscribed and published piece (CIL, CIS), on display, or lent to exhibitions.</li>"
+  },
+  {
+   "fr": "<li><strong>Courante</strong> : objet de série (lampe, amphore, figurine fragmentaire), intéressant comme témoin d'un ensemble.</li>",
+   "en": "<li><strong>Common</strong>: a series object (lamp, amphora, fragmentary figurine), of interest as evidence of a larger group.</li>"
+  },
+  {
+   "fr": "<p>La valeur monétaire n'est indiquée que si une vente réelle ou une estimation publiée existe ; aucune n'a encore été relevée.</p>",
+   "en": "<p>Monetary value is only given where an actual sale or a published estimate exists; none has been recorded yet.</p>"
+  },
+  {
+   "fr": "<p>Les images appartiennent aux musées et à leurs photographes (la plupart sous « droits réservés »). Le site les affiche directement depuis le site du musée, avec leur crédit, sans en conserver de copie publique. Le fichier robots.txt du Louvre interdit aux outils d'intelligence artificielle de télécharger ses images : le projet ne les télécharge donc pas.</p>",
+   "en": "<p>The images belong to the museums and their photographers (most are “all rights reserved”). The site displays them directly from the museum's website, with their credit, without keeping a public copy. The Louvre's robots.txt file forbids artificial intelligence tools from downloading its images, so the project does not download them.</p>"
+  },
+  {
+   "fr": "<h2>7. Limites connues</h2>",
+   "en": "<h2>7. Known limitations</h2>"
+  },
+  {
+   "fr": "<li><strong>Couverture partielle.</strong> 260 fiches détaillées dans une cinquantaine d'institutions, et 1 383 stèles listées au Louvre. Beaucoup de musées restent à dépouiller.</li>",
+   "en": "<li><strong>Partial coverage.</strong> 260 detailed records in some fifty institutions, and 1,383 stelae listed at the Louvre. Many museums have yet to be examined.</li>"
+  },
+  {
+   "fr": "<li><strong>British Museum.</strong> Après 4 notices, le site renvoie une vérification anti-robot. Elle n'a pas été contournée ; les notices restantes doivent être relevées manuellement.</li>",
+   "en": "<li><strong>British Museum.</strong> After 4 records, the site returns an anti-bot check. It was not bypassed; the remaining records must be taken down by hand.</li>"
+  },
+  {
+   "fr": "<li><strong>Stèles de Carthage.</strong> La liste des 1 383 stèles reprend la table du catalogue du Louvre ; les fiches détaillées n'existent que pour un échantillon.</li>",
+   "en": "<li><strong>Carthage stelae.</strong> The list of 1,383 stelae reproduces the table of the Louvre catalogue; detailed records exist only for a sample.</li>"
+  },
+  {
+   "fr": "<li><strong>Chiffres divergents.</strong> Les sources ne s'accordent pas toujours (par exemple 1 383 stèles dans le catalogue de 2024, 1 420 dans un article du Louvre de 2023) ; la source retenue est indiquée.</li>",
+   "en": "<li><strong>Diverging figures.</strong> Sources do not always agree (for example 1,383 stelae in the 2024 catalogue, 1,420 in a 2023 Louvre article); the source used is stated.</li>"
+  },
+  {
+   "fr": "<li><strong>Vocabulaire.</strong> « Partage après fouilles », « don » ou « achat » décrivent la manière dont l'objet est entré au musée, pas sa légalité au regard du droit tunisien de l'époque. Cette question relève d'une analyse séparée.</li>",
+   "en": "<li><strong>Vocabulary.</strong> “Division of finds”, “gift” or “purchase” describe how the object entered the museum, not whether it was lawful under the Tunisian law of the time. That question calls for a separate analysis.</li>"
+  },
+  {
+   "fr": "<h2>8. Pour reproduire ou corriger</h2>",
+   "en": "<h2>8. To reproduce or correct</h2>"
+  },
+  {
+   "fr": "<p>Chaque fiche renvoie à la notice source. Toute personne peut vérifier un champ en ouvrant cette notice, ou sa copie sur la Wayback Machine. Les corrections sont bienvenues : signaler l'identifiant de la fiche (TN-xxxx), le champ et la source.</p>",
+   "en": "<p>Each record links to its source record. Anyone can check a field by opening that record, or its copy on the Wayback Machine. Corrections are welcome: give the record's identifier (TN-xxxx), the field and the source.</p>"
+  }
+ ]
+}

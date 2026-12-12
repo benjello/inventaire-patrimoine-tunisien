@@ -1,0 +1,85 @@
+{
+ "css": "",
+ "paires": [
+  {
+   "fr": "<title>On en parle · Patrimoine tunisien à l'étranger</title>",
+   "en": "<title>In the press · Tunisian heritage abroad</title>"
+  },
+  {
+   "fr": "<h1>On en parle</h1>",
+   "en": "<h1>In the press</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions. Chaque article renvoie, quand c'est le cas, aux objets de l'inventaire et aux histoires qu'il concerne. Les résumés sont les nôtres ; lisez l'article d'origine.</p>",
+   "en": "<p class=\"lede\">Press articles about Tunisian heritage held abroad, contested sales and restitutions. Where relevant, each article links to the objects in the inventory and the stories it concerns. The summaries are ours, and are written in French; read the original article.</p>"
+  },
+  {
+   "fr": "aria-label=\"Filtrer\"",
+   "en": "aria-label=\"Filter\""
+  },
+  {
+   "fr": "aria-pressed=\"true\">Tout</button>",
+   "en": "aria-pressed=\"true\">All</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Liés à l'inventaire</button>",
+   "en": "aria-pressed=\"false\">Linked to the inventory</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Français</button>",
+   "en": "aria-pressed=\"false\">French</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Anglais</button>",
+   "en": "aria-pressed=\"false\">English</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Arabe</button>",
+   "en": "aria-pressed=\"false\">Arabic</button>"
+  },
+  {
+   "fr": "<section id=\"list\"><p>Chargement…</p></section>",
+   "en": "<section id=\"list\"><p>Loading…</p></section>"
+  },
+  {
+   "fr": "<footer><p>Un article manque ? <a href=\"contribuer.html\">Signalez-le</a> avec son lien.</p></footer>",
+   "en": "<footer><p>Is an article missing? <a href=\"contribuer.html\">Tell us</a>, with its link.</p></footer>"
+  },
+  {
+   "fr": "const MOIS=[\"janvier\",\"février\",\"mars\",\"avril\",\"mai\",\"juin\",\"juillet\",\"août\",\"septembre\",\"octobre\",\"novembre\",\"décembre\"];",
+   "en": "const MOIS=[\"January\",\"February\",\"March\",\"April\",\"May\",\"June\",\"July\",\"August\",\"September\",\"October\",\"November\",\"December\"];"
+  },
+  {
+   "fr": "return `${+j} ${MOIS[+m-1]} ${y}`",
+   "en": "return `${MOIS[+m-1]} ${+j}, ${y}`"
+  },
+  {
+   "fr": "<h3${a.langue===\"ar\"?' dir=\"rtl\" lang=\"ar\"':\"\"}>",
+   "en": "<h3 lang=\"${esc(a.langue)}\"${a.langue===\"ar\"?' dir=\"rtl\"':\"\"}>"
+  },
+  {
+   "fr": "<p>${esc(a.resume)}</p>",
+   "en": "<p lang=\"fr\">${esc(a.resume)}</p>"
+  },
+  {
+   "fr": "<p class=\"rel\">Récit : ${hs.map(h=>`<a href=\"histoires.html#${esc(h.id)}\">${esc(h.titre)}</a>`)",
+   "en": "<p class=\"rel\">Story: ${hs.map(h=>`<a href=\"histoires.html#${esc(h.id)}\">${esc(h.titre_en||h.titre)}</a>`)"
+  },
+  {
+   "fr": "<p class=\"rel\">Objets : ${fs.map(f=>`<a href=\"inventaire.html#${esc(f)}\">",
+   "en": "<p class=\"rel\">Objects: ${fs.map(f=>`<a href=\"inventaire.html#${esc(f)}\" lang=\"fr\">"
+  },
+  {
+   "fr": "\"<p>Aucun article.</p>\"",
+   "en": "\"<p>No articles.</p>\""
+  },
+  {
+   "fr": "\"<p>Impossible de charger les articles.</p>\"",
+   "en": "\"<p>The articles could not be loaded.</p>\""
+  },
+  {
+   "fr": "[\"presse.json\",\"histoires.json\",\"fiches.json\"].map(u=>fetch(u,",
+   "en": "[\"presse.json\",\"histoires.json\",\"fiches.json\"].map(u=>fetch(\"../\"+u,"
+  }
+ ]
+}

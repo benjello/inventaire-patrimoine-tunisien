@@ -1,0 +1,225 @@
+[
+ {
+  "id": "dougga",
+  "tag": "Monument destroyed",
+  "k": "Dougga, 1842 · British Museum, London",
+  "t": "The inscription torn from the Dougga mausoleum",
+  "e": [
+   "The Libyco-Punic mausoleum of Dougga bore a bilingual inscription, in Punic and Libyan, which was used to decipher the Libyan script.",
+   "In 1842 the British consul general, Thomas Reade, had the inscribed block removed by his agent Honegger. The block was sawn in two for transport, then joined Reade's private collection at La Marsa. The monument was left in ruins; Louis Poinssot rebuilt it in 1908-1910 with the blocks that had stayed on site.",
+   "The two pieces have been in the British Museum since 1852 (no. 1852,0305.1-2). The Reade collection was sold in 1852, after the consul's death."
+  ],
+  "d": [
+   "Extent of the destruction: “almost completely destroyed” and “a heap of ruins” according to Casajus (2022); “seriously damaged” according to Wikipedia, which is more cautious.",
+   "How the British Museum acquired the inscription, from whom and for what price: not established. The museum's record could not be read."
+  ],
+  "h": [
+   "No open source mentions any authorisation from the bey for the removal."
+  ],
+  "c": "Possible argument: a fragment torn from a monument that still stands, on a World Heritage site. The British Museum Act of 1963 forbids disposal: the route is political, or goes through UNESCO's Intergovernmental Committee."
+ },
+ {
+  "id": "magenta",
+  "tag": "Shipwreck",
+  "k": "Carthage, 1874-1876 · Louvre, Paris",
+  "t": "The Magenta: stelae and an empress at the bottom of Toulon harbour",
+  "e": [
+   "From 1874 to 1876 the Académie des inscriptions entrusted the exploration of Tunisia to Évariste Pricot de Sainte-Marie. His instructions set a condition: that “the laws of the Regency of Tunis do not oppose the export of antiquities”. He obtained permission to send all the stelae he found, and also unearthed a statue of the empress Sabina.",
+   "Loaded on the ironclad Magenta, more than two thousand stelae and the statue sank with the ship on the night of 30 to 31 October 1875, after a fire in Toulon harbour. Some were recovered in the following months. The wreck was found in 1994; Sabina's head was raised in 1995, and the statue has been on display at the Louvre since 1997.",
+   "The surviving stelae are now in the Louvre, which holds 1,383 from Carthage, from all sources combined."
+  ],
+  "d": [
+   "Figures vary between sources: 2,080 or 2,088 stelae on board, about 1,400 or 1,500 recovered in 1875-1876, and 115 to 140 during the 1994-1998 excavations.",
+   "Neither the text of the authorisation nor its signatory has been found."
+  ],
+  "h": [
+   "The authorisation may be linked to the end of the monopoly Muhammad Khaznadar held over antiquities in 1873. Working hypothesis."
+  ],
+  "c": "To be found: the text of the beylical authorisation, probably in the Diplomatic Archives in Nantes. These exports predate the protectorate."
+ },
+ {
+  "id": "davis",
+  "tag": "Official excavation",
+  "k": "Carthage and Utica, 1856-1859 · British Museum, London",
+  "t": "Nathan Davis and the mosaics of Carthage",
+  "e": [
+   "The British Foreign Office funded Nathan Davis's excavations at Carthage, partly out of rivalry with France. Davis obtained the bey's permission through his connections at court. He lifted a series of mosaics and sent them to London.",
+   "The Royal Navy carried them: in 1857 an officer wrote that Davis had extracted “eight tons of tessellated pavement”, loaded aboard the Curacao. The crates reached the British Museum in 1857, 1858 and 1860. Davis did not only excavate: he also bought objects locally.",
+   "Sculptures followed the same route. The British Museum's catalogue of sculpture (A. H. Smith, 1904) attributes to Davis's excavations, in 1857 and 1859, a head of Apollo, a head of a young woman known as the “Nubian” and a sarcophagus fragment. The large cuirassed statue of an emperor (1.95 m) had been “discovered by Sir Thomas Reade”, the consul who had the Dougga inscription removed, then “obtained” by Davis in 1857. A head of Vespasian, found in Reade's excavations in 1835-1836, was bought by the museum in 1850."
+  ],
+  "d": [
+   "A 2012 scholarly review judges his reputation as a looter “often deservedly” earned, while presenting J. Freed's book (2011) as a reassessment of his work."
+  ],
+  "h": [
+   "The nature of the bey's authorisation (written or oral, with or without the right to export) and the losses when the mosaics were lifted are not documented in the sources read."
+  ],
+  "c": "Lead: Davis's dispatches to the Foreign Office (FO 102) are in the UK National Archives and may contain the text of the authorisation."
+ },
+ {
+  "id": "utique",
+  "tag": "Inaccurate provenance",
+  "k": "Utica, 1881 · Louvre, Paris",
+  "t": "The Utica excavations and the stelae from elsewhere",
+  "e": [
+   "In 1881 Maurice d'Hérisson led an excavation at Utica funded by a private company; the finds were meant to be sold. Displayed at the Louvre in October 1881, they were eventually given to the State, under pressure.",
+   "Philippe Berger then showed, using older squeezes, that stelae presented as coming from Utica had already been seen in 1869 at the palace of La Manouba, in the Khaznadar collection. He wrote that he was “far from accusing” d'Hérisson of imposture: he blamed the error on local sellers."
+  ],
+  "d": [
+   "Date of the gift: 1882, 1884 or 1885 depending on the sources and the Louvre's records.",
+   "The press reported that Jules Ferry cancelled the mission in April 1881; the mission's secretary, on the contrary, speaks of an official mission. Not settled."
+  ],
+  "h": [
+   "Pieces from the Khaznadar collection, sequestered in 1873-1874, may have passed through the Tunis market before being presented as finds from Utica."
+  ],
+  "c": "Possible argument: the declared origin of these objects is false, as the scholars of the time themselves admitted."
+ },
+ {
+  "id": "khaznadar",
+  "tag": "Contested gift",
+  "k": "Vienna World Exhibition, 1873 · Kunsthistorisches Museum, Vienna",
+  "t": "The Khaznadar's gifts to the emperor",
+  "e": [
+   "Three objects in the Kunsthistorisches Museum bear the note “Khaznadar von Tunis; 1874 Geschenk” (gift). The Dionysus-Bacchus was shown at the Vienna World Exhibition in 1873, then given to Emperor Franz Joseph.",
+   "Muhammad Khaznadar (1840-1929), son of the Prime Minister Mustapha Khaznadar, had assembled a collection of antiquities at La Manouba. Mustapha was dismissed in October 1873 and prosecuted; the collection was sequestered. Stelae sent to Vienna in 1873 never came back."
+  ],
+  "d": [
+   "The museum's record does not say which Khaznadar made the gift. He should not be confused with Mohammed Khaznadar (1810-1889), a minister and no relation.",
+   "If the gift really dates from 1874, the collection was then under sequestration in Tunisia: could its owner still dispose of it? Not settled."
+  ],
+  "h": [
+   "The stelae that stayed in Vienna may be in the Kunsthistorisches Museum or another Viennese museum. To be researched."
+  ],
+  "c": "Possible argument: a gift made with property sequestered by the Tunisian State. This has to be established in the beylical archives."
+ },
+ {
+  "id": "amour-vendangeur",
+  "tag": "Divided work",
+  "k": "Carthage, 1907 · Louvre, Paris",
+  "t": "A mosaic split between Paris and the Bardo",
+  "e": [
+   "Discovered at Carthage in 1907, this fragment shows a Cupid harvesting grapes. It entered the Louvre in 1908. The rest of the pavement is in the Bardo Museum in Tunis.",
+   "The Louvre lists as former owners the Antiquities Service of the Regency of Tunis, G. Lemonnier, then the collection of the dealer Jacob Hirsch."
+  ],
+  "d": [
+   "The record speaks of a gift without naming the donor."
+  ],
+  "h": [
+   "How the Antiquities Service parted with the piece (division of finds, sale or irregular export) is not documented."
+  ],
+  "c": "Possible argument: reuniting a work cut in two. This is the request museums accept most readily, for example as a long-term loan."
+ },
+ {
+  "id": "amours-pecheurs",
+  "tag": "Major piece",
+  "k": "Hadrumetum (Sousse), 1882 · Louvre, Paris",
+  "t": "The Fishing Cupids of Hadrumetum",
+  "e": [
+   "This large pavement, discovered in Sousse in 1882, just after the protectorate began, entered the Louvre in 1884 as a gift from François Ernest Malaper. It has been exhibited at the Louvre Abu Dhabi."
+  ],
+  "d": [],
+  "h": [
+   "Malaper's position in Sousse and how he obtained the mosaic are unknown."
+  ],
+  "c": "To be established: how the donor obtained the mosaic."
+ },
+ {
+  "id": "mosquee-sabres",
+  "tag": "Undocumented export",
+  "k": "Kairouan · Louvre, Paris",
+  "t": "The objects from the Mosque of the Sabres",
+  "e": [
+   "The Louvre holds a rack and a mock sabre forged by Sidi Amor Abada, who died in 1855, from his zaouia in Kairouan, known as the Mosque of the Sabres. The record states: “mode of acquisition unknown”, with no date of entry.",
+   "The blacksmith's other works, giant swords, anchors and chests, are still in the zaouia, which became a museum in 1982."
+  ],
+  "d": [],
+  "h": [
+   "A dealer suggests, for a comparable object, that it was taken when French troops entered Kairouan in 1881. Nothing establishes this for the Louvre's pieces."
+  ],
+  "c": "Possible argument: objects from a group still in place, which entered the museum without any record."
+ },
+ {
+  "id": "corans",
+  "tag": "Dispersed manuscripts",
+  "k": "Kairouan · museums worldwide",
+  "t": "The Qurans of the Great Mosque of Kairouan",
+  "e": [
+   "A register from 1294 describes the manuscripts of the Great Mosque of Kairouan, including the Blue Quran, in seven volumes. Its leaves are now scattered: 67 in Raqqada, others in Tunis, Toronto, Doha, London, Boston, Harvard and New York.",
+   "The leaves known in the early twentieth century almost all come from the first volume, and some were bought in Constantinople."
+  ],
+  "d": [
+   "According to J. Bloom, a sixteenth-century Persian binding shows that the first volume had left Kairouan for the Ottoman Empire long before colonisation. For E. Neumeier, the folding of the leaves points to a “surreptitious” removal, undated."
+  ],
+  "h": [
+   "Leaves from the Nurse's Quran (around 1020) and other manuscripts may have left Kairouan in the twentieth century. The museums' records do not say how."
+  ],
+  "c": "Caution: the date the Blue Quran left is not established, and may predate colonisation."
+ },
+ {
+  "id": "tresor-carthage",
+  "tag": "Dispersed treasure",
+  "k": "Carthage · British Museum and Louvre",
+  "t": "The Carthage Treasure",
+  "e": [
+   "Late Antique silverware found on Saint-Louis hill in Carthage. Most of it was bought by Augustus Wollaston Franks and bequeathed to the British Museum in 1897; a small part is in the Louvre."
+  ],
+  "d": [],
+  "h": [
+   "The finder, the date of discovery, the seller and the date of purchase are not established. Dalton's catalogue (1901) should give them."
+  ],
+  "c": "To be researched: Franks's acquisition registers."
+ },
+ {
+  "id": "vichy",
+  "tag": "Discrimination",
+  "k": "Tunisia, 1940-1943 · Tunisian Official Journal",
+  "t": "Vichy's anti-Jewish laws, issued in the bey's name",
+  "e": [
+   "Between 1940 and 1942 the French protectorate administration applied Vichy's anti-Jewish legislation in Tunisia, through decrees issued in the bey's name and published in the Tunisian Official Journal. The statute of 30 November 1940, replaced in March 1942, barred Jews from public office and imposed quotas on doctors, lawyers, then insurers. In May 1942 their purchases of real estate and businesses were made subject to authorisation.",
+   "Under the protectorate, every decree was drafted in the name of the reigning bey and only came into force with the resident general's approval: this heading says nothing about the sovereign's position. Ahmed Bey signed these texts under pressure from Vichy, “without real choice” according to the historian Robert Satloff. The first provisional administrators of Jewish property were appointed on 25 October 1942 by the protectorate authorities.",
+   "After the German landing in November 1942, it was the occupier that imposed fines (20 million francs in December, 3 million in February), demands for gold and forced labour."
+  ],
+  "d": [
+   "The resident general, Admiral Estéva, is described as having delayed these measures (Yad Vashem, USHMM); Satloff sees in this a concern for colonial control rather than sympathy.",
+   "The French compensation commission (CIVS) considers that there was neither organised looting nor aryanisation of businesses in Tunisia.",
+   "Moncef Bey, who came to the throne in June 1942, slowed the application of the anti-Jewish legislation within the limits the protectorate placed on his power (USHMM). He decorated some twenty Jewish notables (Yad Vashem). The historian H. Kazdaghli notes that measures continued during his reign, real power remaining with the Vichy authorities."
+  ],
+  "h": [
+   "No source consulted documents any seizure or sale of religious objects by the French administration. Yad Vashem mentions synagogues burgled during the German occupation, without a list."
+  ],
+  "c": "What the sources allow us to say: the protecting power had discriminatory laws enacted in the name of the Tunisian sovereign. They do not allow us to assert that the French administration despoiled heritage objects."
+ },
+ {
+  "id": "moncef-bey",
+  "tag": "Deposition",
+  "k": "Tunis, May 1943 · Laghouat, Pau",
+  "t": "The deposition and exile of Moncef Bey",
+  "e": [
+   "On 13 May 1943, the day after the liberation of Tunis, General Juin, acting resident general, asked Moncef Bey to abdicate. The bey refused; General Giraud deposed him by decree on 14 May. He was accused of having collaborated with the Axis.",
+   "He was sent to Laghouat, in the Algerian Sahara, where he formally abdicated on 8 July 1943, then to Ténès, and finally to Pau from October 1945. He died in Pau on 1 September 1948, and is buried in Tunis, in the Jellaz cemetery.",
+   "The historians consulted do not accept the charge of collaboration. L. J. Nagy writes that the real motive was his defence of national interests, and that Juin made him resign under pressure from the Europeans. R. Satloff writes that the French deposed him “for allegedly collaborating”.",
+   "According to the historian M. W. Willis (<i>The Journal of North African Studies</i>, 2012), the decision to depose him came before the ceremony, held under pressure from Estéva and the Germans, at which he had decorated German and Italian officers; that ceremony then served as the justification. Juin himself writes in his <i>Mémoires</i> (1959) that his inquiry found no collaboration apart from this ceremony."
+  ],
+  "d": [
+   "Satloff also describes a “double game” during the occupation: rejection of Roosevelt's appeal, but many acts of protection towards Jews.",
+   "His role as a figure of the national movement: Perkins describes him as having become the nation's rallying point; Nagy writes that he sympathised with the Destour. No source read says he was the only nationalist bey."
+  ],
+  "h": [
+   "The dates of the abdication, of Ténès and of Pau rest for now on an online encyclopedia; they need to be cross-checked in Mestiri (1988) and Khlifi (2006)."
+  ],
+  "c": "What the sources allow us to say: a Tunisian sovereign deposed and exiled by France for a collaboration that the officer in charge of the inquiry says himself he did not find."
+ },
+ {
+  "id": "djellouli",
+  "tag": "Sale suspended",
+  "k": "Paris, June 2020 · private collection",
+  "t": "The sale of the Djellouli collection",
+  "e": [
+   "In June 2020 the auction house Coutau-Bégarie put up for sale in Paris 114 objects that had belonged to the Djellouli family, including a Quran attributed to Moncef Bey. Tunisia's National Heritage Institute (INP) stated that they had left Tunisia without authorisation, and the embassy intervened. The sale was suspended."
+  ],
+  "d": [
+   "The auction house disputes that the export was illegal."
+  ],
+  "h": [],
+  "c": "Lesson: monitoring sales, shared with the INP, makes it possible to act before the hammer falls."
+ }
+]

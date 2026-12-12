@@ -2,6 +2,8 @@
  {
   "id": "dougga",
   "titre": "L'inscription arrachée au mausolée de Dougga",
+  "titre_ar": "النقش المنتزَع من ضريح دقّة",
+  "titre_en": "The inscription torn from the Dougga mausoleum",
   "fiches": [
    "TN-0191"
   ]
@@ -9,6 +11,8 @@
  {
   "id": "magenta",
   "titre": "Le Magenta : des stèles et une impératrice au fond de la rade de Toulon",
+  "titre_ar": "السفينة «ماجنتا»: أنصاب وإمبراطورة في قاع ميناء طولون",
+  "titre_en": "The Magenta: stelae and an empress at the bottom of Toulon harbour",
   "fiches": [
    "TN-0010",
    "TN-0016",
@@ -26,6 +30,8 @@
  {
   "id": "davis",
   "titre": "Nathan Davis et les mosaïques de Carthage",
+  "titre_ar": "ناثان ديفيس وفسيفساء قرطاج",
+  "titre_en": "Nathan Davis and the mosaics of Carthage",
   "fiches": [
    "TN-0001",
    "TN-0002",
@@ -45,6 +51,8 @@
  {
   "id": "utique",
   "titre": "Les fouilles d'Utique et les stèles venues d'ailleurs",
+  "titre_ar": "حفريات أوتيك والأنصاب الآتية من أماكن أخرى",
+  "titre_en": "The Utica excavations and the stelae from elsewhere",
   "fiches": [
    "TN-0018",
    "TN-0022",
@@ -58,6 +66,8 @@
  {
   "id": "khaznadar",
   "titre": "Les dons du Khaznadar à l'empereur",
+  "titre_ar": "هدايا خزندار إلى الإمبراطور",
+  "titre_en": "The Khaznadar's gifts to the emperor",
   "fiches": [
    "TN-0150",
    "TN-0148",
@@ -67,6 +77,8 @@
  {
   "id": "amour-vendangeur",
   "titre": "Une mosaïque partagée entre Paris et le Bardo",
+  "titre_ar": "فسيفساء مقسومة بين باريس وباردو",
+  "titre_en": "A mosaic split between Paris and the Bardo",
   "fiches": [
    "TN-0005"
   ]
@@ -74,6 +86,8 @@
  {
   "id": "amours-pecheurs",
   "titre": "Les Amours pêcheurs d'Hadrumète",
+  "titre_ar": "فسيفساء «إيروسات الصيّادين» من حضرموت",
+  "titre_en": "The Fishing Cupids of Hadrumetum",
   "fiches": [
    "TN-0006"
   ]
@@ -81,6 +95,8 @@
  {
   "id": "mosquee-sabres",
   "titre": "Les objets de la mosquée des Sabres",
+  "titre_ar": "قطع جامع السيوف",
+  "titre_en": "The objects from the Mosque of the Sabres",
   "fiches": [
    "TN-0061",
    "TN-0062"
@@ -89,6 +105,8 @@
  {
   "id": "corans",
   "titre": "Les Corans de la Grande Mosquée de Kairouan",
+  "titre_ar": "مصاحف جامع القيروان الكبير",
+  "titre_en": "The Qurans of the Great Mosque of Kairouan",
   "fiches": [
    "TN-0049",
    "TN-0050",
@@ -107,6 +125,8 @@
  {
   "id": "tresor-carthage",
   "titre": "Le Trésor de Carthage",
+  "titre_ar": "كنز قرطاج",
+  "titre_en": "The Carthage Treasure",
   "fiches": [
    "TN-0192",
    "TN-0193"
@@ -115,16 +135,22 @@
  {
   "id": "vichy",
   "titre": "Les lois antijuives de Vichy, prises au nom du bey",
+  "titre_ar": "قوانين فيشي المعادية لليهود، الصادرة باسم الباي",
+  "titre_en": "Vichy's anti-Jewish laws, issued in the bey's name",
   "fiches": []
  },
  {
   "id": "moncef-bey",
   "titre": "La destitution et l'exil de Moncef Bey",
+  "titre_ar": "عزل المنصف باي ونفيه",
+  "titre_en": "The deposition and exile of Moncef Bey",
   "fiches": []
  },
  {
   "id": "djellouli",
   "titre": "La vente de la collection Djellouli",
+  "titre_ar": "بيع مجموعة الجلولي",
+  "titre_en": "The sale of the Djellouli collection",
   "fiches": []
  }
 ]

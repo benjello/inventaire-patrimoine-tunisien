@@ -2,13 +2,13 @@
 
 Fichier généré par `scripts/termes.py` à partir de `traduction/termes.json`. Modifier le fichier JSON, pas celui-ci.
 
-Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 1 à traduire, 27 à relire, 0 relus.
+Les pages arabes (`docs/ar/`) ont été traduites depuis le français, avec l'aide d'un outil d'IA, et doivent être relues par un arabophone. État : 0 à traduire, 39 à relire, 0 relus.
 
 Les visiteurs proposent une traduction depuis la page Participer (section « Aider à traduire ») : la proposition arrive comme ticket GitHub avec l'étiquette « traduction ».
 
 ## Mettre à jour
 
-1. Une proposition est acceptée : corriger le texte arabe dans sa source (`scripts/accueil_ar.py`, `data/histoires_ar.json` ou `scripts/contribuer_ar.py`), relancer le script de la page, puis passer le terme à « relu » dans `traduction/termes.json` avec le numéro du ticket.
+1. Une proposition est acceptée : corriger le texte arabe dans sa source (`traduction/chaines/<page>.ar.json`, ou `data/histoires_ar.json` pour les récits), relancer `scripts/traduire.py` (ou `scripts/histoires.py`), puis passer le terme à « relu » dans `traduction/termes.json` avec le numéro du ticket.
 2. Une page arabe change : relancer `python3 -I scripts/termes.py`, qui signale les traductions qui n'apparaissent plus.
 3. Un nouveau terme : l'ajouter à `traduction/termes.json` (statut « à traduire » s'il n'a pas encore de traduction).
 
@@ -25,7 +25,7 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 | On en parle | في الإعلام | à relire |  |
 | Nos sources | مصادرنا | à relire |  |
 | Participer | شارك | à relire |  |
-| Restitution | — | à traduire | terme juridique tunisien usuel : استرجاع ou إرجاع ? |
+| Restitution | استرجاع | à relire | proposé : « استرجاع » dans le texte courant, « ردّ » dans les résumés juridiques (conventions, loi française) ; « إرجاع » ? |
 | Établi | ثابت | à relire |  |
 | Discuté | محلّ نقاش | à relire |  |
 | Hypothèse | فرضية | à relire |  |
@@ -44,5 +44,16 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 | Provenance inexacte | مصدر غير صحيح | à relire | étiquette de récit ; « منشأ » ? |
 | Don contesté | هبة مطعون فيها | à relire | étiquette de récit |
 | Sortie non documentée | إخراج غير موثّق | à relire | étiquette de récit |
+| Code du patrimoine (loi 94-35) | مجلة حماية التراث الأثري والتاريخي والفنون التقليدية | à relire | intitulé officiel arabe à vérifier au JORT 1994 n° 17 |
+| Journal officiel (JORT) | الرائد الرسمي | à relire | « الرائد الرسمي للجمهورية التونسية » |
+| Décret-loi | المرسوم | à relire | numérotation proposée : « المرسوم عدد 43 لسنة 2011 » |
+| Décrets beylicaux | الأوامر العليّة | à relire | usage des historiens tunisiens ? |
+| Agence de mise en valeur du patrimoine | وكالة إحياء التراث | à relire | nom officiel complet à vérifier (loi 88-11) |
+| Domaine public de l'État | الملك العمومي للدولة | à relire |  |
+| Partage de fouilles | قسمة الحفريات | à relire | terme de la loi française de 2026 |
+| Niveau de preuve | مستوى الإثبات | à relire |  |
+| Valeur patrimoniale (majeure, importante, courante) | قيمة كبرى | à relire | « مهمّة », « عادية » |
+| Noms des mois | جانفي | à relire | usage tunisien (جانفي، فيفري، أفريل، ماي، جوان، جويلية، أوت) plutôt que les noms du Machrek |
+| DRASSM (archéologie sous-marine) | إدارة الأبحاث الأثرية تحت الماء | à relire | traduction descriptive |
 
-Restent en français, volontairement : les sources citées, les titres des fiches et des articles, les missions, et les pages Inventaire, Le droit, On en parle, Nos sources.
+Restent en français, volontairement : les sources citées, le contenu des fiches (titres, descriptions, historique), les titres et résumés des articles de presse, et les missions. Toutes les pages du site existent en arabe. Les résumés juridiques (page Le droit) sont une traduction non officielle : la relecture d'un juriste arabophone est prioritaire.

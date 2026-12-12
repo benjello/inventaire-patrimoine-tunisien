@@ -1,0 +1,85 @@
+{
+ "css": ".art{border-left:1px solid var(--rule);border-right:4px solid var(--tyr)}\n.filters button{font-family:\"Noto Naskh Arabic\",\"IBM Plex Sans\",serif}",
+ "paires": [
+  {
+   "fr": "<title>On en parle · Patrimoine tunisien à l'étranger</title>",
+   "ar": "<title>في الإعلام · التراث التونسي في الخارج</title>"
+  },
+  {
+   "fr": "<h1>On en parle</h1>",
+   "ar": "<h1>في الإعلام</h1>"
+  },
+  {
+   "fr": "<p class=\"lede\">Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions. Chaque article renvoie, quand c'est le cas, aux objets de l'inventaire et aux histoires qu'il concerne. Les résumés sont les nôtres ; lisez l'article d'origine.</p>",
+   "ar": "<p class=\"lede\">مقالات صحفية عن التراث التونسي المحفوظ في الخارج، والبيوع المتنازع عليها، والاسترجاع. يحيل كلّ مقال، عند الاقتضاء، إلى قطع الجرد والقصص التي يتعلّق بها. الملخّصات من إعدادنا، وهي بالفرنسية؛ اقرأ المقال الأصلي.</p>"
+  },
+  {
+   "fr": "aria-label=\"Filtrer\"",
+   "ar": "aria-label=\"تصفية\""
+  },
+  {
+   "fr": "aria-pressed=\"true\">Tout</button>",
+   "ar": "aria-pressed=\"true\">الكلّ</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Liés à l'inventaire</button>",
+   "ar": "aria-pressed=\"false\">مرتبطة بالجرد</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Français</button>",
+   "ar": "aria-pressed=\"false\">بالفرنسية</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Anglais</button>",
+   "ar": "aria-pressed=\"false\">بالإنجليزية</button>"
+  },
+  {
+   "fr": "aria-pressed=\"false\">Arabe</button>",
+   "ar": "aria-pressed=\"false\">بالعربية</button>"
+  },
+  {
+   "fr": "<section id=\"list\"><p>Chargement…</p></section>",
+   "ar": "<section id=\"list\"><p>جارٍ التحميل…</p></section>"
+  },
+  {
+   "fr": "<footer><p>Un article manque ? <a href=\"contribuer.html\">Signalez-le</a> avec son lien.</p></footer>",
+   "ar": "<footer><p>هل ينقص مقال؟ <a href=\"contribuer.html\">أعلِمنا به</a> مع رابطه.</p></footer>"
+  },
+  {
+   "fr": "<span class=\"k\">${esc(a.media)} · ${date(a.date)}</span>",
+   "ar": "<span class=\"k\"><bdi>${esc(a.media)}</bdi> · ${date(a.date)}</span>"
+  },
+  {
+   "fr": "const MOIS=[\"janvier\",\"février\",\"mars\",\"avril\",\"mai\",\"juin\",\"juillet\",\"août\",\"septembre\",\"octobre\",\"novembre\",\"décembre\"];",
+   "ar": "const MOIS=[\"جانفي\",\"فيفري\",\"مارس\",\"أفريل\",\"ماي\",\"جوان\",\"جويلية\",\"أوت\",\"سبتمبر\",\"أكتوبر\",\"نوفمبر\",\"ديسمبر\"];"
+  },
+  {
+   "fr": "<h3${a.langue===\"ar\"?' dir=\"rtl\" lang=\"ar\"':\"\"}>",
+   "ar": "<h3 lang=\"${esc(a.langue)}\"${a.langue===\"ar\"?\"\":' dir=\"ltr\"'}>"
+  },
+  {
+   "fr": "<p>${esc(a.resume)}</p>",
+   "ar": "<p lang=\"fr\" dir=\"ltr\">${esc(a.resume)}</p>"
+  },
+  {
+   "fr": "<p class=\"rel\">Récit : ${hs.map(h=>`<a href=\"histoires.html#${esc(h.id)}\">${esc(h.titre)}</a>`)",
+   "ar": "<p class=\"rel\">القصة: ${hs.map(h=>`<a href=\"histoires.html#${esc(h.id)}\">${esc(h.titre_ar||h.titre)}</a>`)"
+  },
+  {
+   "fr": "<p class=\"rel\">Objets : ${fs.map(f=>`<a href=\"inventaire.html#${esc(f)}\">",
+   "ar": "<p class=\"rel\">القطع: ${fs.map(f=>`<a href=\"inventaire.html#${esc(f)}\" lang=\"fr\" dir=\"ltr\">"
+  },
+  {
+   "fr": "\"<p>Aucun article.</p>\"",
+   "ar": "\"<p>لا توجد مقالات.</p>\""
+  },
+  {
+   "fr": "\"<p>Impossible de charger les articles.</p>\"",
+   "ar": "\"<p>تعذّر تحميل المقالات.</p>\""
+  },
+  {
+   "fr": "[\"presse.json\",\"histoires.json\",\"fiches.json\"].map(u=>fetch(u,",
+   "ar": "[\"presse.json\",\"histoires.json\",\"fiches.json\"].map(u=>fetch(\"../\"+u,"
+  }
+ ]
+}

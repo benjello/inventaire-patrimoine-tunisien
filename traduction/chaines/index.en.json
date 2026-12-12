@@ -1,0 +1,121 @@
+{
+ "css": ".hero .fr-note{font-size:14px;color:var(--muted);margin:-14px 0 22px}",
+ "paires": [
+  {
+   "fr": "<title>Patrimoine tunisien à l'étranger</title>",
+   "en": "<title>Tunisian heritage abroad</title>"
+  },
+  {
+   "fr": "content=\"Inventaire sourcé des biens culturels sortis de Tunisie et conservés dans les musées étrangers.\"",
+   "en": "content=\"A sourced inventory of cultural property that left Tunisia and is held in museums abroad.\""
+  },
+  {
+   "fr": "<h1>Des chefs-d'œuvre de Tunisie sont au <em>Louvre</em>, au <em>British Museum</em>, au <em>Met</em>.</h1>",
+   "en": "<h1>Masterpieces from Tunisia are in the <em>Louvre</em>, the <em>British Museum</em>, the <em>Met</em>.</h1>"
+  },
+  {
+   "fr": "<p>Une impératrice de Carthage, les feuillets du Coran bleu de Kairouan, les mosaïques d'Hadrumète : un inventaire sourcé des biens culturels sortis de Tunisie, et de la manière dont ils sont partis.</p>",
+   "en": "<p>An empress from Carthage, leaves of the Blue Quran of Kairouan, the mosaics of Hadrumetum: a sourced inventory of cultural property that left Tunisia, and of how it left.</p><p class=\"fr-note\">Object titles and descriptions are in French, as given in the museums' records.</p>"
+  },
+  {
+   "fr": "<a class=\"btn\" href=\"inventaire.html\">Voir les objets</a><a class=\"btn alt\" href=\"histoires.html\">Lire les récits</a>",
+   "en": "<a class=\"btn\" href=\"inventaire.html\">See the objects</a><a class=\"btn alt\" href=\"histoires.html\">Read the stories</a>"
+  },
+  {
+   "fr": "<h2 id=\"t-chefs\">Chefs-d'œuvre</h2><p class=\"sub\">Quelques-unes des pièces majeures de l'inventaire, et le musée qui les conserve aujourd'hui.</p>",
+   "en": "<h2 id=\"t-chefs\">Masterpieces</h2><p class=\"sub\">Some of the major pieces in the inventory, and the museum that holds them today.</p>"
+  },
+  {
+   "fr": "aria-label=\"Objets précédents\">←</button><button type=\"button\" id=\"next\" aria-label=\"Objets suivants\">→</button>",
+   "en": "aria-label=\"Previous objects\">←</button><button type=\"button\" id=\"next\" aria-label=\"Next objects\">→</button>"
+  },
+  {
+   "fr": "aria-label=\"Chefs-d'œuvre, défilement horizontal\"",
+   "en": "aria-label=\"Masterpieces, horizontal scrolling\""
+  },
+  {
+   "fr": "<h2 id=\"t-chrono\">Comment ils sont partis</h2><p class=\"sub\">De la Régence au protectorat, puis au marché de l'art : les grandes étapes, chacune racontée et sourcée dans les <a href=\"histoires.html\">récits de départ</a>.</p>",
+   "en": "<h2 id=\"t-chrono\">How they left</h2><p class=\"sub\">From the Regency to the protectorate, then to the art market: the main stages, each told and sourced in the <a href=\"histoires.html\">stories</a>.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#dougga\">Dougga</a></b><p>Le consul britannique fait arracher l'inscription du mausolée libyco-punique. Elle est au British Museum.</p>",
+   "en": "<b><a href=\"histoires.html#dougga\">Dougga</a></b><p>The British consul has the inscription torn from the Libyco-Punic mausoleum. It is in the British Museum.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#davis\">Carthage, Royal Navy</a></b><p>Les mosaïques fouillées par Nathan Davis embarquent pour Londres.</p>",
+   "en": "<b><a href=\"histoires.html#davis\">Carthage, Royal Navy</a></b><p>The mosaics excavated by Nathan Davis are shipped to London.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#khaznadar\">Vienne</a></b><p>Antiquités de la collection Khaznadar exposées à l'Exposition universelle, puis offertes à l'empereur.</p>",
+   "en": "<b><a href=\"histoires.html#khaznadar\">Vienna</a></b><p>Antiquities from the Khaznadar collection are shown at the World Exhibition, then given to the emperor.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#magenta\">Le Magenta</a></b><p>Plus de deux mille stèles et la statue de Sabine coulent en rade de Toulon.</p>",
+   "en": "<b><a href=\"histoires.html#magenta\">The Magenta</a></b><p>More than two thousand stelae and the statue of Sabina sink in Toulon harbour.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#utique\">Protectorat</a></b><p>Fouilles d'Utique : des stèles venues d'ailleurs sont présentées au Louvre comme des trouvailles.</p>",
+   "en": "<b><a href=\"histoires.html#utique\">Protectorate</a></b><p>Excavations at Utica: stelae from elsewhere are presented at the Louvre as finds.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#amour-vendangeur\">Une mosaïque coupée</a></b><p>L'Amour vendangeur entre au Louvre ; le reste du pavement est au Bardo.</p>",
+   "en": "<b><a href=\"histoires.html#amour-vendangeur\">A mosaic cut in two</a></b><p>The Cupid harvesting grapes enters the Louvre; the rest of the pavement is in the Bardo.</p>"
+  },
+  {
+   "fr": "<b><a href=\"textes.html\">Indépendance</a></b><p>La Tunisie se dote ensuite de ses propres lois de protection du patrimoine.</p>",
+   "en": "<b><a href=\"textes.html\">Independence</a></b><p>Tunisia then adopts its own heritage protection laws.</p>"
+  },
+  {
+   "fr": "<b><a href=\"histoires.html#djellouli\">Paris, enchères</a></b><p>La vente de la collection Djellouli est suspendue après l'intervention de l'Institut national du patrimoine.</p>",
+   "en": "<b><a href=\"histoires.html#djellouli\">Paris, auction</a></b><p>The sale of the Djellouli collection is suspended after Tunisia's National Heritage Institute steps in.</p>"
+  },
+  {
+   "fr": "<h2 id=\"t-chiffres\">En chiffres</h2>",
+   "en": "<h2 id=\"t-chiffres\">In figures</h2>"
+  },
+  {
+   "fr": "<a href=\"inventaire.html\">Parcourir l'inventaire complet →</a>",
+   "en": "<a href=\"inventaire.html\">Browse the full inventory →</a>"
+  },
+  {
+   "fr": "<footer><p>Inventaire sourcé : chaque fiche renvoie à la notice officielle du musée qui conserve l'objet. Les images appartiennent aux musées et sont affichées depuis leur site, avec leur crédit. <a href=\"methode.html\">Nos sources</a> · <a href=\"contribuer.html\">Participer</a>.</p></footer>",
+   "en": "<footer><p>A sourced inventory: each record links to the official record of the museum that holds the object. Images belong to the museums and are displayed from their websites, with their credit. <a href=\"methode.html\">Our sources</a> · <a href=\"contribuer.html\">Contribute</a>.</p></footer>"
+  },
+  {
+   "fr": "[/Louvre/,\"Louvre\",\"Paris\"],[/British Museum/,\"British Museum\",\"Londres\"],[/Metropolitan/,\"Metropolitan Museum\",\"New York\"],[/Getty/,\"Getty\",\"Los Angeles\"],[/Kunsthistorisches/,\"Kunsthistorisches Museum\",\"Vienne\"],[/Rijksmuseum van Oudheden/,\"Rijksmuseum van Oudheden\",\"Leyde\"],[/Victoria and Albert/,\"Victoria and Albert\",\"Londres\"],[/Islamic Art \\(Qatar/,\"Musée d'Art islamique\",\"Doha\"],[/Penn Museum/,\"Penn Museum\",\"Philadelphie\"],[/Uffizi/,\"Offices\",\"Florence\"]",
+   "en": "[/Louvre/,\"Louvre\",\"Paris\"],[/British Museum/,\"British Museum\",\"London\"],[/Metropolitan/,\"Metropolitan Museum\",\"New York\"],[/Getty/,\"Getty\",\"Los Angeles\"],[/Kunsthistorisches/,\"Kunsthistorisches Museum\",\"Vienna\"],[/Rijksmuseum van Oudheden/,\"Rijksmuseum van Oudheden\",\"Leiden\"],[/Victoria and Albert/,\"Victoria and Albert\",\"London\"],[/Islamic Art \\(Qatar/,\"Museum of Islamic Art\",\"Doha\"],[/Penn Museum/,\"Penn Museum\",\"Philadelphia\"],[/Uffizi/,\"Uffizi\",\"Florence\"]"
+  },
+  {
+   "fr": "textContent:'Image du musée'",
+   "en": "textContent:'Museum image'"
+  },
+  {
+   "fr": "'<div class=\"ph\">Image du musée</div>'",
+   "en": "'<div class=\"ph\">Museum image</div>'"
+  },
+  {
+   "fr": "'<span class=\"lab\">Où ils sont aujourd\\'hui</span>'",
+   "en": "'<span class=\"lab\">Where they are today</span>'"
+  },
+  {
+   "fr": "<figcaption>Statue de l'impératrice Sabine, Carthage, IIe siècle. ${esc(sab.institution)}.",
+   "en": "<figcaption>Statue of the empress Sabina, Carthage, 2nd century. ${esc(sab.institution)}."
+  },
+  {
+   "fr": "<span>objets décrits</span>",
+   "en": "<span>objects described</span>"
+  },
+  {
+   "fr": "<span>pays</span>",
+   "en": "<span>countries</span>"
+  },
+  {
+   "fr": "<span>pièces de valeur majeure</span>",
+   "en": "<span>pieces of major value</span>"
+  },
+  {
+   "fr": "<span>pièces de valeur importante</span>",
+   "en": "<span>pieces of significant value</span>"
+  }
+ ]
+}

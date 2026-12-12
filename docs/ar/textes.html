@@ -1,0 +1,220 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>القانون · التراث التونسي في الخارج</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+</style><style>
+.doc{max-width:760px;margin:0 auto;padding-block:32px 64px}
+.doc h1{margin-bottom:8px}.doc h2{margin-top:32px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc th,.doc td{border-bottom:1px solid var(--rule);text-align:left;padding:6px 10px 6px 0;vertical-align:top}
+.doc .tw{overflow-x:auto}
+.nav{display:flex;gap:16px;font-size:14px;margin-bottom:16px}
+</style><style>
+.law{display:grid;gap:10px}
+.law article{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:14px 16px;display:grid;gap:6px}
+.law h3{font:600 16px/1.3 var(--body);margin:0}
+.law ul,.refs ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.law .src{font-size:13.5px;color:var(--muted)}
+.refs h3{font:600 15px/1.3 var(--body);margin:14px 0 6px}
+.refs li{font-size:14px}
+section{display:grid;gap:12px}
+</style>
+<link rel="stylesheet" href="../site.css">
+<style>
+/* Arabe, de droite à gauche */
+body,h1,h2,h3,h4,.site .nom,.btn,label,select,button,.sommaire b{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
+h1{line-height:1.35}h1 em{font-style:normal}
+[lang="fr"],[lang="en"]{font-family:var(--body)}
+.card{border-left:1px solid var(--rule);border-right:4px solid var(--c)}
+.sommaire{border-left:0;border-right:2px solid var(--rule);padding-left:0;padding-right:14px}
+@media (max-width:760px){.langs{right:auto;left:16px}.site .nom{padding-right:0;padding-left:150px}}
+.law ul,.refs ul{padding-left:0;padding-right:20px}
+.refs a,.src a{unicode-bidi:plaintext}
+</style>
+</head>
+<body>
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html">الرئيسية</a><a href="inventaire.html">الجرد</a><a href="histoires.html">قصص الخروج</a><a href="textes.html" aria-current="page">القانون</a><a href="presse.html">في الإعلام</a><a href="methode.html">مصادرنا</a><a href="contribuer.html">شارك</a></nav><div class="langs" aria-label="اللغة"><a href="../textes.html" lang="fr" hreflang="fr">FR</a><a href="textes.html" lang="ar" hreflang="ar" aria-current="true">عربي</a><a href="../en/textes.html" lang="en" hreflang="en">EN</a></div></div></header>
+<main class="wrap" data-sommaire>
+<header>
+<h1>القانون</h1>
+<p class="lede">ما يقوله القانون التونسي والاتفاقيات الدولية وقانون البلدان التي تحتفظ بالقطع. كلّ قول يحيل إلى مصدره: النصّ الرسمي إن كان متاحًا على الإنترنت، وإلّا فمصدر ثانوي مسمّى. ملخّصات أُعدّت في 27 نوفمبر 2026، ينبغي التثبّت منها في النصّ قبل أيّ استعمال قانوني. هذه ترجمة غير رسمية: النصوص الرسمية وحدها هي المرجع.</p>
+</header>
+
+<div class="note"><strong>للتذكير.</strong> لا يسري القانون التونسي ولا الاتفاقيات الدولية بأثر رجعي على القطع التي خرجت في عهد الحماية (1881-1956). بالنسبة إلى هذه القطع، يتوقّف الاسترجاع أساسًا على قانون البلد الحائز وعلى التفاوض بين الدول. وفي فرنسا، أصبح قانون 9 ماي 2026 يشمل الاستيلاءات غير المشروعة التي حدثت بين 1815 و1972.</div>
+
+<section>
+<h2>القانون التونسي</h2>
+<div class="law">
+<article><h3>مجلة حماية التراث الأثري والتاريخي والفنون التقليدية (القانون عدد 35 لسنة 1994 المؤرّخ في 24 فيفري 1994)</h3>
+<ul>
+<li>الفصل 1: التراث الأثري أو التاريخي أو التقليدي جزء من الملك العمومي للدولة، باستثناء الملكية الخاصة الثابتة قانونًا.</li>
+<li>الفصل 5: المنقولات القابلة للحماية، بما فيها الوثائق والمخطوطات.</li>
+<li>الفصل 73: الممتلكات الأثرية المكتشفة في المياه الداخلية أو الإقليمية ملك للدولة.</li>
+</ul>
+<p class="src">الرائد الرسمي للجمهورية التونسية 1994، عدد 17، ص 355-361: <a href="https://www.pist.tn/jort/1994/1994A/Ja01794.pdf" rel="noopener">النصّ العربي (PDF)</a> · <a href="https://www.pist.tn/jort/1994/1994F/Jo01794.pdf" rel="noopener">النصّ الفرنسي (PDF)</a></p></article>
+
+<article><h3>المرسوم عدد 43 لسنة 2011 المؤرّخ في 25 ماي 2011، المنقّح للمجلة</h3>
+<ul>
+<li>الفصل 57 الجديد: يُحجَّر تصدير المنقولات المذكورة في الفصل 5، محميّة كانت أم لا. وكلّ محاولة تصدير دون ترخيص تؤدّي إلى المصادرة لفائدة الدولة.</li>
+<li>تعويض الفصول من 80 إلى 83: تشديد العقوبات الجزائية (الاتّجار، الحفريات غير المشروعة).</li>
+</ul>
+<p class="src">الرائد الرسمي 2011، عدد 39، ص 805-806: <a href="https://www.pist.tn/jort/2011/2011F/Jo0392011.pdf" rel="noopener">النصّ الفرنسي (PDF)</a>. وكانت المجلة قد نُقّحت قبل ذلك بالقانون عدد 118 لسنة 2001 المؤرّخ في 6 ديسمبر 2001 (<a href="https://www.pist.tn/jort/2001/2001F/Jo0982001.pdf" rel="noopener">الرائد الرسمي 2001، عدد 98، ص 4093</a>).</p></article>
+
+<article><h3>المؤسسات</h3>
+<ul>
+<li>الأمر عدد 1609 لسنة 1993 المؤرّخ في 26 جويلية 1993: تنظيم المعهد الوطني للتراث (<a href="https://www.pist.tn/jort/1993/1993F/Jo06093.pdf" rel="noopener">الرائد الرسمي 1993، عدد 60، ص 1224-1228</a>).</li>
+<li>القانون عدد 11 لسنة 1988 المؤرّخ في 25 فيفري 1988: وكالة إحياء التراث (<a href="https://www.pist.tn/jort/1988/1988F/Jo01688.pdf" rel="noopener">الرائد الرسمي 1988، عدد 16، ص 338-339</a>).</li>
+<li>المرسوم عدد 11 لسنة 2011 المؤرّخ في 10 مارس 2011: الحديقة الأثرية الوطنية قرطاج سيدي بوسعيد (<a href="https://www.pist.tn/jort/2011/2011F/Jo0162011.pdf" rel="noopener">الرائد الرسمي 2011، عدد 16، ص 267-268</a>).</li>
+</ul></article>
+
+<article><h3>الفترة الاستعمارية</h3>
+<p>لا تزال نصوص الحماية المتعلّقة بالآثار (الأوامر العليّة) بحاجة إلى الجمع من أعداد الرائد الرسمي التونسي السابقة لسنة 1956. وقد تُبيّن أنّ خروج قطعة ما كان مخالفًا للقانون الساري آنذاك. حول تاريخ هذا التشريع، انظر <a href="https://www.academie-sciences-lettres-toulouse.fr/wp-content/uploads/2022/05/Alexandropoulos-2021.pdf" rel="noopener">J. Alexandropoulos, « Que faire des antiquités ? En Tunisie au fil du temps », 2021</a>.</p></article>
+</div>
+</section>
+
+<section>
+<h2>الاتفاقيات الدولية الملزمة لتونس</h2>
+<div class="law">
+<article><h3>اتفاقية اليونسكو لسنة 1970 بشأن التدابير الواجب اتّخاذها لحظر ومنع استيراد وتصدير ونقل ملكية الممتلكات الثقافية بطرق غير مشروعة</h3>
+<ul>
+<li>المادة 7 (ب): بطلب من دولة المنشأ، تحجز الدولة الطرف وتردّ الممتلكات المسروقة من متحف أو معلم، المستوردة بعد دخول الاتفاقية حيّز النفاذ في الدولتين، مقابل تعويض عادل للمشتري حسن النيّة.</li>
+<li>المادة 13: تتعهّد الدول بتيسير الردّ وبقبول دعاوى الاسترداد.</li>
+<li>المادة 15: لا شيء يمنع إبرام اتفاقات خاصة بين الدول بشأن الممتلكات التي خرجت قبل دخول الاتفاقية حيّز النفاذ.</li>
+<li>لا تسري الاتفاقية بأثر رجعي.</li>
+</ul>
+<p class="src">مصادقة تونس: المرسوم عدد 11 لسنة 1974 المؤرّخ في 24 أكتوبر 1974 (<a href="https://www.pist.tn/jort/1974/1974F/Jo06474.pdf" rel="noopener">الرائد الرسمي 1974، عدد 64</a>)، القانون عدد 87 لسنة 1974 (<a href="https://www.pist.tn/jort/1974/1974F/Jo07774.pdf" rel="noopener">الرائد الرسمي 1974، عدد 77، ص 2748</a>). النصّ: <a href="https://webarchive.unesco.org/web/20151227023545/http://unesdoc.unesco.org/images/0013/001333/133378mo.pdf" rel="noopener">اليونسكو (PDF ثنائي اللغة)</a> · <a href="https://whc.unesco.org/fr/faq/426/" rel="noopener">تقديم اليونسكو (بالفرنسية)</a></p></article>
+
+<article><h3>اتفاقية لاهاي لسنة 1954 لحماية الممتلكات الثقافية في حالة نزاع مسلّح، والبروتوكول الأوّل</h3>
+<ul>
+<li>البروتوكول الأوّل: على دولة الاحتلال أن تمنع تصدير الممتلكات الثقافية من الإقليم المحتلّ. وتُردّ الممتلكات المصدَّرة خرقًا لهذه القاعدة عند انتهاء الأعمال العدائية، ولا يجوز احتجازها بعنوان تعويضات حرب.</li>
+<li>مفيدة بالنسبة إلى القطع التي نُقلت خلال حملة تونس (1942-1943)، مع مراعاة عدم الرجعية: لم تنضمّ تونس إليها إلّا سنة 1980.</li>
+</ul>
+<p class="src">انضمام تونس: المرسوم عدد 10 لسنة 1980 المؤرّخ في 15 أكتوبر 1980 (<a href="https://www.pist.tn/jort/1980/1980F/Jo06080.pdf" rel="noopener">الرائد الرسمي 1980، عدد 60</a>)، القانون عدد 69 لسنة 1980 (<a href="https://www.pist.tn/jort/1980/1980F/Jo06780.pdf" rel="noopener">الرائد الرسمي 1980، عدد 67</a>)؛ النشر بالأمر عدد 3625 لسنة 2008 (<a href="https://www.pist.tn/jort/2008/2008F/Jo0972008.pdf" rel="noopener">الرائد الرسمي 2008، عدد 97، ص 4027-4046</a>). النصّ: <a href="https://ihl-databases.icrc.org/assets/treaties/410-DIH-61-FR.pdf" rel="noopener">اللجنة الدولية للصليب الأحمر (PDF بالفرنسية)</a> · <a href="https://www.unesco.org/culture/convention1954/" rel="noopener">اليونسكو</a></p></article>
+
+<article><h3>اتفاقيات أخرى</h3>
+<ul>
+<li>اليونسكو 1972، التراث العالمي: المرسوم عدد 13 لسنة 1974 (<a href="https://www.pist.tn/jort/1974/1974F/Jo06474.pdf" rel="noopener">الرائد الرسمي 1974، عدد 64</a>)، القانون عدد 89 لسنة 1974 (<a href="https://www.pist.tn/jort/1974/1974F/Jo07774.pdf" rel="noopener">الرائد الرسمي 1974، عدد 77</a>). <a href="https://whc.unesco.org/fr/list/37" rel="noopener">موقع قرطاج الأثري</a> مسجَّل في قائمة التراث العالمي منذ 1979.</li>
+<li>اليونسكو 2001، التراث الثقافي المغمور بالمياه: القانون عدد 61 لسنة 2008 (<a href="https://www.pist.tn/jort/2008/2008F/Jo0892008.pdf" rel="noopener">الرائد الرسمي 2008، عدد 89</a>)، الأمر عدد 3700 لسنة 2008 (<a href="https://www.pist.tn/jort/2008/2008F/Jo0992008.pdf" rel="noopener">الرائد الرسمي 2008، عدد 99</a>).</li>
+</ul></article>
+
+<article><h3>اتفاقية اليونيدروا لسنة 1995 بشأن الممتلكات الثقافية المسروقة أو المصدَّرة بطرق غير مشروعة</h3>
+<ul>
+<li>المادة 3: على حائز الممتلكات المسروقة أن يردّها. المادة 5: يجوز للدولة أن تطلب إعادة ممتلكات صُدّرت بطريقة غير مشروعة. المادة 10: لا أثر رجعي.</li>
+<li>انضمّت إليها تونس في 2 مارس 2017، ودخلت حيّز النفاذ بالنسبة إليها في 1 سبتمبر 2017 (<a href="https://www.unidroit.org/wp-content/uploads/2026/04/C.D.-107-14-International-protection-of-cultural-property.pdf" rel="noopener">وضعية المصادقات، اليونيدروا، أفريل 2026</a>). ولم يُعثر بعدُ على نصّ الانضمام في الرائد الرسمي. أمّا فرنسا فقد وقّعتها فقط (24 جوان 1995)؛ والمملكة المتحدة ليست طرفًا فيها.</li>
+</ul>
+<p class="src">النصّ: <a href="https://unidroit.org/french/conventions/1995culturalproperty/1995culturalproperty-f.pdf" rel="noopener">اليونيدروا (PDF بالفرنسية)</a> · <a href="https://unidroit.org/french/conventions/1995culturalproperty/1995culturalproperty-explanatoryreport-f.pdf" rel="noopener">التقرير التفسيري (بالفرنسية)</a></p></article>
+
+<article><h3>المسار الدبلوماسي: اللجنة الدولية الحكومية لليونسكو لإعادة الممتلكات الثقافية</h3>
+<p>تنظر هذه اللجنة في طلبات الإعادة التي تخرج عن نطاق الاتفاقيات، ولا سيّما بالنسبة إلى القطع التي خرجت في الفترة الاستعمارية. تقدّم دولة المنشأ الطلب على <a href="https://plone.unige.ch/art-adr/cases-affaires/masque-makonde-tanzanie-et-musee-barbier-mueller/comite-intergouvernemental-unesco-pour-le-retour-des-biens-culturels-formulaire-type-pour-les-demandes-de-retour-ou-de-restitution-1" rel="noopener">استمارة نموذجية</a> (نسخة تحتفظ بها جامعة جنيف).</p>
+<p class="src"><a href="https://en.unesco.org/fighttrafficking/icprcp" rel="noopener">تقديم اللجنة (اليونسكو)</a> · <a href="https://unesdoc.unesco.org/ark:/48223/pf0000385275" rel="noopener">إجراءات الإعادة (UNESDOC)</a></p></article>
+</div>
+</section>
+
+<section>
+<h2>قانون البلدان الحائزة</h2>
+<div class="law">
+<article><h3>فرنسا</h3>
+<ul>
+<li>مجلة التراث الفرنسية، الفصل L451-5: مجموعات «متاحف فرنسا» التي تملكها شخصية عمومية جزء من الملك العمومي ولا يجوز التفويت فيها. وإلى غاية 2026، كان كلّ ردّ يتطلّب قانونًا خاصًّا (مثلًا <a href="https://www.vie-publique.fr/loi/275500-loi-sur-la-restitution-de-biens-culturels-au-benin-et-du-senegal" rel="noopener">القانون عدد 2020-1673 المؤرّخ في 24 ديسمبر 2020</a> لفائدة البنين والسنغال).</li>
+<li>القانون عدد 2026-351 المؤرّخ في 9 ماي 2026 المتعلّق بردّ الممتلكات الثقافية التي كانت موضوع استيلاء غير مشروع (الجريدة الرسمية الفرنسية بتاريخ 10 ماي 2026): إجراء إداري لإخراج القطع من المجموعات، بعد رأي لجنة علمية ولجنة وطنية للردّ. ويشمل الاستيلاءات غير المشروعة بين 20 نوفمبر 1815 و23 أفريل 1972، أي فترة الحماية. ويصدر الطلب عن دولة.</li>
+<li>الاستثناءات (الفصل L115-11، الفقرة 4): لا تُستثنى الممتلكات الأثرية إلّا إذا كانت متأتّية من «قسمة الحفريات» أو من «تبادل منتوجها لأغراض الدراسة العلمية». وتُستثنى الممتلكات التي حجزتها قوّات مسلّحة إذا كانت قد استُعملت في أنشطة عسكرية. <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054052559" rel="noopener">الفصل على موقع Légifrance</a>.</li>
+</ul>
+<p class="src"><a href="https://www.legifrance.gouv.fr/codes/id/LEGIARTI000022232387/2015-11-15/" rel="noopener">الفصل L451-5 على Légifrance</a> · <a href="https://www.vie-publique.fr/loi/299715-restitution-de-bien-culturels-aux-etats-etrangers-loi-du-9-mai-2026" rel="noopener">قانون 9 ماي 2026 (vie-publique.fr)</a> · <a href="https://www.culture.gouv.fr/presse/communiques-de-presse/adoption-definitive-de-la-loi-relative-a-la-restitution-de-biens-culturels" rel="noopener">بلاغ وزارة الثقافة الفرنسية</a></p></article>
+
+<article><h3>المملكة المتحدة</h3>
+<ul>
+<li>قانون المتحف البريطاني لسنة 1963، الفصلان 3(4) و5: لا يجوز للأمناء التفويت في قطعة من المجموعات إلّا في حالات محدودة (النسخ المكرّرة، القطع غير الصالحة للحفظ، إلخ). ويعرقل هذا القانون عمليًّا كلّ ردّ نهائي من قبل المتحف البريطاني (انظر <a href="https://www.legislation.gov.uk/ukpga/1963/24/contents" rel="noopener">النصّ الكامل</a> و<a href="https://www.museumsassociation.org/museums-journal/opinion/2025/12/when-charity-law-meets-restitution/" rel="noopener">تحليل جمعية المتاحف البريطانية</a>).</li>
+</ul>
+<p class="src"><a href="https://www.legislation.gov.uk/ukpga/1963/24/section/5" rel="noopener">British Museum Act 1963, section 5 (legislation.gov.uk)</a></p></article>
+</div>
+</section>
+
+<section class="refs"><p class="src">عناوين المقالات بلغتها الأصلية.</p>
+<h2>مقالات وتحاليل</h2>
+<h3>القانون الفرنسي لسنة 2026</h3>
+<ul>
+<li><a href="https://www.leclubdesjuristes.com/culture/la-france-face-aux-restitutions-culturelles-le-droit-peut-il-reparer-lhistoire-15861/" rel="noopener">Julien Anfruns, « La France face aux restitutions culturelles : le droit peut-il réparer l'histoire ? »</a>، Le Club des juristes، 15 ماي 2026.</li>
+<li><a href="https://www.heritage.arch.cam.ac.uk/restitution-state-resource-frances-new-restitution-law" rel="noopener">María Ruigomez-Eraso, « Restitution as a state resource: France's new restitution law »</a>، Cambridge Heritage Research Centre، جوان 2026.</li>
+<li><a href="https://www.banquedesterritoires.fr/la-loi-sur-la-restitution-de-biens-culturels-promulguee" rel="noopener">« La loi sur la restitution de biens culturels promulguée »</a>، Banque des territoires، ماي 2026.</li>
+</ul>
+<h3>تونس</h3>
+<ul>
+<li><a href="https://letemps.news/2026/05/18/a-lunesco-la-tunisie-reclame-le-retour-des-biens-culturels-illicitement-deplaces/" rel="noopener">À l'UNESCO, la Tunisie réclame le retour des biens culturels illicitement déplacés</a>، Le Temps، 18 ماي 2026 (مداخلة السفير ضياء خالد)؛ انظر أيضًا <a href="https://www.rtci.tn/article/6a0c110e08d2abfa306d0488/la-tunisie-plaide-%C3%A0-lunesco-pour-la-restitution-du-patrimoine-culturel-spoli%C3%A9" rel="noopener">RTCI</a>.</li>
+<li><a href="https://businessnews.com.tn/2026/05/26/des-milliers-de-pieces-archeologiques-tunisiennes-recuperees-a-letranger-apres-des-annees-de-demarches/1403513/" rel="noopener">Imen Nouira, « Des milliers de pièces archéologiques tunisiennes récupérées à l'étranger »</a>، Business News، 26 ماي 2026 (نحو 16000 قطعة حسب المعهد الوطني للتراث).</li>
+<li><a href="https://www.webmanagercenter.com/2025/04/22/544812/retour-dartefacts-la-tunisie-rapatrie-plus-de-11-000-pieces-archeologiques-grace-a-la-cooperation-avec-les-usa" rel="noopener">La Tunisie rapatrie plus de 11 000 pièces archéologiques</a>، WMC/TAP، 22 أفريل 2025 (11795 قطعة أعادتها جامعة جورجيا).</li>
+<li><a href="https://africanmanager.com/la-france-restitue-a-la-tunisie-une-collection-dartefacts-archeologiques/" rel="noopener">La France restitue à la Tunisie une collection d'artefacts archéologiques</a>، African Manager، 12 جوان 2024 (9 قطع أعادتها عائلة عسكري فرنسي).</li>
+<li><a href="https://letemps.news/2026/11/22/patrimoine-culturel-arabe-restitution-des-biens-spolies-enjeu-de-souverainete-de-memoire-et-de-justice/" rel="noopener">Ahmed Nemlaghi, « Patrimoine culturel arabe : restitution des biens spoliés »</a>، Le Temps، 22 نوفمبر 2026 (ندوة تونس حول الاتّجار بالممتلكات الثقافية).</li>
+<li><a href="https://www.academie-sciences-lettres-toulouse.fr/wp-content/uploads/2022/05/Alexandropoulos-2021.pdf" rel="noopener">Jacques Alexandropoulos, « Que faire des antiquités ? En Tunisie au fil du temps »</a>، 2021 (PDF).</li>
+</ul>
+<h3>مزادات أُوقفت</h3>
+<ul>
+<li><a href="https://www.theartnewspaper.com/2020/06/05/historic-tunisian-items-withdrawn-from-paris-auction-after-heritage-body-claims-works-left-country-illegally" rel="noopener">سحب 114 قطعة من مقتنيات عائلة الجلولي من مزاد Coutau-Bégarie</a>، The Art Newspaper، 5 جوان 2020.</li>
+<li><a href="https://apollo-magazine.com/?p=954697" rel="noopener">Apollo</a>، 17 نوفمبر 2020.</li>
+<li><a href="https://news.artnet.com/market/tunisias-culture-ministry-blocks-auction-of-looted-antiquities-179835" rel="noopener">وزارة الثقافة التونسية توقف مزادًا لدار Millon</a>، Artnet.</li>
+</ul>
+<h3>بلدان أخرى</h3>
+<ul>
+<li><a href="https://www.thenationalnews.com/arts-culture/art-design/2026/04/14/france-restitution-bill-puts-five-colonial-era-artefacts-from-algeria-egypt-and-jordan-back-in-focus/" rel="noopener">القانون الفرنسي يعيد تسليط الضوء على خمس قطع استعمارية من الجزائر ومصر والأردن</a> (مدفع بابا مرزوق، زودياك دندرة، نصب ميشع)، The National، 14 أفريل 2026.</li>
+<li><a href="https://www.algerie360.com/exclu-de-la-loi-sur-les-restitutions-le-canon-baba-merzoug-au-coeur-dune-nouvelle-proposition-en-france" rel="noopener">مقترح قانون بشأن مدفع بابا مرزوق</a>، Algérie360، 21 أفريل 2026.</li>
+<li><a href="https://www.museumsassociation.org/museums-journal/opinion/2025/12/when-charity-law-meets-restitution/" rel="noopener">« When charity law meets restitution »</a>، Museums Association، ديسمبر 2025 (قانون الجمعيات الخيرية والمتاحف الوطنية البريطانية).</li>
+<li><a href="https://en.protothema.gr/2026/11/04/parthenon-sculptures-how-their-repatriation-could-be-achieved-the-loopholes-in-british-law/" rel="noopener">نقاش في مجلس اللوردات حول منحوتات البارثينون</a>، Proto Thema، 4 نوفمبر 2026.</li>
+</ul>
+</section>
+</main><script src="../site.js"></script></body></html>

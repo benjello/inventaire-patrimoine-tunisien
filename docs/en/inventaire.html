@@ -1,0 +1,222 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory · Tunisian heritage abroad</title>
+<meta name="description" content="A sourced inventory of cultural property that left Tunisia and is held in museums abroad.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout : registre d'inventaire — en-tête de synthèse, filtres, puis fiches groupées par valeur patrimoniale */
+:root{
+  --bg:#f7f6f8; --surface:#ffffff; --ink:#1d1a22; --muted:#625b6b; --rule:#e2dee7;
+  --tyr:#6b1f4f; --tyr-soft:#f2e6ee; --t3:#6b1f4f; --t2:#8a6a2c; --t1:#7b7584;
+  --display:"Spectral",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16131a; --surface:#1f1b24; --ink:#ece8f0; --muted:#a79fb1; --rule:#332d3a;
+  --tyr:#d987b8; --tyr-soft:#3a2332; --t3:#d987b8; --t2:#d2b06a; --t1:#9c95a6; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:980px;margin:0 auto;padding-block:32px 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+h1{font:700 clamp(28px,4.5vw,40px)/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:700 22px/1.25 var(--display);margin:0;text-wrap:balance}
+.lede{color:var(--muted);max-width:65ch;margin:8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;font-variant-numeric:tabular-nums}
+.stat b{display:block;font:700 26px/1 var(--display)}
+.stat span{color:var(--muted);font-size:13px}
+.note{background:var(--tyr-soft);border-radius:8px;padding:14px 16px;max-width:75ch;overflow-x:auto}
+.note strong{color:var(--tyr)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;grid-template-columns:minmax(0,1fr);max-width:100%;gap:4px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select{max-width:100%;font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0}
+select:focus-visible,a:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.tier{display:grid;gap:12px}
+.tier header{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}
+.tier header small{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.card.has-img{grid-template-columns:180px minmax(0,1fr);column-gap:16px;align-items:start}
+.card .thumb{grid-row:1 / span 9;margin:0}
+.card .thumb img{width:180px;height:auto;max-height:240px;object-fit:contain;background:var(--bg);border-radius:4px;display:block}
+.card .thumb figcaption{font-size:11px;color:var(--muted);margin-top:4px;overflow-wrap:anywhere;max-width:180px}
+.card .body{display:grid;gap:8px;min-width:0}
+@media (max-width:620px){.card .thumb figcaption{max-width:none}.card.has-img{grid-template-columns:1fr}.card .thumb img{width:100%;max-height:320px}}
+.card.cible{outline:3px solid var(--tyr);outline-offset:3px}
+.card[data-v="3"]{--c:var(--t3)}.card[data-v="2"]{--c:var(--t2)}.card[data-v="1"]{--c:var(--t1)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.card h3{font:600 17px/1.3 var(--body);margin:0;min-width:0}
+.id{font:500 12px var(--mono);color:var(--muted)}
+.meta{color:var(--muted);font-size:13.5px}
+.why{margin:0}
+.route{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13.5px}
+.route dt{color:var(--muted)}
+.route dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.inv{font-family:var(--mono);font-size:12.5px}
+.wiki{margin:0;font-size:13px;color:var(--muted)}.wiki small{font-size:11px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px}
+a{color:var(--tyr)}
+.chip{font:500 11px var(--mono);border:1px solid var(--rule);border-radius:99px;padding:1px 8px;color:var(--muted);white-space:nowrap}
+.empty{color:var(--muted)}
+.lot{border-collapse:collapse;margin-top:10px;font-size:13.5px;font-variant-numeric:tabular-nums;width:100%;max-width:520px}
+.lot th,.lot td{text-align:left;padding:3px 10px 3px 0;border-bottom:1px solid var(--rule)}
+.lot td:last-child,.lot th:last-child{text-align:right}
+footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
+@media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
+.musee-sel{margin:0;padding:10px 14px;background:var(--tyr-soft);border-radius:8px;font-size:15px}.musee-sel[hidden]{display:none}
+</style>
+<link rel="stylesheet" href="../site.css">
+<style>
+/* Accueil : chefs-d'œuvre et musées d'abord, chronologie, inventaire complet, chiffres en bas */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;padding:16px 0 8px}
+.hero h1{font-size:clamp(32px,4.6vw,60px);line-height:1.05;margin-bottom:18px}
+.hero h1 em{color:var(--tyr)}
+.hero p{color:var(--muted);font-size:clamp(16px,1.7vw,19px);max-width:48ch;margin:0 0 26px}
+.btn{display:inline-block;background:var(--tyr);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;margin:0 10px 10px 0}
+.btn.alt{background:transparent;color:var(--tyr);border:1px solid var(--tyr)}
+.hero figure{margin:0}.hero figure img,.ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--rule);display:block}
+.hero figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.ph{display:grid;place-items:center;color:var(--muted);font-size:13px}
+.musees{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;padding-top:20px;border-top:1px solid var(--rule)}
+.musees span{font:600 clamp(17px,2vw,22px)/1.2 var(--display)}.musees small{color:var(--muted);font:500 13px var(--body);margin-left:5px}
+.musees .lab{flex-basis:100%;font:500 12px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.sec{display:grid;gap:8px}.sec .sub{color:var(--muted);margin:0}
+.carhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}
+.arrows button{font:600 18px var(--body);width:42px;height:42px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--ink);cursor:pointer}
+.arrows button:focus-visible,.track:focus-visible{outline:2px solid var(--tyr);outline-offset:3px}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,300px);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:thin;margin-top:12px}
+.pc{scroll-snap-align:start;display:grid;gap:8px;align-content:start;text-decoration:none;color:inherit}
+.pc img,.pc .ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--rule)}
+.pc .where{font:700 20px/1.2 var(--display);color:var(--tyr)}.pc .where small{display:block;font:500 13px var(--body);color:var(--muted)}
+.pc h3{font:500 15px/1.35 var(--body);margin:0}
+.pc:hover h3{text-decoration:underline}
+.chrono{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px}
+.chrono li{padding:16px 22px 0 0;position:relative;border-top:2px solid var(--sand-l);max-width:none}
+.chrono li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--tyr)}
+.chrono .y{font:700 30px/1 var(--display);color:var(--sand);display:block;margin:6px 0}
+.chrono b{display:block;font:600 17px/1.3 var(--display)}.chrono p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.chrono a{color:inherit}
+.inv-head{display:grid;gap:8px;padding-top:24px;border-top:1px solid var(--rule)}
+.chiffres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.chiffres div{padding:22px 12px 22px 0}.chiffres b{display:block;font:700 clamp(30px,3.4vw,42px)/1 var(--display);color:var(--tyr);font-variant-numeric:tabular-nums}.chiffres span{color:var(--muted);font-size:14px}
+.note{max-width:none}
+.note .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:12px 32px;align-items:start}
+.filters{position:sticky;top:58px;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.hero figure{max-width:440px}.chrono{grid-template-columns:repeat(2,minmax(0,1fr))}.chiffres{grid-template-columns:repeat(3,minmax(0,1fr))}.note .cols{grid-template-columns:1fr}}
+@media (max-width:760px){.filters{position:static}.hero figure img,.hero .ph{aspect-ratio:4/3}}
+@media (max-width:560px){.chrono{grid-template-columns:1fr;row-gap:0;border-left:2px solid var(--sand-l);padding-left:18px;margin-left:6px}.chrono li{padding:0 0 22px;border-top:0}.chrono li::before{left:-25px;top:4px}.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steles{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:clamp(18px,3vw,32px);display:grid;gap:20px}
+.st-tete{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.st-chiffre b{display:block;font:700 clamp(52px,7vw,88px)/.95 var(--display);color:var(--tyr);font-variant-numeric:tabular-nums}
+.st-chiffre span{display:block;color:var(--muted);font-size:14px;max-width:16ch;margin-top:6px}
+.st-tete p{margin:8px 0 0;color:var(--muted);max-width:70ch}
+.st-barre{display:flex;height:16px;border-radius:999px;overflow:hidden;gap:2px;background:var(--rule)}
+.m1{background:var(--tyr)}.m2{background:var(--sand-l)}.m3{background:color-mix(in srgb,var(--tyr) 40%,var(--surface))}.m4{background:var(--t1)}
+.st-liste{list-style:none;margin:0;padding:0;display:grid}
+.st-liste li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1.6fr) 56px;gap:14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px;max-width:none}
+.st-liste .st-entete{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:0}
+.st-liste .who{display:flex;align-items:center;gap:8px}.st-liste i{width:10px;height:10px;border-radius:3px;flex:none}
+.st-liste .when{color:var(--muted)}
+.st-liste .bar{height:8px;background:var(--bg);border-radius:999px;overflow:hidden}.st-liste .bar span{display:block;height:100%;border-radius:999px}
+.st-liste b{text-align:right;font-variant-numeric:tabular-nums}
+.st-magenta{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:18px;align-items:center;background:var(--tyr-soft);border-radius:8px;padding:14px 18px}
+.st-magenta b{font:700 clamp(30px,4vw,42px)/1 var(--display);color:var(--tyr);white-space:nowrap}.st-magenta p{margin:0}
+.st-src{margin:0;font-size:13px;color:var(--muted)}
+@media (max-width:640px){.st-tete{grid-template-columns:1fr}.st-magenta{grid-template-columns:1fr;gap:6px}.st-liste li{grid-template-columns:minmax(0,1fr) 48px;row-gap:4px}.st-liste .when{grid-column:1;grid-row:2;font-size:13px}.st-liste .bar{grid-column:1/-1;grid-row:3}.st-liste b{grid-row:1;grid-column:2}.st-liste .st-entete span:nth-child(2),.st-liste .st-entete span:nth-child(3){display:none}}
+</style>
+</head><body>
+
+<div class="tess"></div>
+<header class="site"><div class="in"><a class="nom" href="index.html">Tunisian heritage abroad</a><nav aria-label="Sections"><a href="index.html">Home</a><a href="inventaire.html" aria-current="page">Inventory</a><a href="histoires.html">How they left</a><a href="textes.html">The law</a><a href="presse.html">In the press</a><a href="methode.html">Our sources</a><a href="contribuer.html">Contribute</a></nav><div class="langs" aria-label="Language"><a href="../inventaire.html" lang="fr" hreflang="fr">FR</a><a href="../ar/inventaire.html" lang="ar" hreflang="ar">عربي</a><a href="inventaire.html" lang="en" hreflang="en" aria-current="true">EN</a></div></div></header>
+<main class="wrap">
+  <section class="inv-head" id="inventaire" style="border:0;padding:0">
+    <h1>The full inventory</h1>
+    <p class="lede">Each record links to the official record of the museum that holds the object. Records are grouped by heritage value: major, significant, common. A work in progress, expanded as research continues. The content of the records (titles, descriptions, history) is in French, as given in the museums' records and the sources.</p>
+  </section>
+
+<section class="steles" aria-labelledby="t-steles">
+  <div class="st-tete">
+    <div class="st-chiffre"><b>1,383</b><span>Punic stelae from Carthage in the Louvre</span></div>
+    <div><h2 id="t-steles">The Carthage stelae</h2>
+    <p>In 2024 the Louvre published the catalogue of its 1,383 Punic stelae from Carthage. Most left Tunisia in 1874-1875 (Pricot de Sainte-Marie mission) and in 1883-1884 (Reinach and Babelon mission). The 1,383 entries can be downloaded below; the inventory records describe a sample in detail.</p></div>
+  </div>
+  <div class="st-barre" role="img" aria-label="Breakdown of the 1,383 stelae by provenance"><span class="m1" style="flex:817" title="Pricot de Sainte-Marie mission: 817"></span><span class="m2" style="flex:274" title="Reinach and Babelon mission: 274"></span><span class="m3" style="flex:150" title="One or the other (uncertain): 150"></span><span class="m4" style="flex:78" title="Count d'Hérisson: 78"></span><span class="m4" style="flex:38" title="Commander Marchant: 38"></span><span class="m4" style="flex:12" title="La Manouba palace: 12"></span><span class="m4" style="flex:9" title="Héron de Villefosse: 9"></span><span class="m4" style="flex:5" title="Other collections: 5"></span></div>
+  <ul class="st-liste"><li class="st-entete"><span>Provenance</span><span>Export</span><span></span><b>Stelae</b></li><li><span class="who"><i class="m1"></i>Pricot de Sainte-Marie mission</span><span class="when">1874-1875</span><span class="bar"><span class="m1" style="width:100.0%"></span></span><b>817</b></li><li><span class="who"><i class="m2"></i>Reinach and Babelon mission</span><span class="when">1883-1884</span><span class="bar"><span class="m2" style="width:33.5%"></span></span><b>274</b></li><li><span class="who"><i class="m3"></i>One or the other (uncertain)</span><span class="when">1874-1884</span><span class="bar"><span class="m3" style="width:18.4%"></span></span><b>150</b></li><li><span class="who"><i class="m4"></i>Count d'Hérisson</span><span class="when">entered 1882</span><span class="bar"><span class="m4" style="width:9.5%"></span></span><b>78</b></li><li><span class="who"><i class="m4"></i>Commander Marchant</span><span class="when">entered 1888-1891</span><span class="bar"><span class="m4" style="width:4.7%"></span></span><b>38</b></li><li><span class="who"><i class="m4"></i>La Manouba palace</span><span class="when">not stated</span><span class="bar"><span class="m4" style="width:1.5%"></span></span><b>12</b></li><li><span class="who"><i class="m4"></i>Héron de Villefosse</span><span class="when">gift 1874</span><span class="bar"><span class="m4" style="width:1.1%"></span></span><b>9</b></li><li><span class="who"><i class="m4"></i>Other collections</span><span class="when">various</span><span class="bar"><span class="m4" style="width:0.6%"></span></span><b>5</b></li></ul>
+  <div class="st-magenta"><b>400 to 600</b><p>stelae from the Pricot de Sainte-Marie mission are thought to still lie at the bottom of Toulon harbour, where the ironclad <em>Magenta</em> sank on the night of 30 to 31 October 1875 with 2,080 stelae on board. Estimates vary: more than 600 according to the DRASSM's 1994 assessment, nearly 400 according to M. Guérout in 1999 (<a href="https://archeologie.culture.gouv.fr/archeo-sous-marine/en/magenta-1875-var" target="_blank" rel="noopener">DRASSM</a> · <a href="https://archive.archaeology.org/9907/newsbriefs/stelae.html" target="_blank" rel="noopener">Archaeology, 1999</a>). <a href="histoires.html#magenta">Read the story</a></p></div>
+  <p class="st-src">Source: <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener">H. Le Meaux (ed.), <em lang="fr">Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href="../data/louvre_steles_carthage.csv">Download the 1,383 rows (CSV, in French)</a></p>
+</section>
+
+  <div class="filters">
+    <label for="fv">Value<select id="fv"><option value="">All</option><option value="3">Major</option><option value="2">Significant</option><option value="1">Common</option></select></label>
+    <label for="fi">Institution<select id="fi"><option value="">All</option></select></label>
+    <label for="fp">Left Tunisia<select id="fp"><option value="">All periods</option></select></label>
+    <label for="ft">Type<select id="ft"><option value="">All</option></select></label>
+  </div>
+
+  <p id="musee" class="musee-sel" hidden></p>
+  <div id="list" style="display:grid;gap:32px"><p class="empty">Loading records…</p></div>
+
+  <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">In figures</h2><div class="chiffres" id="stats" aria-live="polite"></div></section>
+
+  <footer>
+    <p><strong>Heritage value.</strong> A provisional assessment based on the records: rarity, size and condition, importance of the inscriptions, number of publications and exhibitions, integrity of a dispersed group. It will be reviewed with specialists.</p>
+    <p><strong>Images.</strong> The images belong to the museums (most are all rights reserved); thumbnails are displayed directly from the museum's website, without copying, with their credit.</p>
+    <p><strong>Data.</strong> Download the inventory (<a href="../data/fiches.csv">CSV spreadsheet</a> or <a href="../fiches.json">JSON</a>) and the <a href="../data/louvre_steles_carthage.csv">list of the 1,383 Carthage stelae in the Louvre</a>. The files are in French.</p>
+    <p><strong>Evidence level.</strong> A: origin and mode of export attested by the museum's record. B: origin attested, export deduced. C: probable origin.</p>
+  </footer>
+</main>
+
+<script>
+const TIERS={3:["Major value","rare, monumental or reference pieces"],2:["Significant value","inscribed, published or exhibited pieces"],1:["Common value","examples from a series"]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let DATA=[],HIST={},PRESSE={},WIKI=[];
+// Liens Wikipédia : sujets vérifiés un par un, reconnus dans l'origine, les acteurs, le musée et le titre
+function wiki(r){const s=[r.titre,r.site_origine,r.acteurs,r.institution,r.historique].join(" ");
+  const w=WIKI.filter(x=>x.re.test(s)).slice(0,6);
+  return w.length?`<p class="wiki">Wikipedia: ${w.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener" lang="${esc(x.langue)}">${esc(x.terme)}</a>${x.langue!=="en"?` <small>(${esc(x.langue)})</small>`:""}`).join(" · ")}</p>`:""}
+function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
+function card(r){
+  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"not stated";
+  const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">See the image</a>`:"";
+  const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image: '+r.institution))}</figcaption></figure>`:"";
+  return `<article class="card${r.url_image?' has-img':''}" id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
+    <div class="top"><h3 lang="fr">${esc(r.titre)}</h3><span class="id">${esc(r.id)} <span class="chip">evidence ${esc(r.fiabilite)}</span></span></div>
+    <div class="meta" lang="fr">${esc([r.type,r.epoque,r.datation].filter(Boolean).join(" · "))}${r.description?" — "+esc(r.description):""}</div>
+    <p class="why" lang="fr">${esc(r.valeur_historique)}</p>
+    <dl class="route">
+      <dt>Origin</dt><dd lang="fr">${esc(r.site_origine)}</dd>
+      <dt>Today</dt><dd lang="fr">${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
+      <dt>Left Tunisia</dt><dd lang="fr">${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
+      ${r.acteurs?`<dt>Actors</dt><dd lang="fr">${esc(r.acteurs)}</dd>`:""}
+      ${r.historique?`<dt>History</dt><dd lang="fr">${esc(r.historique)}</dd>`:""}
+      ${r.note?`<dt>Note</dt><dd lang="fr">${esc(r.note)}</dd>`:""}
+      ${r.bibliographie?`<dt>Publications</dt><dd lang="fr">${esc(r.bibliographie)}</dd>`:""}
+    </dl>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">Museum record</a>${img}<a href="contribuer.html?type=${r.url_image?"renseignement":"photo"}&amp;fiche=${esc(r.id)}#formulaire">${r.url_image?"Add to this record":"Suggest a photo"}</a>${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">Story: ${esc(h.titre_en||h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">In the press: ${esc(a.media)}, ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
+    ${wiki(r)}
+  </div></article>`;
+}
+const QS=new URLSearchParams(location.search),MUSEE=(QS.get("musee")||"").slice(0,80),MUSEE_NOM=QS.get("nom")||MUSEE;
+function render(){
+  const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};const M=MUSEE&&MUSEE.toLowerCase();
+  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t)&&(!M||(r.institution||"").toLowerCase().includes(M)));
+  $("musee").innerHTML=MUSEE?`Objects held: <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href="inventaire.html">show all</a>`:"";$("musee").hidden=!MUSEE;
+  const insts=new Set(DATA.map(r=>r.institution));
+  const pays=new Set(DATA.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
+  $("stats").innerHTML=`<div><b>${DATA.length}</b><span>objects described</span></div><div><b>${insts.size}</b><span>institutions</span></div><div><b>${pays.size}</b><span>countries</span></div>`+[3,2].map(v=>`<div><b>${DATA.filter(r=>r.valeur_patrimoniale===v).length}</b><span>pieces of ${TIERS[v][0].toLowerCase()}</span></div>`).join("");
+  if(!rows.length){$("list").innerHTML='<p class="empty">No record matches these filters.</p>';return}
+  $("list").innerHTML=[3,2,1].map(v=>{const g=rows.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";
+    return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${g.length} record${g.length>1?"s":""} · ${TIERS[v][1]}</small></header>${g.map(card).join("")}</section>`}).join("");
+}
+
+function cibler(){const id=location.hash.slice(1);if(!/^TN-/.test(id))return;const el=document.getElementById(id);if(!el){$("fv").value=$("fi").value=$("fp").value=$("ft").value="";render()}const e2=document.getElementById(id);if(e2){document.querySelectorAll(".cible").forEach(x=>x.classList.remove("cible"));e2.classList.add("cible");e2.scrollIntoView({block:"start"})}}
+addEventListener("hashchange",cibler);
+const idx=(list,key,m)=>list.forEach(x=>(x[key]||[]).forEach(f=>(m[f]=m[f]||[]).push(x)));
+Promise.all([fetch("../fiches.json",{cache:"no-cache"}).then(r=>r.json()),fetch("../histoires.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("../presse.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("../wikipedia.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[])]).then(([d,h,p,w])=>{WIKI=w.map(x=>({...x,re:new RegExp(x.motif,"i")}));idx(h,"fiches",HIST);idx(p,"fiches",PRESSE);
+  // les articles liés à une histoire renvoient aussi vers ses objets
+  p.forEach(a=>(a.histoires||[]).forEach(hid=>{const st=h.find(x=>x.id===hid);(st?st.fiches:[]).forEach(f=>{(PRESSE[f]=PRESSE[f]||[]);if(!PRESSE[f].includes(a))PRESSE[f].push(a)})}));
+  DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
+  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));render();cibler()})
+ .catch(()=>{$("list").innerHTML='<p class="empty">The records could not be loaded. Please reload the page.</p>'});
+</script>
+</body></html>

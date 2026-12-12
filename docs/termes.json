@@ -65,9 +65,9 @@
  {
   "id": "restitution",
   "fr": "Restitution",
-  "ar": "",
-  "statut": "à traduire",
-  "note": "terme juridique tunisien usuel : استرجاع ou إرجاع ?"
+  "ar": "استرجاع",
+  "statut": "à relire",
+  "note": "proposé : « استرجاع » dans le texte courant, « ردّ » dans les résumés juridiques (conventions, loi française) ; « إرجاع » ?"
  },
  {
   "id": "etabli",
@@ -194,5 +194,82 @@
   "ar": "إخراج غير موثّق",
   "statut": "à relire",
   "note": "étiquette de récit"
+ },
+ {
+  "id": "code-patrimoine",
+  "fr": "Code du patrimoine (loi 94-35)",
+  "ar": "مجلة حماية التراث الأثري والتاريخي والفنون التقليدية",
+  "statut": "à relire",
+  "note": "intitulé officiel arabe à vérifier au JORT 1994 n° 17"
+ },
+ {
+  "id": "jort",
+  "fr": "Journal officiel (JORT)",
+  "ar": "الرائد الرسمي",
+  "statut": "à relire",
+  "note": "« الرائد الرسمي للجمهورية التونسية »"
+ },
+ {
+  "id": "decret-loi",
+  "fr": "Décret-loi",
+  "ar": "المرسوم",
+  "statut": "à relire",
+  "note": "numérotation proposée : « المرسوم عدد 43 لسنة 2011 »"
+ },
+ {
+  "id": "decret-beylical",
+  "fr": "Décrets beylicaux",
+  "ar": "الأوامر العليّة",
+  "statut": "à relire",
+  "note": "usage des historiens tunisiens ?"
+ },
+ {
+  "id": "amvppc",
+  "fr": "Agence de mise en valeur du patrimoine",
+  "ar": "وكالة إحياء التراث",
+  "statut": "à relire",
+  "note": "nom officiel complet à vérifier (loi 88-11)"
+ },
+ {
+  "id": "domaine-public",
+  "fr": "Domaine public de l'État",
+  "ar": "الملك العمومي للدولة",
+  "statut": "à relire",
+  "note": ""
+ },
+ {
+  "id": "partage-fouilles",
+  "fr": "Partage de fouilles",
+  "ar": "قسمة الحفريات",
+  "statut": "à relire",
+  "note": "terme de la loi française de 2026"
+ },
+ {
+  "id": "niveau-preuve",
+  "fr": "Niveau de preuve",
+  "ar": "مستوى الإثبات",
+  "statut": "à relire",
+  "note": ""
+ },
+ {
+  "id": "valeur-patrimoniale",
+  "fr": "Valeur patrimoniale (majeure, importante, courante)",
+  "ar": "قيمة كبرى",
+  "statut": "à relire",
+  "note": "« مهمّة », « عادية »"
+ },
+ {
+  "id": "mois",
+  "fr": "Noms des mois",
+  "ar": "جانفي",
+  "statut": "à relire",
+  "note": "usage tunisien (جانفي، فيفري، أفريل، ماي، جوان، جويلية، أوت) plutôt que les noms du Machrek"
+ },
+ {
+  "id": "drassm",
+  "fr": "DRASSM (archéologie sous-marine)",
+  "ar": "إدارة الأبحاث الأثرية تحت الماء",
+  "statut": "à relire",
+  "note": "traduction descriptive"
  }
 ]

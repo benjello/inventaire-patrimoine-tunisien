@@ -33,7 +33,7 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 
 ## Mettre à jour
 
-1. Une proposition est acceptée : corriger le texte arabe dans sa source (`scripts/accueil_ar.py`, `data/histoires_ar.json` ou `scripts/contribuer_ar.py`), relancer le script de la page, puis passer le terme à « relu » dans `traduction/termes.json` avec le numéro du ticket.
+1. Une proposition est acceptée : corriger le texte arabe dans sa source (`traduction/chaines/<page>.ar.json`, ou `data/histoires_ar.json` pour les récits), relancer `scripts/traduire.py` (ou `scripts/histoires.py`), puis passer le terme à « relu » dans `traduction/termes.json` avec le numéro du ticket.
 2. Une page arabe change : relancer `python3 -I scripts/termes.py`, qui signale les traductions qui n'apparaissent plus.
 3. Un nouveau terme : l'ajouter à `traduction/termes.json` (statut « à traduire » s'il n'a pas encore de traduction).
 
@@ -43,6 +43,6 @@ Les visiteurs proposent une traduction depuis la page Participer (section « Aid
 |---|---|---|---|
 %s
 
-Restent en français, volontairement : les sources citées, les titres des fiches et des articles, les missions, et les pages Inventaire, Le droit, On en parle, Nos sources.
+Restent en français, volontairement : les sources citées, le contenu des fiches (titres, descriptions, historique), les titres et résumés des articles de presse, et les missions. Toutes les pages du site existent en arabe. Les résumés juridiques (page Le droit) sont une traduction non officielle : la relecture d'un juriste arabophone est prioritaire.
 ''' % (n['à traduire'], n['à relire'], n['relu'], '\n'.join(lignes)))
 print('docs/termes.json et traduction/relecture_ar.md écrits : %d termes (%d à traduire, %d à relire, %d relus)' % (len(T), n['à traduire'], n['à relire'], n['relu']))
