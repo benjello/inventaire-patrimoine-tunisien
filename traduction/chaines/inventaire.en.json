@@ -234,10 +234,6 @@
    "en": "<dt>Publications</dt>"
   },
   {
-   "fr": "rel=\"noopener\">Notice du musée</a>${img}",
-   "en": "rel=\"noopener\">Museum record</a>${img}"
-  },
-  {
    "fr": "${r.url_image?\"Compléter cette fiche\":\"Proposer une photo\"}",
    "en": "${r.url_image?\"Add to this record\":\"Suggest a photo\"}"
   },
@@ -266,16 +262,72 @@
    "en": "<span>pieces of ${TIERS[v][0].toLowerCase()}</span>"
   },
   {
-   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à ces filtres.</p>'",
-   "en": "'<p class=\"empty\">No record matches these filters.</p>'"
-  },
-  {
-   "fr": "<small>${g.length} fiche${g.length>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
-   "en": "<small>${g.length} record${g.length>1?\"s\":\"\"} · ${TIERS[v][1]}</small>"
-  },
-  {
    "fr": "'<p class=\"empty\">Les fiches n\\'ont pas pu être chargées. Rechargez la page.</p>'",
    "en": "'<p class=\"empty\">The records could not be loaded. Please reload the page.</p>'"
+  },
+  {
+   "fr": "<label for=\"fq\" class=\"q\">Rechercher<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\"></label>",
+   "en": "<label for=\"fq\" class=\"q\">Search (in French)<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\"></label>"
+  },
+  {
+   "fr": "aria-label=\"Affichage\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">Fiches</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">Liste</button>",
+   "en": "aria-label=\"Display\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">Records</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">List</button>"
+  },
+  {
+   "fr": "rel=\"noopener\">Notice du musée</a><a class=\"lien\"",
+   "en": "rel=\"noopener\">Museum record</a><a class=\"lien\""
+  },
+  {
+   "fr": "data-lien=\"${esc(r.id)}\">Lien vers cette fiche</a>",
+   "en": "data-lien=\"${esc(r.id)}\">Link to this record</a>"
+  },
+  {
+   "fr": "a.textContent=\"Lien copié\"",
+   "en": "a.textContent=\"Link copied\""
+  },
+  {
+   "fr": "a.textContent=\"Lien vers cette fiche\"",
+   "en": "a.textContent=\"Link to this record\""
+  },
+  {
+   "fr": "<b>${esc(r.titre)}</b><span class=\"r-ori\">${esc(r.site_origine)}</span><span class=\"r-ins\">${esc(r.institution)}</span><span class=\"chip\">preuve ${esc(r.fiabilite)}</span>",
+   "en": "<b lang=\"fr\">${esc(r.titre)}</b><span class=\"r-ori\" lang=\"fr\">${esc(r.site_origine)}</span><span class=\"r-ins\">${esc(r.institution)}</span><span class=\"chip\">evidence ${esc(r.fiabilite)}</span>"
+  },
+  {
+   "fr": "`Fiche ${esc(r.id)} · <button type=\"button\" id=\"tout\">voir tout l'inventaire</button>`",
+   "en": "`Record ${esc(r.id)} · <button type=\"button\" id=\"tout\">see the whole inventory</button>`"
+  },
+  {
+   "fr": "rows.length===DATA.length?`${DATA.length} fiches`:`${rows.length} fiche${rows.length>1?\"s\":\"\"} sur ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">effacer la recherche et les filtres</button>':\"\")",
+   "en": "rows.length===DATA.length?`${DATA.length} records`:`${rows.length} record${rows.length>1?\"s\":\"\"} out of ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">clear the search and filters</button>':\"\")"
+  },
+  {
+   "fr": "`Afficher ${Math.min(PAS,rows.length-LIMITE)} fiche${Math.min(PAS,rows.length-LIMITE)>1?\"s\":\"\"} de plus (${rows.length-LIMITE} restante${rows.length-LIMITE>1?\"s\":\"\"})`",
+   "en": "`Show ${Math.min(PAS,rows.length-LIMITE)} more record${Math.min(PAS,rows.length-LIMITE)>1?\"s\":\"\"} (${rows.length-LIMITE} remaining)`"
+  },
+  {
+   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à cette recherche.</p>'",
+   "en": "'<p class=\"empty\">No record matches this search.</p>'"
+  },
+  {
+   "fr": "<span>Fiche</span><span>Objet</span><span>Origine</span><span>Aujourd'hui</span><span>Preuve</span>",
+   "en": "<span>Record</span><span>Object</span><span>Origin</span><span>Today</span><span>Evidence</span>"
+  },
+  {
+   "fr": "<small>${n} fiche${n>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
+   "en": "<small>${n} record${n>1?\"s\":\"\"} · ${TIERS[v][1]}</small>"
+  },
+  {
+   "fr": "opts($(\"fp\"),d.map(r=>r.periode_sortie));",
+   "en": "opts($(\"fp\"),d.map(r=>r.periode_sortie));[...$(\"fp\").options].forEach(o=>{if(PER[o.value])o.textContent=PER[o.value]});"
+  },
+  {
+   "fr": "\" (\"+esc(r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\", au plus tard\":\"\")+\")\"",
+   "en": "\" (\"+esc(PER[r.periode_sortie]||r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\", at the latest\":\"\")+\")\""
+  },
+  {
+   "fr": "const $=id=>document.getElementById(id);",
+   "en": "const $=id=>document.getElementById(id);\nconst PER={\"Antiquité\":\"Antiquity\",\"Avant 1881\":\"Before 1881\",\"Protectorat\":\"Protectorate\",\"Avant 1956 (sans précision)\":\"Before 1956 (unspecified)\",\"Après 1956\":\"After 1956\",\"Inconnue\":\"Unknown\"};"
   }
  ]
 }

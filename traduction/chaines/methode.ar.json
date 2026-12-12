@@ -66,7 +66,7 @@
    "ar": "<li><strong>الفرز.</strong> تُستبعد القطع التي لا تذكر بطاقتها أصلًا تونسيًا (في إحدى سلاسل البحث، كانت 5 بطاقات من 19 تخصّ إيران أو تركيا أو الشرق الأدنى فحُذفت). ويُحتفظ بالأصل الذي يضع عليه المتحف علامة «؟» مع مستوى إثبات B أو C.</li>"
   },
   {
-   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>",
+   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. Le mode et la période de sortie suivent deux listes fermées (ci-dessous).</li>",
    "ar": "<li><strong>التوحيد.</strong> تُنقل الخانات إلى الشبكة المشتركة (29 خانة): التعريف، الأصل، المكان الحالي، الخروج من تونس، القيمة، الصورة، المصادر، المتابعة. وتُستنتج فترة الخروج من تاريخ الاقتناء أو من بعثة التنقيب.</li>"
   },
   {
@@ -80,6 +80,162 @@
   {
    "fr": "<li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href=\"data/fiches.csv\">télécharger</a>.</li>",
    "ar": "<li><strong>النشر.</strong> تُجمع البطاقات في ملفّ واحد يغذّي الموقع ويمكن لأيّ كان <a href=\"data/fiches.csv\">تنزيله</a>.</li>"
+  },
+  {
+   "fr": "<td>Fouille ou découverte</td>",
+   "ar": "<td>تنقيب أو اكتشاف <small lang=\"fr\" dir=\"ltr\">(Fouille ou découverte)</small></td>"
+  },
+  {
+   "fr": "<td>Partage de fouille</td>",
+   "ar": "<td>قسمة الحفريات <small lang=\"fr\" dir=\"ltr\">(Partage de fouille)</small></td>"
+  },
+  {
+   "fr": "<td>Enlèvement</td>",
+   "ar": "<td>انتزاع <small lang=\"fr\" dir=\"ltr\">(Enlèvement)</small></td>"
+  },
+  {
+   "fr": "<td>Présent diplomatique</td>",
+   "ar": "<td>هديّة دبلوماسية <small lang=\"fr\" dir=\"ltr\">(Présent diplomatique)</small></td>"
+  },
+  {
+   "fr": "<td>Acquisition en mission</td>",
+   "ar": "<td>اقتناء خلال بعثة <small lang=\"fr\" dir=\"ltr\">(Acquisition en mission)</small></td>"
+  },
+  {
+   "fr": "<td>Achat</td>",
+   "ar": "<td>شراء <small lang=\"fr\" dir=\"ltr\">(Achat)</small></td>"
+  },
+  {
+   "fr": "<td>Don</td>",
+   "ar": "<td>هبة <small lang=\"fr\" dir=\"ltr\">(Don)</small></td>"
+  },
+  {
+   "fr": "<td>Legs</td>",
+   "ar": "<td>وصيّة <small lang=\"fr\" dir=\"ltr\">(Legs)</small></td>"
+  },
+  {
+   "fr": "<td>Transfert</td>",
+   "ar": "<td>نقل <small lang=\"fr\" dir=\"ltr\">(Transfert)</small></td>"
+  },
+  {
+   "fr": "<td>Ancien fonds</td>",
+   "ar": "<td>رصيد قديم <small lang=\"fr\" dir=\"ltr\">(Ancien fonds)</small></td>"
+  },
+  {
+   "fr": "<td>Inconnu</td>",
+   "ar": "<td>غير معروف <small lang=\"fr\" dir=\"ltr\">(Inconnu)</small></td>"
+  },
+  {
+   "fr": "<td>Antiquité</td>",
+   "ar": "<td>العصور القديمة <small lang=\"fr\" dir=\"ltr\">(Antiquité)</small></td>"
+  },
+  {
+   "fr": "<td>Avant 1881</td>",
+   "ar": "<td>قبل 1881 <small lang=\"fr\" dir=\"ltr\">(Avant 1881)</small></td>"
+  },
+  {
+   "fr": "<td>Protectorat</td>",
+   "ar": "<td>الحماية <small lang=\"fr\" dir=\"ltr\">(Protectorat)</small></td>"
+  },
+  {
+   "fr": "<td>Avant 1956 (sans précision)</td>",
+   "ar": "<td>قبل 1956 (دون تحديد) <small lang=\"fr\" dir=\"ltr\">(Avant 1956 (sans précision))</small></td>"
+  },
+  {
+   "fr": "<td>Après 1956</td>",
+   "ar": "<td>بعد 1956 <small lang=\"fr\" dir=\"ltr\">(Après 1956)</small></td>"
+  },
+  {
+   "fr": "<td>Inconnue</td>",
+   "ar": "<td>غير معروفة <small lang=\"fr\" dir=\"ltr\">(Inconnue)</small></td>"
+  },
+  {
+   "fr": "<h3 id=\"sortie\">Mode et période de sortie</h3>",
+   "ar": "<h3 id=\"sortie\">طريقة الخروج وفترته</h3>"
+  },
+  {
+   "fr": "<p>Le mode et la période de sortie prennent chacun une valeur d'une liste fermée, pour que les fiches se comparent et se filtrent. Le texte de la source est gardé à côté, en détail. Une valeur n'est donnée que si la source la justifie : une hypothèse (« probable », « peut-être », « à confirmer ») laisse le mode inconnu, et le détail la conserve. Quand la source décrit une chaîne (trouvé, puis vendu, puis légué), le mode retenu est le premier maillon documenté.</p>",
+   "ar": "<p>تأخذ طريقة الخروج وفترته كلّ منهما قيمة من قائمة مغلقة، حتّى يمكن مقارنة البطاقات وتصفيتها. ويُحتفظ بنصّ المصدر إلى جانبها، في التفاصيل. لا تُعطى قيمة إلّا إذا كان المصدر يسوّغها: الفرضية («مرجّح»، «ربّما»، «يحتاج إلى تأكيد») تترك الطريقة غير معروفة، وتحفظها التفاصيل. وحين يصف المصدر سلسلة (عُثر عليها، ثمّ بيعت، ثمّ أوصي بها)، تُعتمد أوّل حلقة موثّقة. تظهر القيم بالفرنسية في البطاقات وفي التصفية؛ وأسماؤها الفرنسية مذكورة بين قوسين.</p>"
+  },
+  {
+   "fr": "<th>Mode de sortie</th>\n<th>Signification</th>",
+   "ar": "<th>طريقة الخروج</th>\n<th>المعنى</th>"
+  },
+  {
+   "fr": "<th>Période de sortie</th>\n<th>Signification</th>",
+   "ar": "<th>فترة الخروج</th>\n<th>المعنى</th>"
+  },
+  {
+   "fr": "<td>Objet trouvé lors de fouilles ou d'une découverte, puis emporté par le fouilleur ou pour son institution</td>",
+   "ar": "<td>قطعة عُثر عليها خلال حفريات أو اكتشاف، ثمّ أخذها المنقّب أو أُخذت لفائدة مؤسسته</td>"
+  },
+  {
+   "fr": "<td>Part des trouvailles attribuée officiellement à l'institution étrangère</td>",
+   "ar": "<td>نصيب من اللُّقى يُسند رسميًّا إلى المؤسسة الأجنبية</td>"
+  },
+  {
+   "fr": "<td>Prélèvement sur un monument en place</td>",
+   "ar": "<td>اقتطاع من معلم قائم في مكانه</td>"
+  },
+  {
+   "fr": "<td>Don du souverain ou du gouvernement tunisien à un État ou à un souverain étranger</td>",
+   "ar": "<td>هبة من العاهل أو الحكومة التونسية إلى دولة أو عاهل أجنبي</td>"
+  },
+  {
+   "fr": "<td>Acquisition faite au cours d'une mission scientifique, sans autre précision (terme du Louvre)</td>",
+   "ar": "<td>اقتناء تمّ خلال بعثة علمية، دون تفاصيل أخرى (مصطلح اللوفر)</td>"
+  },
+  {
+   "fr": "<td>Achat par le musée ou par un intermédiaire nommé</td>",
+   "ar": "<td>شراء من قبل المتحف أو وسيط مسمّى</td>"
+  },
+  {
+   "fr": "<td>Don au musée ou à un intermédiaire nommé</td>",
+   "ar": "<td>هبة إلى المتحف أو إلى وسيط مسمّى</td>"
+  },
+  {
+   "fr": "<td>Legs au musée</td>",
+   "ar": "<td>وصيّة لفائدة المتحف</td>"
+  },
+  {
+   "fr": "<td>Déplacement vers une autre institution ou un autre territoire, sans vente ni don documentés</td>",
+   "ar": "<td>نقل إلى مؤسسة أخرى أو إقليم آخر، دون بيع أو هبة موثّقين</td>"
+  },
+  {
+   "fr": "<td>Présent dans les collections sans date ni mode d'entrée, ainsi qualifié par le musée</td>",
+   "ar": "<td>موجود في المجموعات دون تاريخ أو طريقة دخول، كما يصفه المتحف</td>"
+  },
+  {
+   "fr": "<td>La source ne dit rien, ou seulement une hypothèse</td>",
+   "ar": "<td>لا يذكر المصدر شيئًا، أو يذكر فرضية فقط</td>"
+  },
+  {
+   "fr": "<p>La période se lit sur la date de sortie quand la source la donne (fouille, partage, enlèvement, présent diplomatique, vente à Tunis). Le plus souvent, la source ne donne que la date d'entrée dans une collection hors de Tunisie : l'objet est alors sorti au plus tard à cette date. Une entrée en 1885 ne prouve donc pas une sortie sous le Protectorat : elle est classée « Avant 1956 (sans précision) », et le site précise « au plus tard ». Une entrée après 1956 ne situe pas la sortie : la période reste inconnue.</p>",
+   "ar": "<p>تُقرأ الفترة من تاريخ الخروج حين يذكره المصدر (تنقيب، قسمة، انتزاع، هديّة دبلوماسية، بيع في تونس). وفي أغلب الأحيان، لا يذكر المصدر إلّا تاريخ الدخول إلى مجموعة خارج تونس: فتكون القطعة قد خرجت في ذلك التاريخ على أقصى تقدير. لذا فإنّ دخولًا سنة 1885 لا يُثبت خروجًا في عهد الحماية: يُصنَّف «قبل 1956 (دون تحديد)»، ويوضّح الموقع «على أقصى تقدير». ودخول بعد 1956 لا يحدّد تاريخ الخروج: فتبقى الفترة غير معروفة.</p>"
+  },
+  {
+   "fr": "<td>Sorti de Tunisie dans l'Antiquité</td>",
+   "ar": "<td>خرج من تونس في العصور القديمة</td>"
+  },
+  {
+   "fr": "<td>Sorti avant le traité du Bardo</td>",
+   "ar": "<td>خرج قبل معاهدة باردو</td>"
+  },
+  {
+   "fr": "<td>Sorti entre 1881 et 1956</td>",
+   "ar": "<td>خرج بين 1881 و1956</td>"
+  },
+  {
+   "fr": "<td>Sorti au plus tard pendant le Protectorat, sans qu'on sache si c'est avant ou après 1881</td>",
+   "ar": "<td>خرج على أقصى تقدير في عهد الحماية، دون معرفة إن كان ذلك قبل 1881 أو بعدها</td>"
+  },
+  {
+   "fr": "<td>Sorti après l'indépendance</td>",
+   "ar": "<td>خرج بعد الاستقلال</td>"
+  },
+  {
+   "fr": "<td>Aucune date ne permet de situer la sortie</td>",
+   "ar": "<td>لا يوجد تاريخ يسمح بتحديد زمن الخروج</td>"
   },
   {
    "fr": "<h2>4. Niveau de preuve</h2>",

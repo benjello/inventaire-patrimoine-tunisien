@@ -66,8 +66,8 @@
    "en": "<li><strong>Sorting.</strong> Objects whose Tunisian origin is not stated in the record are set aside (in one of the search series, 5 records out of 19 concerned Iran, Turkey or the Near East and were removed). An origin marked “?” by the museum is kept with evidence level B or C.</li>"
   },
   {
-   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. La période de sortie est déduite de la date d'acquisition ou de la mission de fouille.</li>",
-   "en": "<li><strong>Standardisation.</strong> The fields are entered in the common grid (29 fields): identification, origin, current location, export from Tunisia, value, image, sources, follow-up. The period of export is deduced from the date of acquisition or from the excavation mission.</li>"
+   "fr": "<li><strong>Normalisation.</strong> Les champs sont reportés dans la grille commune (29 champs) : identification, origine, localisation actuelle, sortie de Tunisie, valeur, image, sources, suivi. Le mode et la période de sortie suivent deux listes fermées (ci-dessous).</li>",
+   "en": "<li><strong>Standardisation.</strong> The fields are entered in the common grid (29 fields): identification, origin, current location, export from Tunisia, value, image, sources, follow-up. The mode and period of export each follow a closed list (below).</li>"
   },
   {
    "fr": "<li><strong>Classement.</strong> Chaque fiche reçoit une valeur patrimoniale (majeure, importante, courante) et un niveau de preuve (A à D), définis ci-dessous.</li>",
@@ -80,6 +80,162 @@
   {
    "fr": "<li><strong>Publication.</strong> Les fiches sont réunies dans un fichier unique qui alimente le site et que chacun peut <a href=\"data/fiches.csv\">télécharger</a>.</li>",
    "en": "<li><strong>Publication.</strong> The records are gathered in a single file that feeds the site and that anyone can <a href=\"data/fiches.csv\">download</a>.</li>"
+  },
+  {
+   "fr": "<td>Fouille ou découverte</td>",
+   "en": "<td>Excavation or discovery <small lang=\"fr\">(Fouille ou découverte)</small></td>"
+  },
+  {
+   "fr": "<td>Partage de fouille</td>",
+   "en": "<td>Division of finds <small lang=\"fr\">(Partage de fouille)</small></td>"
+  },
+  {
+   "fr": "<td>Enlèvement</td>",
+   "en": "<td>Removal <small lang=\"fr\">(Enlèvement)</small></td>"
+  },
+  {
+   "fr": "<td>Présent diplomatique</td>",
+   "en": "<td>Diplomatic gift <small lang=\"fr\">(Présent diplomatique)</small></td>"
+  },
+  {
+   "fr": "<td>Acquisition en mission</td>",
+   "en": "<td>Acquired on a mission <small lang=\"fr\">(Acquisition en mission)</small></td>"
+  },
+  {
+   "fr": "<td>Achat</td>",
+   "en": "<td>Purchase <small lang=\"fr\">(Achat)</small></td>"
+  },
+  {
+   "fr": "<td>Don</td>",
+   "en": "<td>Gift <small lang=\"fr\">(Don)</small></td>"
+  },
+  {
+   "fr": "<td>Legs</td>",
+   "en": "<td>Bequest <small lang=\"fr\">(Legs)</small></td>"
+  },
+  {
+   "fr": "<td>Transfert</td>",
+   "en": "<td>Transfer <small lang=\"fr\">(Transfert)</small></td>"
+  },
+  {
+   "fr": "<td>Ancien fonds</td>",
+   "en": "<td>Old holdings <small lang=\"fr\">(Ancien fonds)</small></td>"
+  },
+  {
+   "fr": "<td>Inconnu</td>",
+   "en": "<td>Unknown <small lang=\"fr\">(Inconnu)</small></td>"
+  },
+  {
+   "fr": "<td>Antiquité</td>",
+   "en": "<td>Antiquity <small lang=\"fr\">(Antiquité)</small></td>"
+  },
+  {
+   "fr": "<td>Avant 1881</td>",
+   "en": "<td>Before 1881 <small lang=\"fr\">(Avant 1881)</small></td>"
+  },
+  {
+   "fr": "<td>Protectorat</td>",
+   "en": "<td>Protectorate <small lang=\"fr\">(Protectorat)</small></td>"
+  },
+  {
+   "fr": "<td>Avant 1956 (sans précision)</td>",
+   "en": "<td>Before 1956 (unspecified) <small lang=\"fr\">(Avant 1956 (sans précision))</small></td>"
+  },
+  {
+   "fr": "<td>Après 1956</td>",
+   "en": "<td>After 1956 <small lang=\"fr\">(Après 1956)</small></td>"
+  },
+  {
+   "fr": "<td>Inconnue</td>",
+   "en": "<td>Unknown <small lang=\"fr\">(Inconnue)</small></td>"
+  },
+  {
+   "fr": "<h3 id=\"sortie\">Mode et période de sortie</h3>",
+   "en": "<h3 id=\"sortie\">Mode and period of export</h3>"
+  },
+  {
+   "fr": "<p>Le mode et la période de sortie prennent chacun une valeur d'une liste fermée, pour que les fiches se comparent et se filtrent. Le texte de la source est gardé à côté, en détail. Une valeur n'est donnée que si la source la justifie : une hypothèse (« probable », « peut-être », « à confirmer ») laisse le mode inconnu, et le détail la conserve. Quand la source décrit une chaîne (trouvé, puis vendu, puis légué), le mode retenu est le premier maillon documenté.</p>",
+   "en": "<p>The mode and the period of export each take a value from a closed list, so that records can be compared and filtered. The source's own wording is kept alongside, as a detail. A value is only given if the source supports it: a hypothesis (“probable”, “perhaps”, “to be confirmed”) leaves the mode unknown, and the detail keeps it. When the source describes a chain (found, then sold, then bequeathed), the mode used is the first documented link. The values appear in French in the records and filters; their French names are given in brackets.</p>"
+  },
+  {
+   "fr": "<th>Mode de sortie</th>\n<th>Signification</th>",
+   "en": "<th>Mode of export</th>\n<th>Meaning</th>"
+  },
+  {
+   "fr": "<th>Période de sortie</th>\n<th>Signification</th>",
+   "en": "<th>Period of export</th>\n<th>Meaning</th>"
+  },
+  {
+   "fr": "<td>Objet trouvé lors de fouilles ou d'une découverte, puis emporté par le fouilleur ou pour son institution</td>",
+   "en": "<td>Object found during excavations or a discovery, then taken away by the excavator or for their institution</td>"
+  },
+  {
+   "fr": "<td>Part des trouvailles attribuée officiellement à l'institution étrangère</td>",
+   "en": "<td>Share of the finds officially allotted to the foreign institution</td>"
+  },
+  {
+   "fr": "<td>Prélèvement sur un monument en place</td>",
+   "en": "<td>Taken from a monument still standing</td>"
+  },
+  {
+   "fr": "<td>Don du souverain ou du gouvernement tunisien à un État ou à un souverain étranger</td>",
+   "en": "<td>Gift from the Tunisian sovereign or government to a foreign State or sovereign</td>"
+  },
+  {
+   "fr": "<td>Acquisition faite au cours d'une mission scientifique, sans autre précision (terme du Louvre)</td>",
+   "en": "<td>Acquired during a scientific mission, with no further detail (the Louvre's term)</td>"
+  },
+  {
+   "fr": "<td>Achat par le musée ou par un intermédiaire nommé</td>",
+   "en": "<td>Purchase by the museum or by a named intermediary</td>"
+  },
+  {
+   "fr": "<td>Don au musée ou à un intermédiaire nommé</td>",
+   "en": "<td>Gift to the museum or to a named intermediary</td>"
+  },
+  {
+   "fr": "<td>Legs au musée</td>",
+   "en": "<td>Bequest to the museum</td>"
+  },
+  {
+   "fr": "<td>Déplacement vers une autre institution ou un autre territoire, sans vente ni don documentés</td>",
+   "en": "<td>Moved to another institution or territory, with no documented sale or gift</td>"
+  },
+  {
+   "fr": "<td>Présent dans les collections sans date ni mode d'entrée, ainsi qualifié par le musée</td>",
+   "en": "<td>In the collections with no date or mode of entry, as described by the museum</td>"
+  },
+  {
+   "fr": "<td>La source ne dit rien, ou seulement une hypothèse</td>",
+   "en": "<td>The source says nothing, or only a hypothesis</td>"
+  },
+  {
+   "fr": "<p>La période se lit sur la date de sortie quand la source la donne (fouille, partage, enlèvement, présent diplomatique, vente à Tunis). Le plus souvent, la source ne donne que la date d'entrée dans une collection hors de Tunisie : l'objet est alors sorti au plus tard à cette date. Une entrée en 1885 ne prouve donc pas une sortie sous le Protectorat : elle est classée « Avant 1956 (sans précision) », et le site précise « au plus tard ». Une entrée après 1956 ne situe pas la sortie : la période reste inconnue.</p>",
+   "en": "<p>The period is read from the date of export when the source gives it (excavation, division, removal, diplomatic gift, sale in Tunis). Most often, the source only gives the date of entry into a collection outside Tunisia: the object therefore left at the latest on that date. An entry in 1885 thus does not prove an export under the Protectorate: it is classed as “Before 1956 (unspecified)”, and the site says “at the latest”. An entry after 1956 does not date the export: the period remains unknown.</p>"
+  },
+  {
+   "fr": "<td>Sorti de Tunisie dans l'Antiquité</td>",
+   "en": "<td>Left Tunisia in Antiquity</td>"
+  },
+  {
+   "fr": "<td>Sorti avant le traité du Bardo</td>",
+   "en": "<td>Left before the Treaty of Bardo</td>"
+  },
+  {
+   "fr": "<td>Sorti entre 1881 et 1956</td>",
+   "en": "<td>Left between 1881 and 1956</td>"
+  },
+  {
+   "fr": "<td>Sorti au plus tard pendant le Protectorat, sans qu'on sache si c'est avant ou après 1881</td>",
+   "en": "<td>Left during the Protectorate at the latest, without knowing whether before or after 1881</td>"
+  },
+  {
+   "fr": "<td>Sorti après l'indépendance</td>",
+   "en": "<td>Left after independence</td>"
+  },
+  {
+   "fr": "<td>Aucune date ne permet de situer la sortie</td>",
+   "en": "<td>No date allows the export to be dated</td>"
   },
   {
    "fr": "<h2>4. Niveau de preuve</h2>",

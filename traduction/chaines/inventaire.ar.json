@@ -242,10 +242,6 @@
    "ar": "<dt>المراجع</dt>"
   },
   {
-   "fr": "rel=\"noopener\">Notice du musée</a>${img}",
-   "ar": "rel=\"noopener\">بطاقة المتحف</a>${img}"
-  },
-  {
    "fr": "${r.url_image?\"Compléter cette fiche\":\"Proposer une photo\"}",
    "ar": "${r.url_image?\"أكمل هذه البطاقة\":\"اقترح صورة\"}"
   },
@@ -278,16 +274,72 @@
    "ar": "<span>قطعة ذات ${TIERS[v][0]}</span>"
   },
   {
-   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à ces filtres.</p>'",
-   "ar": "'<p class=\"empty\">لا توجد بطاقة تطابق هذه المعايير.</p>'"
-  },
-  {
-   "fr": "<small>${g.length} fiche${g.length>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
-   "ar": "<small>${g.length} بطاقة · ${TIERS[v][1]}</small>"
-  },
-  {
    "fr": "'<p class=\"empty\">Les fiches n\\'ont pas pu être chargées. Rechargez la page.</p>'",
    "ar": "'<p class=\"empty\">تعذّر تحميل البطاقات. أعد تحميل الصفحة.</p>'"
+  },
+  {
+   "fr": "<label for=\"fq\" class=\"q\">Rechercher<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\"></label>",
+   "ar": "<label for=\"fq\" class=\"q\">بحث (بالفرنسية)<input id=\"fq\" type=\"search\" placeholder=\"Dougga, Kairouan, Davis, AO 1234…\" autocomplete=\"off\" dir=\"ltr\"></label>"
+  },
+  {
+   "fr": "aria-label=\"Affichage\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">Fiches</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">Liste</button>",
+   "ar": "aria-label=\"طريقة العرض\"><button type=\"button\" data-vue=\"fiches\" aria-pressed=\"true\">بطاقات</button><button type=\"button\" data-vue=\"liste\" aria-pressed=\"false\">قائمة</button>"
+  },
+  {
+   "fr": "rel=\"noopener\">Notice du musée</a><a class=\"lien\"",
+   "ar": "rel=\"noopener\">بطاقة المتحف</a><a class=\"lien\""
+  },
+  {
+   "fr": "data-lien=\"${esc(r.id)}\">Lien vers cette fiche</a>",
+   "ar": "data-lien=\"${esc(r.id)}\">رابط هذه البطاقة</a>"
+  },
+  {
+   "fr": "a.textContent=\"Lien copié\"",
+   "ar": "a.textContent=\"نُسخ الرابط\""
+  },
+  {
+   "fr": "a.textContent=\"Lien vers cette fiche\"",
+   "ar": "a.textContent=\"رابط هذه البطاقة\""
+  },
+  {
+   "fr": "<b>${esc(r.titre)}</b><span class=\"r-ori\">${esc(r.site_origine)}</span><span class=\"r-ins\">${esc(r.institution)}</span><span class=\"chip\">preuve ${esc(r.fiabilite)}</span>",
+   "ar": "<b lang=\"fr\" dir=\"ltr\">${esc(r.titre)}</b><span class=\"r-ori\" lang=\"fr\" dir=\"ltr\">${esc(r.site_origine)}</span><span class=\"r-ins\" dir=\"ltr\">${esc(r.institution)}</span><span class=\"chip\">إثبات ${esc(r.fiabilite)}</span>"
+  },
+  {
+   "fr": "`Fiche ${esc(r.id)} · <button type=\"button\" id=\"tout\">voir tout l'inventaire</button>`",
+   "ar": "`البطاقة ${esc(r.id)} · <button type=\"button\" id=\"tout\">عرض الجرد كاملًا</button>`"
+  },
+  {
+   "fr": "rows.length===DATA.length?`${DATA.length} fiches`:`${rows.length} fiche${rows.length>1?\"s\":\"\"} sur ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">effacer la recherche et les filtres</button>':\"\")",
+   "ar": "rows.length===DATA.length?`${DATA.length} بطاقة`:`${rows.length} بطاقة من ${DATA.length}`+(actif?' · <button type=\"button\" id=\"raz\">مسح البحث والمعايير</button>':\"\")"
+  },
+  {
+   "fr": "`Afficher ${Math.min(PAS,rows.length-LIMITE)} fiche${Math.min(PAS,rows.length-LIMITE)>1?\"s\":\"\"} de plus (${rows.length-LIMITE} restante${rows.length-LIMITE>1?\"s\":\"\"})`",
+   "ar": "`عرض ${Math.min(PAS,rows.length-LIMITE)} بطاقة أخرى (${rows.length-LIMITE} متبقّية)`"
+  },
+  {
+   "fr": "'<p class=\"empty\">Aucune fiche ne correspond à cette recherche.</p>'",
+   "ar": "'<p class=\"empty\">لا توجد بطاقة تطابق هذا البحث.</p>'"
+  },
+  {
+   "fr": "<span>Fiche</span><span>Objet</span><span>Origine</span><span>Aujourd'hui</span><span>Preuve</span>",
+   "ar": "<span>البطاقة</span><span>القطعة</span><span>الأصل</span><span>اليوم</span><span>الإثبات</span>"
+  },
+  {
+   "fr": "<small>${n} fiche${n>1?\"s\":\"\"} · ${TIERS[v][1]}</small>",
+   "ar": "<small>${n} بطاقة · ${TIERS[v][1]}</small>"
+  },
+  {
+   "fr": "opts($(\"fp\"),d.map(r=>r.periode_sortie));",
+   "ar": "opts($(\"fp\"),d.map(r=>r.periode_sortie));[...$(\"fp\").options].forEach(o=>{if(PER[o.value])o.textContent=PER[o.value]});"
+  },
+  {
+   "fr": "\" (\"+esc(r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\", au plus tard\":\"\")+\")\"",
+   "ar": "\" (\"+esc(PER[r.periode_sortie]||r.periode_sortie)+(r.periode_sortie_base===\"entrée\"?\"، على أقصى تقدير\":\"\")+\")\""
+  },
+  {
+   "fr": "const $=id=>document.getElementById(id);",
+   "ar": "const $=id=>document.getElementById(id);\nconst PER={\"Antiquité\":\"العصور القديمة\",\"Avant 1881\":\"قبل 1881\",\"Protectorat\":\"الحماية\",\"Avant 1956 (sans précision)\":\"قبل 1956 (دون تحديد)\",\"Après 1956\":\"بعد 1956\",\"Inconnue\":\"غير معروفة\"};"
   }
  ]
 }

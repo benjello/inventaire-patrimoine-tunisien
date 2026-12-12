@@ -62,6 +62,29 @@ footer{color:var(--muted);font-size:13px;max-width:75ch;display:grid;gap:6px}
 @media (max-width:520px){.route{grid-template-columns:1fr}.route dt{margin-top:4px}}
 @media (prefers-reduced-motion:no-preference){.card{transition:border-color .15s}}
 .musee-sel{margin:0;padding:10px 14px;background:var(--tyr-soft);border-radius:8px;font-size:15px}.musee-sel[hidden]{display:none}
+.filters .q{flex:1 1 240px}
+input[type=search]{width:100%;font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);text-transform:none;letter-spacing:0;box-sizing:border-box}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--tyr);outline-offset:2px}
+.vue{display:flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.vue button{font:inherit;font-size:14px;padding:6px 12px;border:0;background:var(--surface);color:var(--ink);cursor:pointer}
+.vue button[aria-pressed="true"]{background:var(--tyr);color:#fff}
+.compte{margin:-12px 0 0;color:var(--muted);font-size:14px}.compte button{font:inherit;color:var(--tyr);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.plus-wrap{margin:0;text-align:center}.plus-wrap[hidden]{display:none}
+.plus{font:600 15px var(--body);padding:10px 22px;border-radius:999px;border:1px solid var(--tyr);background:transparent;color:var(--tyr);cursor:pointer}
+.rows{display:grid;border-top:1px solid var(--rule);grid-column:1/-1}
+.rows summary .r-ori{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rows details{border-bottom:1px solid var(--rule)}
+.rows summary{display:grid;grid-template-columns:86px minmax(0,2fr) minmax(0,1.3fr) minmax(0,1.3fr) 84px;gap:12px;align-items:baseline;padding:9px 4px;cursor:pointer;list-style:none;font-size:14px}
+.rows summary::-webkit-details-marker{display:none}
+.rows summary:hover{background:var(--surface)}
+.rows summary b{font-weight:600}.rows summary span{color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.rows details[open] summary{background:var(--tyr-soft)}
+.rows details>.card{margin:8px 0 14px}
+.rows details.cible summary{outline:3px solid var(--tyr);outline-offset:-3px}
+.rows .r-entete{display:grid;grid-template-columns:86px minmax(0,2fr) minmax(0,1.3fr) minmax(0,1.3fr) 84px;gap:12px;padding:0 4px 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+@media (max-width:700px){.rows summary{grid-template-columns:70px minmax(0,1fr) auto}.rows summary .r-ori,.rows summary .r-ins{grid-column:2/-1;font-size:13px}.rows .r-entete{display:none}.rows summary .chip{grid-row:1;grid-column:3}.rows summary b{grid-row:1;grid-column:2}}
+#compte{scroll-margin-top:84px}
+.lien{color:var(--muted)}.lien[data-ok]{color:var(--tyr)}
 </style>
 <link rel="stylesheet" href="../site.css">
 <style>
@@ -159,15 +182,19 @@ h1{line-height:1.35}h1 em{font-style:normal}
   <p class="st-src">المصدر: <a href="https://livres.louvre.fr/steles-puniques-carthage/" target="_blank" rel="noopener" lang="fr" dir="ltr">H. Le Meaux (dir.), <em>Les stèles puniques de Carthage au musée du Louvre</em>, 2024</a> · <a href="../data/louvre_steles_carthage.csv">تنزيل الأسطر الـ1383 (CSV، بالفرنسية)</a></p>
 </section>
 
-  <div class="filters">
+  <div class="filters" role="search">
+    <label for="fq" class="q">بحث (بالفرنسية)<input id="fq" type="search" placeholder="Dougga, Kairouan, Davis, AO 1234…" autocomplete="off" dir="ltr"></label>
     <label for="fv">القيمة<select id="fv"><option value="">الكلّ</option><option value="3">كبرى</option><option value="2">مهمّة</option><option value="1">عادية</option></select></label>
     <label for="fi">المؤسسة<select id="fi"><option value="">الكلّ</option></select></label>
     <label for="fp">الخروج من تونس<select id="fp"><option value="">كلّ الفترات</option></select></label>
     <label for="ft">النوع<select id="ft"><option value="">الكلّ</option></select></label>
+    <div class="vue" role="group" aria-label="طريقة العرض"><button type="button" data-vue="fiches" aria-pressed="true">بطاقات</button><button type="button" data-vue="liste" aria-pressed="false">قائمة</button></div>
   </div>
+  <p class="compte" id="compte" aria-live="polite"></p>
 
   <p id="musee" class="musee-sel" hidden></p>
   <div id="list" style="display:grid;gap:32px"><p class="empty">جارٍ تحميل البطاقات…</p></div>
+  <p class="plus-wrap" id="plus-wrap" hidden><button type="button" class="plus" id="plus"></button></p>
 
   <section class="sec" aria-labelledby="t-chiffres"><h2 id="t-chiffres">بالأرقام</h2><div class="chiffres" id="stats" aria-live="polite"></div></section>
 
@@ -182,6 +209,7 @@ h1{line-height:1.35}h1 em{font-style:normal}
 <script>
 const TIERS={3:["قيمة كبرى","قطع نادرة أو ضخمة أو مرجعية"],2:["قيمة مهمّة","قطع منقوشة أو منشورة أو معروضة"],1:["قيمة عادية","شواهد من سلسلة"]};
 const $=id=>document.getElementById(id);
+const PER={"Antiquité":"العصور القديمة","Avant 1881":"قبل 1881","Protectorat":"الحماية","Avant 1956 (sans précision)":"قبل 1956 (دون تحديد)","Après 1956":"بعد 1956","Inconnue":"غير معروفة"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let DATA=[],HIST={},PRESSE={},WIKI=[];
 // Liens Wikipédia : sujets vérifiés un par un, reconnus dans l'origine, les acteurs, le musée et le titre
@@ -189,48 +217,92 @@ function wiki(r){const s=[r.titre,r.site_origine,r.acteurs,r.institution,r.histo
   const w=WIKI.filter(x=>x.re.test(s)).slice(0,6);
   return w.length?`<p class="wiki">ويكيبيديا: ${w.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener" lang="${esc(x.langue)}">${esc(x.terme)}</a> <small>(${x.langue==="fr"?"بالفرنسية":"بالإنجليزية"})</small>`).join(" · ")}</p>`:""}
 function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
-function card(r){
-  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"غير محدّد";
+function card(r,avecId=true){
+  const sortie=[r.date_sortie,r.mode_sortie!=="Inconnu"?r.mode_sortie:"",r.mode_sortie_detail].filter(Boolean).join(" · ")||"غير محدّد";
   const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">شاهد الصورة</a>`:"";
-  const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('الصورة: '+r.institution))}</figcaption></figure>`:"";
-  return `<article class="card${r.url_image?' has-img':''}" id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
+  const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="const c=this.closest('.card');c.classList.remove('has-img');this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('الصورة: '+r.institution))}</figcaption></figure>`:"";
+  return `<article class="card${r.url_image?' has-img':''}"${avecId?` id="${esc(r.id)}"`:""} data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
     <div class="top"><h3 lang="fr" dir="ltr">${esc(r.titre)}</h3><span class="id">${esc(r.id)} <span class="chip">إثبات ${esc(r.fiabilite)}</span></span></div>
     <div class="meta" lang="fr" dir="ltr">${esc([r.type,r.epoque,r.datation].filter(Boolean).join(" · "))}${r.description?" — "+esc(r.description):""}</div>
     <p class="why" lang="fr" dir="ltr">${esc(r.valeur_historique)}</p>
     <dl class="route">
       <dt>الأصل</dt><dd lang="fr" dir="ltr">${esc(r.site_origine)}</dd>
       <dt>اليوم</dt><dd lang="fr" dir="ltr">${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
-      <dt>الخروج</dt><dd lang="fr" dir="ltr">${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
+      <dt>الخروج</dt><dd lang="fr" dir="ltr">${esc(sortie)}${r.periode_sortie&&r.periode_sortie!=="Inconnue"?" ("+esc(PER[r.periode_sortie]||r.periode_sortie)+(r.periode_sortie_base==="entrée"?"، على أقصى تقدير":"")+")":""}</dd>
       ${r.acteurs?`<dt>الفاعلون</dt><dd lang="fr" dir="ltr">${esc(r.acteurs)}</dd>`:""}
       ${r.historique?`<dt>التاريخ</dt><dd lang="fr" dir="ltr">${esc(r.historique)}</dd>`:""}
       ${r.note?`<dt>ملاحظة</dt><dd lang="fr" dir="ltr">${esc(r.note)}</dd>`:""}
       ${r.bibliographie?`<dt>المراجع</dt><dd lang="fr" dir="ltr">${esc(r.bibliographie)}</dd>`:""}
     </dl>
-    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">بطاقة المتحف</a>${img}<a href="contribuer.html?type=${r.url_image?"renseignement":"photo"}&amp;fiche=${esc(r.id)}#formulaire">${r.url_image?"أكمل هذه البطاقة":"اقترح صورة"}</a>${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">القصة: ${esc(h.titre_ar||h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">في الإعلام: ${esc(a.media)}، ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
+    <div class="links"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener">بطاقة المتحف</a><a class="lien" href="inventaire.html#${esc(r.id)}" data-lien="${esc(r.id)}">رابط هذه البطاقة</a>${img}<a href="contribuer.html?type=${r.url_image?"renseignement":"photo"}&amp;fiche=${esc(r.id)}#formulaire">${r.url_image?"أكمل هذه البطاقة":"اقترح صورة"}</a>${(HIST[r.id]||[]).map(h=>`<a href="histoires.html#${esc(h.id)}">القصة: ${esc(h.titre_ar||h.titre)}</a>`).join("")}${(PRESSE[r.id]||[]).map(a=>`<a href="presse.html#${esc(a.id)}">في الإعلام: ${esc(a.media)}، ${esc(a.date.slice(0,4))}</a>`).join("")}</div>
     ${wiki(r)}
   </div></article>`;
 }
 const QS=new URLSearchParams(location.search),MUSEE=(QS.get("musee")||"").slice(0,80),MUSEE_NOM=QS.get("nom")||MUSEE;
-function render(){
+const PAS=30;let LIMITE=PAS,VUE=QS.get("vue")==="liste"?"liste":"fiches";
+const SEL={v:"fv",i:"fi",p:"fp",t:"ft"};
+// recherche sans tenir compte des accents ni de la casse
+const plat=x=>String(x??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const CHAMPS=["id","titre","type","epoque","datation","description","site_origine","institution","ville_pays","num_inventaire","acteurs","historique","mode_sortie","mode_sortie_detail","date_sortie","bibliographie","valeur_historique"];
+function filtrer(){
   const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};const M=MUSEE&&MUSEE.toLowerCase();
-  const rows=DATA.filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t)&&(!M||(r.institution||"").toLowerCase().includes(M)));
+  const mots=plat($("fq").value).split(/\s+/).filter(Boolean);
+  return [3,2,1].flatMap(v=>DATA.filter(r=>r.valeur_patrimoniale===v)).filter(r=>(!f.v||String(r.valeur_patrimoniale)===f.v)&&(!f.i||r.institution===f.i)&&(!f.p||r.periode_sortie===f.p)&&(!f.t||r.type===f.t)&&(!M||(r.institution||"").toLowerCase().includes(M))&&(!mots.length||mots.every(m=>r._txt.includes(m))));
+}
+// garde la recherche, les filtres et l'affichage dans l'adresse, pour partager une sélection
+function majAdresse(){
+  const q=new URLSearchParams();const t=$("fq").value.trim();if(t)q.set("q",t);
+  Object.entries(SEL).forEach(([k,id])=>{if($(id).value)q.set(k,$(id).value)});
+  if(MUSEE){q.set("musee",MUSEE);if(MUSEE_NOM!==MUSEE)q.set("nom",MUSEE_NOM)}
+  if(VUE==="liste")q.set("vue","liste");
+  const u=location.pathname+(q.toString()?"?"+q:"")+location.hash;if(u!==location.pathname+location.search+location.hash)history.replaceState(null,"",u);
+}
+// fiches retenues par la recherche et les filtres, toutes pages confondues (utilisé par l'export)
+window.inventaireSelection=()=>filtrer().map(({_txt,...r})=>r);
+function ligne(r){return `<details id="${esc(r.id)}" data-v="${r.valeur_patrimoniale}"><summary><span class="id">${esc(r.id)}</span><b lang="fr" dir="ltr">${esc(r.titre)}</b><span class="r-ori" lang="fr" dir="ltr">${esc(r.site_origine)}</span><span class="r-ins" dir="ltr">${esc(r.institution)}</span><span class="chip">إثبات ${esc(r.fiabilite)}</span></summary>${card(r,false)}</details>`}
+function render(){
+  if(SEULE){const r=DATA.find(x=>x.id===SEULE);$("musee").hidden=true;$("plus-wrap").hidden=true;
+    $("compte").innerHTML=`البطاقة ${esc(r.id)} · <button type="button" id="tout">عرض الجرد كاملًا</button>`;$("tout").onclick=toutAfficher;
+    $("list").innerHTML=VUE==="liste"?`<div class="rows">${ligne(r)}</div>`:card(r);return}
+  const rows=filtrer(),vus=rows.slice(0,LIMITE);
   $("musee").innerHTML=MUSEE?`القطع المحفوظة: <b>${esc(MUSEE_NOM)}</b> (${rows.length}) · <a href="inventaire.html">عرض الكلّ</a>`:"";$("musee").hidden=!MUSEE;
+  const actif=$("fq").value.trim()||Object.values(SEL).some(id=>$(id).value);
+  $("compte").innerHTML=rows.length===DATA.length?`${DATA.length} بطاقة`:`${rows.length} بطاقة من ${DATA.length}`+(actif?' · <button type="button" id="raz">مسح البحث والمعايير</button>':"");
+  if($("raz"))$("raz").onclick=()=>{SEULE="";$("fq").value="";Object.values(SEL).forEach(id=>$(id).value="");LIMITE=PAS;majAdresse();render();$("fq").focus()};
   const insts=new Set(DATA.map(r=>r.institution));
   const pays=new Set(DATA.map(r=>(r.ville_pays||"").split(",").pop().trim()).filter(Boolean));
   $("stats").innerHTML=`<div><b>${DATA.length}</b><span>قطعة موصوفة</span></div><div><b>${insts.size}</b><span>مؤسسة</span></div><div><b>${pays.size}</b><span>بلدًا</span></div>`+[3,2].map(v=>`<div><b>${DATA.filter(r=>r.valeur_patrimoniale===v).length}</b><span>قطعة ذات ${TIERS[v][0]}</span></div>`).join("");
-  if(!rows.length){$("list").innerHTML='<p class="empty">لا توجد بطاقة تطابق هذه المعايير.</p>';return}
-  $("list").innerHTML=[3,2,1].map(v=>{const g=rows.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";
-    return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${g.length} بطاقة · ${TIERS[v][1]}</small></header>${g.map(card).join("")}</section>`}).join("");
+  document.querySelectorAll(".vue button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.vue===VUE)));
+  $("plus-wrap").hidden=rows.length<=LIMITE;
+  $("plus").textContent=`عرض ${Math.min(PAS,rows.length-LIMITE)} بطاقة أخرى (${rows.length-LIMITE} متبقّية)`;
+  if(!rows.length){$("list").innerHTML='<p class="empty">لا توجد بطاقة تطابق هذا البحث.</p>';return}
+  $("list").innerHTML=[3,2,1].map(v=>{const g=vus.filter(r=>r.valeur_patrimoniale===v);if(!g.length)return"";const n=rows.filter(r=>r.valeur_patrimoniale===v).length;
+    const corps=VUE==="liste"?`<div class="rows"><div class="r-entete" aria-hidden="true"><span>البطاقة</span><span>القطعة</span><span>الأصل</span><span>اليوم</span><span>الإثبات</span></div>${g.map(ligne).join("")}</div>`:g.map(r=>card(r)).join("");
+    return `<section class="tier"><header><h2>${TIERS[v][0]}</h2><small>${n} بطاقة · ${TIERS[v][1]}</small></header>${corps}</section>`}).join("");
 }
 
-function cibler(){const id=location.hash.slice(1);if(!/^TN-/.test(id))return;const el=document.getElementById(id);if(!el){$("fv").value=$("fi").value=$("fp").value=$("ft").value="";render()}const e2=document.getElementById(id);if(e2){document.querySelectorAll(".cible").forEach(x=>x.classList.remove("cible"));e2.classList.add("cible");e2.scrollIntoView({block:"start"})}}
+// lien direct vers une fiche (inventaire.html#TN-xxxx) : la fiche seule, avec un retour vers l'inventaire
+let SEULE="";
+function cibler(){const id=location.hash.slice(1);SEULE=/^TN-/.test(id)&&DATA.some(r=>r.id===id)?id:"";render();
+  if(SEULE){const e=document.getElementById(SEULE);if(e.tagName==="DETAILS")e.open=true;e.classList.add("cible");$("compte").scrollIntoView({block:"start"})}}
+function toutAfficher(){SEULE="";history.replaceState(null,"",location.pathname+location.search);render();$("compte").scrollIntoView({block:"start"})}
 addEventListener("hashchange",cibler);
 const idx=(list,key,m)=>list.forEach(x=>(x[key]||[]).forEach(f=>(m[f]=m[f]||[]).push(x)));
 Promise.all([fetch("../fiches.json",{cache:"no-cache"}).then(r=>r.json()),fetch("../histoires.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("../presse.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[]),fetch("../wikipedia.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>[])]).then(([d,h,p,w])=>{WIKI=w.map(x=>({...x,re:new RegExp(x.motif,"i")}));idx(h,"fiches",HIST);idx(p,"fiches",PRESSE);
   // les articles liés à une histoire renvoient aussi vers ses objets
   p.forEach(a=>(a.histoires||[]).forEach(hid=>{const st=h.find(x=>x.id===hid);(st?st.fiches:[]).forEach(f=>{(PRESSE[f]=PRESSE[f]||[]);if(!PRESSE[f].includes(a))PRESSE[f].push(a)})}));
-  DATA=d;opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));opts($("ft"),d.map(r=>r.type));
-  ["fv","fi","fp","ft"].forEach(id=>$(id).addEventListener("change",render));render();cibler()})
+  DATA=d.map(r=>({...r,_txt:plat(CHAMPS.map(k=>r[k]).join(" "))}));opts($("fi"),d.map(r=>r.institution));opts($("fp"),d.map(r=>r.periode_sortie));[...$("fp").options].forEach(o=>{if(PER[o.value])o.textContent=PER[o.value]});opts($("ft"),d.map(r=>r.type));
+  $("fq").value=(QS.get("q")||"").slice(0,120);
+  Object.entries(SEL).forEach(([k,id])=>{const v=QS.get(k);if(v&&[...$(id).options].some(o=>o.value===v))$(id).value=v});
+  const maj=()=>{LIMITE=PAS;if(SEULE){SEULE="";history.replaceState(null,"",location.pathname+location.search)}majAdresse();render()};
+  Object.values(SEL).forEach(id=>$(id).addEventListener("change",maj));
+  let minuterie;$("fq").addEventListener("input",()=>{clearTimeout(minuterie);minuterie=setTimeout(maj,150)});
+  document.querySelectorAll(".vue button").forEach(b=>b.addEventListener("click",()=>{VUE=b.dataset.vue;majAdresse();render()}));
+  $("plus").addEventListener("click",()=>{const n=LIMITE;LIMITE+=PAS;render();const r=filtrer()[n];const e=r&&document.getElementById(r.id);if(e){(e.tagName==="DETAILS"?e.querySelector("summary"):e.querySelector("a")).focus({preventScroll:true})}});
+  // « Lien vers cette fiche » : copie l'adresse complète
+  $("list").addEventListener("click",e=>{const a=e.target.closest("a[data-lien]");if(!a||!navigator.clipboard)return;e.preventDefault();const u=new URL(a.getAttribute("href"),location.href).href;
+    navigator.clipboard.writeText(u).then(()=>{a.textContent="نُسخ الرابط";a.dataset.ok="";setTimeout(()=>{a.textContent="رابط هذه البطاقة";delete a.dataset.ok},2000)},()=>{location.href=u})});
+  cibler()})
  .catch(()=>{$("list").innerHTML='<p class="empty">تعذّر تحميل البطاقات. أعد تحميل الصفحة.</p>'});
 </script>
 </body></html>

@@ -219,7 +219,7 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 const gh=(tpl,r,x)=>REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{},x&&x.terme?{title:`[Traduction] ${x.terme}`.slice(0,120),terme:x.terme}:{},x&&x.mission?{title:"[Mission] "+x.mission.slice(0,90)}:{})).toString();
 const link=(tpl,r,x)=>ACTIF?"?"+new URLSearchParams(Object.assign({type:tpl},r?{fiche:r.id}:{},x||{})).toString()+"#formulaire":REPO+"?"+new URLSearchParams(Object.assign({template:(tpl==="page"?"renseignement":tpl)+".yml"},r?{title:`[${r.id}] ${r.titre}`.slice(0,120),fiche:r.id}:{},x?{title:`[Traduction] ${x.terme}`.slice(0,120),terme:x.terme}:{})).toString();
 document.querySelectorAll("[data-tpl]").forEach(a=>{a.href=link(a.dataset.tpl);if(ACTIF){const s=document.createElement("small");s.className="gh";s.innerHTML=`or, with a GitHub account, <a href="${esc(gh(a.dataset.tpl))}" rel="noopener">open a ticket</a>`;a.after(s)}});
-const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&!r.mode_sortie, acteurs:r=>!r.acteurs};
+const TESTS={img:r=>!r.url_image, sortie:r=>!r.date_sortie&&(!r.mode_sortie||r.mode_sortie==="Inconnu"), acteurs:r=>!r.acteurs};
 const LABEL={img:"photo",sortie:"renseignement",acteurs:"renseignement"};
 let data=[],cur="img";
 function show(){
