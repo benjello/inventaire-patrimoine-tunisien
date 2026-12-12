@@ -1,0 +1,385 @@
+{
+ "note": "Coordonnées générées par scripts/lieux.py ; ne pas modifier à la main.",
+ "sources": {
+  "pleiades": {
+   "nom": "Pleiades, gazetier des lieux antiques",
+   "url": "https://pleiades.stoa.org/",
+   "licence": "CC BY 3.0"
+  },
+  "natural_earth": {
+   "nom": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/",
+   "licence": "Domaine public"
+  }
+ },
+ "non_localise": "Kairouan non mentionné|pages restantes sont conservées|Algérie ou Tunisie|Afrique proconsulaire \\(sites|Suas",
+ "incertain": "\\?|probabl|peut-être|possibly|attribu|suppos|selon|dit provenir|incertain|réput|rattache|style|environs|poco credibile|doublet",
+ "origines": [
+  {
+   "id": "carthage",
+   "nom": "Carthage",
+   "motif": "Carthag|Byrsa|Dermech|Malga|Bordj.?Djedid|Sainte-Monique|tophet",
+   "lat": 36.8531,
+   "lon": 10.3231,
+   "source": "Pleiades, « Carthago »",
+   "url_source": "https://pleiades.stoa.org/places/314921"
+  },
+  {
+   "id": "utique",
+   "nom": "Utique",
+   "motif": "Utique|Utica|Bou Chat",
+   "lat": 37.0559,
+   "lon": 10.06,
+   "source": "Pleiades, « Utica »",
+   "url_source": "https://pleiades.stoa.org/places/315248"
+  },
+  {
+   "id": "sousse",
+   "nom": "Sousse (Hadrumète)",
+   "motif": "Hadrum|Sousse",
+   "lat": 35.8259,
+   "lon": 10.6388,
+   "source": "Pleiades, « Hadrumetum/Iustinianopolis »",
+   "url_source": "https://pleiades.stoa.org/places/324716"
+  },
+  {
+   "id": "dougga",
+   "nom": "Dougga (Thugga)",
+   "motif": "Dougga|Thugga",
+   "lat": 36.4232,
+   "lon": 9.2187,
+   "source": "Pleiades, « Thugga/Tokai? »",
+   "url_source": "https://pleiades.stoa.org/places/315223"
+  },
+  {
+   "id": "el-jem",
+   "nom": "El Jem (Thysdrus)",
+   "motif": "El D?jem|Thysdrus",
+   "lat": 35.2961,
+   "lon": 10.7076,
+   "source": "Pleiades, « Thysdrus »",
+   "url_source": "https://pleiades.stoa.org/places/324835"
+  },
+  {
+   "id": "le-kef",
+   "nom": "Le Kef (Sicca Veneria)",
+   "motif": "Le Kef|Sicca",
+   "lat": 36.1806,
+   "lon": 8.7122,
+   "source": "Pleiades, « Sicca Veneria »",
+   "url_source": "https://pleiades.stoa.org/places/315152"
+  },
+  {
+   "id": "agbia",
+   "nom": "Agbia (Aïn Hedja)",
+   "motif": "Agbia|Aïn Hedja",
+   "lat": 36.3931,
+   "lon": 9.2284,
+   "source": "Pleiades, « Agbia »",
+   "url_source": "https://pleiades.stoa.org/places/314857"
+  },
+  {
+   "id": "tunis",
+   "nom": "Tunis",
+   "motif": "\\bTunis\\b|Tunès|Qallaline|Sidi Ghrib",
+   "lat": 36.7992,
+   "lon": 10.1716,
+   "source": "Pleiades, « Tunes »",
+   "url_source": "https://pleiades.stoa.org/places/315233"
+  },
+  {
+   "id": "nabeul",
+   "nom": "Nabeul (Neapolis)",
+   "motif": "Nabeul",
+   "lat": 36.4403,
+   "lon": 10.7184,
+   "source": "Pleiades, « Neapolis »",
+   "url_source": "https://pleiades.stoa.org/places/315093"
+  },
+  {
+   "id": "djerba",
+   "nom": "Djerba",
+   "motif": "Djerba",
+   "lat": 33.7828,
+   "lon": 10.8857,
+   "source": "Pleiades, « Meninx/Lotophagitis/Girba (island) »",
+   "url_source": "https://pleiades.stoa.org/places/344440"
+  },
+  {
+   "id": "kairouan",
+   "nom": "Kairouan",
+   "motif": "Kairouan|Qairawan|Qayrawan",
+   "lat": 35.6804,
+   "lon": 10.1,
+   "source": "Natural Earth, « Qairouan »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "id": "sabra",
+   "nom": "Sabra al-Mansuriya",
+   "motif": "Sabra"
+  }
+ ],
+ "villes": [
+  {
+   "cle": "Londres, Royaume-Uni",
+   "nom": "Londres",
+   "lat": 51.5019,
+   "lon": -0.1187,
+   "source": "Natural Earth, « London »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Paris, France",
+   "nom": "Paris",
+   "lat": 48.8686,
+   "lon": 2.3314,
+   "source": "Natural Earth, « Paris »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Leyde, Pays-Bas",
+   "nom": "Leyde"
+  },
+  {
+   "cle": "Philadelphie, États-Unis",
+   "nom": "Philadelphie",
+   "lat": 40.0019,
+   "lon": -75.1719,
+   "source": "Natural Earth, « Philadelphia »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "New York, États-Unis",
+   "nom": "New York",
+   "lat": 40.7519,
+   "lon": -73.982,
+   "source": "Natural Earth, « New York »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Massa Lombarda (Ravenne), Italie",
+   "nom": "Massa Lombarda"
+  },
+  {
+   "cle": "Doha, Qatar",
+   "nom": "Doha",
+   "lat": 25.2866,
+   "lon": 51.533,
+   "source": "Natural Earth, « Doha »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Alger, Algérie",
+   "nom": "Alger",
+   "lat": 36.765,
+   "lon": 3.0486,
+   "source": "Natural Earth, « Algiers »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Toronto, Canada",
+   "nom": "Toronto",
+   "lat": 43.7019,
+   "lon": -79.422,
+   "source": "Natural Earth, « Toronto »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Vienne, Autriche",
+   "nom": "Vienne",
+   "lat": 48.202,
+   "lon": 16.3647,
+   "source": "Natural Earth, « Vienna »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Berlin, Allemagne",
+   "nom": "Berlin",
+   "lat": 52.5238,
+   "lon": 13.3996,
+   "source": "Natural Earth, « Berlin »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Los Angeles, États-Unis",
+   "nom": "Los Angeles",
+   "lat": 33.9919,
+   "lon": -118.1819,
+   "source": "Natural Earth, « Los Angeles »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Boston, États-Unis",
+   "nom": "Boston",
+   "lat": 42.3319,
+   "lon": -71.072,
+   "source": "Natural Earth, « Boston »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Florence, Italie",
+   "nom": "Florence",
+   "lat": 43.78,
+   "lon": 11.25,
+   "source": "Natural Earth, « Florence »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Cambridge, Royaume-Uni",
+   "nom": "Cambridge",
+   "lat": 52.2004,
+   "lon": 0.1166,
+   "source": "Natural Earth, « Cambridge »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Stockholm, Suède",
+   "nom": "Stockholm",
+   "lat": 59.3527,
+   "lon": 18.0954,
+   "source": "Natural Earth, « Stockholm »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Ann Arbor, États-Unis",
+   "nom": "Ann Arbor",
+   "lat": 42.3004,
+   "lon": -83.72,
+   "source": "Natural Earth, « Ann Arbor »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Atlanta, États-Unis",
+   "nom": "Atlanta",
+   "lat": 33.832,
+   "lon": -84.4019,
+   "source": "Natural Earth, « Atlanta »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Marseille, France",
+   "nom": "Marseille",
+   "lat": 43.2919,
+   "lon": 5.3731,
+   "source": "Natural Earth, « Marseille »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Turin, Italie",
+   "nom": "Turin",
+   "lat": 45.0723,
+   "lon": 7.668,
+   "source": "Natural Earth, « Turin »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Dublin, Irlande",
+   "nom": "Dublin",
+   "lat": 53.335,
+   "lon": -6.2509,
+   "source": "Natural Earth, « Dublin »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Cambridge (MA), États-Unis",
+   "nom": "Cambridge (Massachusetts)"
+  },
+  {
+   "cle": "Washington, États-Unis",
+   "nom": "Washington",
+   "lat": 38.9015,
+   "lon": -77.0114,
+   "source": "Natural Earth, « Washington,  D.C. »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Raleigh, États-Unis",
+   "nom": "Raleigh",
+   "lat": 35.8188,
+   "lon": -78.6447,
+   "source": "Natural Earth, « Raleigh »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Chantilly, France",
+   "nom": "Chantilly"
+  },
+  {
+   "cle": "Chicago, États-Unis",
+   "nom": "Chicago",
+   "lat": 41.8319,
+   "lon": -87.752,
+   "source": "Natural Earth, « Chicago »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Cleveland, États-Unis",
+   "nom": "Cleveland",
+   "lat": 41.4719,
+   "lon": -81.6969,
+   "source": "Natural Earth, « Cleveland »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Budapest, Hongrie",
+   "nom": "Budapest",
+   "lat": 47.502,
+   "lon": 19.0814,
+   "source": "Natural Earth, « Budapest »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Copenhague, Danemark",
+   "nom": "Copenhague",
+   "lat": 55.6805,
+   "lon": 12.5615,
+   "source": "Natural Earth, « København »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Princeton, États-Unis",
+   "nom": "Princeton"
+  },
+  {
+   "cle": "Lille, France",
+   "nom": "Lille",
+   "lat": 50.6519,
+   "lon": 3.0781,
+   "source": "Natural Earth, « Lille »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Toulouse, France",
+   "nom": "Toulouse",
+   "lat": 43.6219,
+   "lon": 1.448,
+   "source": "Natural Earth, « Toulouse »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Rouen, France",
+   "nom": "Rouen",
+   "lat": 49.4304,
+   "lon": 1.08,
+   "source": "Natural Earth, « Rouen »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Metz, France",
+   "nom": "Metz",
+   "lat": 49.1203,
+   "lon": 6.18,
+   "source": "Natural Earth, « Metz »",
+   "url_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+  },
+  {
+   "cle": "Laon, France",
+   "nom": "Laon"
+  },
+  {
+   "cle": "Allemagne",
+   "nom": "Allemagne"
+  }
+ ]
+}
