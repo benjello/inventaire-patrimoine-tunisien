@@ -15,6 +15,7 @@ ALLER = {'fr': 'Aller au contenu', 'ar': 'انتقل إلى المحتوى'}
 PAGES = {
     'index.html': "Inventaire sourcé des biens culturels sortis de Tunisie et conservés dans les musées étrangers.",
     'inventaire.html': "Les fiches de l'inventaire : objets sortis de Tunisie, musée qui les conserve, numéro d'inventaire et notice officielle.",
+    'carte.html': "Carte des objets tunisiens conservés à l'étranger : lieux d'origine en Tunisie et villes des musées qui les détiennent.",
     'histoires.html': "Comment des objets ont quitté la Tunisie : récits sourcés, qui séparent ce qui est établi de ce qui reste discuté.",
     'textes.html': "Droit tunisien du patrimoine, conventions internationales et droit des pays qui détiennent les objets, avec leurs sources.",
     'presse.html': "Articles de presse sur le patrimoine tunisien conservé à l'étranger, les ventes contestées et les restitutions.",
