@@ -24,6 +24,12 @@ const INTERDIT = /\b(data\/brut|scripts\/|prive\/|AGENTS\.md|CLAUDE\.md|JOURNAL\
       const n = await p.$$eval(sel, x => x.length).catch(() => 0);
       const sw = await p.evaluate(() => document.documentElement.scrollWidth);
       const txt = await p.evaluate(() => document.body.innerText); const m = txt.match(INTERDIT); if (m) errs.push('mention interne : « ' + m[0] + ' »');
+      // En-tête commun (scripts/entetes.py) : aperçu de partage, icône, polices servies par le site, lien d'évitement
+      const ent = await p.evaluate(() => [!!document.querySelector('meta[property="og:image"]') || 'og:image', !!document.querySelector('meta[name="description"]') || 'description',
+        !!document.querySelector('link[rel="icon"]') || 'icône', !document.querySelector('link[href*="fonts.googleapis"]') || 'polices Google',
+        !!document.querySelector('a.aller[href="#contenu"]') && !!document.getElementById('contenu') || 'lien d\'évitement',
+        document.fonts.check('16px "IBM Plex Sans"') || 'police IBM Plex Sans non chargée'].filter(x => x !== true));
+      if (ent.length) errs.push('en-tête : ' + ent.join(', '));
       const bad = errs.length || !n || sw > w;
       if (bad) ok = false;
       console.log(`${bad ? 'ÉCHEC' : 'ok   '} ${u} @${w}px : ${n} × ${sel}, largeur ${sw}${errs.length ? ', erreurs : ' + errs.join(' | ') : ''}`);

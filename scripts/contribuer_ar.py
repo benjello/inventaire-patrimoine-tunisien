@@ -7,7 +7,6 @@ t = open(R + 'docs/contribuer.html', encoding='utf-8').read()
 T = [
  ('<html lang="fr">', '<html lang="ar" dir="rtl">'),
  ("Participer · Patrimoine tunisien à l'étranger", 'شارك · التراث التونسي في الخارج'),
- ('family=Spectral', 'family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral'),
  ('href="site.css"', 'href="../site.css"'),
  ('''<a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Récits de départ</a><a href="textes.html">Le droit</a><a href="presse.html">On en parle</a><a href="methode.html">Nos sources</a><a href="contribuer.html" aria-current="page">Participer</a></nav>''',
   '''<a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html">الرئيسية</a><a href="../inventaire.html" title="بالفرنسية">الجرد</a><a href="histoires.html">قصص الخروج</a><a href="../textes.html" title="بالفرنسية">القانون</a><a href="../presse.html" title="بالفرنسية">في الإعلام</a><a href="../methode.html" title="بالفرنسية">مصادرنا</a><a href="contribuer.html" aria-current="page">شارك</a></nav>'''),
@@ -134,3 +133,5 @@ print('docs/ar/contribuer.html écrit')
 # Tient à jour la liste des termes à traduire (docs/termes.json)
 import subprocess as _sp, sys as _sys, os as _os
 _sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)
+# En-têtes communs (partage, icône, polices) et sitemap
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "entetes.py")], check=True)
