@@ -33,4 +33,6 @@ Les images restent la propriété des musées et de leurs photographes ; le dép
 
 ## Licence
 
-À choisir par le porteur du projet (proposition : données sous CC BY 4.0, code du site sous MIT).
+- Données et textes : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), voir `LICENCE-DONNEES.md` (les images des musées et les extraits cités n'en font pas partie).
+- Code : licence MIT, voir `LICENSE`.
+- Polices du site : SIL Open Font License 1.1, voir `docs/polices/OFL.txt`.
