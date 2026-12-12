@@ -203,7 +203,7 @@ function wiki(r){const s=[r.titre,r.site_origine,r.acteurs,r.institution,r.histo
   return w.length?`<p class="wiki">Wikipédia : ${w.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.terme)}</a>${x.langue!=="fr"?' <small>(en)</small>':""}`).join(" · ")}</p>`:""}
 function opts(sel,vals){[...new Set(vals)].filter(Boolean).sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
 function card(r,avecId=true){
-  const sortie=[r.date_sortie,r.mode_sortie].filter(Boolean).join(" · ")||"non précisée";
+  const sortie=[r.date_sortie,r.mode_sortie!=="Inconnu"?r.mode_sortie:"",r.mode_sortie_detail].filter(Boolean).join(" · ")||"non précisée";
   const img=r.url_image?`<a href="${esc(r.url_image)}" target="_blank" rel="noopener">Voir l'image</a>`:"";
   const fig=r.url_image?`<figure class="thumb"><a href="${esc(r.url_fiche)}" target="_blank" rel="noopener"><img src="${esc(r.url_image)}" alt="${esc(r.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="const c=this.closest('.card');c.classList.remove('has-img');this.closest('figure').remove()"></a><figcaption>${esc(r.licence_image||('Image : '+r.institution))}</figcaption></figure>`:"";
   return `<article class="card${r.url_image?' has-img':''}"${avecId?` id="${esc(r.id)}"`:""} data-v="${r.valeur_patrimoniale}">${fig}<div class="body">
@@ -213,7 +213,7 @@ function card(r,avecId=true){
     <dl class="route">
       <dt>Origine</dt><dd>${esc(r.site_origine)}</dd>
       <dt>Aujourd'hui</dt><dd>${esc(r.institution)}, ${esc(r.ville_pays)} <span class="inv">${esc(r.num_inventaire)}</span>${r.expose?" · "+esc(r.expose):""}</dd>
-      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie?" ("+esc(r.periode_sortie)+")":""}</dd>
+      <dt>Sortie</dt><dd>${esc(sortie)}${r.periode_sortie&&r.periode_sortie!=="Inconnue"?" ("+esc(r.periode_sortie)+(r.periode_sortie_base==="entrée"?", au plus tard":"")+")":""}</dd>
       ${r.acteurs?`<dt>Acteurs</dt><dd>${esc(r.acteurs)}</dd>`:""}
       ${r.historique?`<dt>Historique</dt><dd>${esc(r.historique)}</dd>`:""}
       ${r.note?`<dt>Note</dt><dd>${esc(r.note)}</dd>`:""}
@@ -228,7 +228,7 @@ const PAS=30;let LIMITE=PAS,VUE=QS.get("vue")==="liste"?"liste":"fiches";
 const SEL={v:"fv",i:"fi",p:"fp",t:"ft"};
 // recherche sans tenir compte des accents ni de la casse
 const plat=x=>String(x??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const CHAMPS=["id","titre","type","epoque","datation","description","site_origine","institution","ville_pays","num_inventaire","acteurs","historique","mode_sortie","date_sortie","bibliographie","valeur_historique"];
+const CHAMPS=["id","titre","type","epoque","datation","description","site_origine","institution","ville_pays","num_inventaire","acteurs","historique","mode_sortie","mode_sortie_detail","date_sortie","bibliographie","valeur_historique"];
 function filtrer(){
   const f={v:$("fv").value,i:$("fi").value,p:$("fp").value,t:$("ft").value};const M=MUSEE&&MUSEE.toLowerCase();
   const mots=plat($("fq").value).split(/\s+/).filter(Boolean);
