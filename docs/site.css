@@ -84,3 +84,9 @@ table{max-width:100%}
 .langs [lang="ar"]{font-family:"Noto Naskh Arabic","Geeza Pro",Tahoma,serif;font-size:14px}
 @media (min-width:761px){.site nav{margin-left:auto}.langs{margin-left:0}}
 @media (max-width:760px){.langs{position:absolute;top:8px;right:16px}.site .nom{display:block;padding-right:150px}}
+
+/* Lien d'évitement : invisible jusqu'à ce qu'il reçoive le focus clavier */
+.aller{position:absolute;left:8px;top:-60px;z-index:100;background:var(--tyr);color:#fff;padding:8px 14px;border-radius:6px;font-weight:600;text-decoration:none}
+.aller:focus{top:8px;outline:2px solid var(--ink);outline-offset:2px}
+[dir="rtl"] .aller{left:auto;right:8px}
+main:focus{outline:none}

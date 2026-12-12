@@ -215,7 +215,6 @@ for LG,lb in LIB.items():
     manque=[s['id'] for s in stories if s['id'] not in TR]
     if manque: raise SystemExit('Traduction (%s) manquante : %s'%(LG,', '.join(manque)))
     hd=head.replace('<html lang="fr">','<html lang="%s"%s>'%(LG,' dir="rtl"' if LG=='ar' else ''))
-    if LG=='ar': hd=hd.replace('family=Spectral','family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral')
     hd=hd.replace("<title>Récits de départ · Patrimoine tunisien à l'étranger</title>",'<title>%s</title>'%lb['titre'])
     assert lb['titre'] in hd
     c=css.replace('border-left:4px solid var(--tyr)','border-right:4px solid var(--tyr)') if LG=='ar' else css
@@ -244,3 +243,5 @@ for LG,lb in LIB.items():
 # Tient à jour la liste des termes à traduire (docs/termes.json)
 import subprocess as _sp, sys as _sys, os as _os
 _sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)
+# En-têtes communs (partage, icône, polices, versions linguistiques) et sitemap
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "entetes.py")], check=True)

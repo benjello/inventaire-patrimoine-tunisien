@@ -3,7 +3,8 @@ Usage : python3 -I scripts/traduire.py [page.html ...] [--souple]
 
 Les traductions sont dans traduction/chaines/<page>.<langue>.json : {"css": "...", "paires": [{"fr": ..., "ar"|"en": ...}, ...]}.
 Chaque paire remplace un passage exact de la page française. L'en-tête (menu, langues) vient de traduction/interface.json,
-les chemins vers les fichiers communs (site.css, fiches.json, data/…) sont corrigés automatiquement.
+les chemins vers les fichiers communs (site.css, fiches.json, data/…) sont corrigés automatiquement ;
+le bloc <head> commun (description, partage, polices) est réécrit ensuite par scripts/entetes.py.
 Si la page française a changé et qu'un passage est introuvable, le script s'arrête et liste les passages à mettre à jour
 (--souple : écrit quand même la page, avec ces passages restés en français).
 Récits de départ : généré par scripts/histoires.py (texte dans data/histoires_ar.json et data/histoires_en.json)."""
@@ -11,7 +12,6 @@ import json, os, re, sys, glob, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from entete import entete, R
 
-POLICE_AR = 'family=Noto+Naskh+Arabic:wght@400;600;700&'
 CSS_AR = '''/* Arabe, de droite à gauche */
 body,h1,h2,h3,h4,.site .nom,.btn,label,select,button,.sommaire b{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
 h1{line-height:1.35}h1 em{font-style:normal}
@@ -45,7 +45,6 @@ def generer(page, lang, souple):
         if not souple: sys.exit(1)
     t = chemins(t)
     css = (CSS_AR + '\n' if lang == 'ar' else '') + d.get('css', '')
-    if lang == 'ar': t = t.replace('family=Spectral', POLICE_AR + 'family=Spectral', 1)
     if css.strip(): t = t.replace('</head>', '<style>\n%s\n</style>\n</head>' % css.strip(), 1)
     os.makedirs(R + 'docs/' + lang, exist_ok=True)
     open(R + 'docs/%s/%s' % (lang, page), 'w', encoding='utf-8').write(t)
@@ -62,3 +61,5 @@ if __name__ == '__main__':
         generer(nom + '.html', lang, souple); faits.append(lang)
     if 'ar' in faits:  # tient à jour la liste des termes arabes à relire (docs/termes.json)
         subprocess.run([sys.executable, '-I', R + 'scripts/termes.py'], check=True)
+    if faits:  # en-tête commun (description, partage, icône, polices, versions linguistiques) et sitemap
+        subprocess.run([sys.executable, '-I', R + 'scripts/entetes.py'], check=True)

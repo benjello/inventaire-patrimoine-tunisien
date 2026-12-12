@@ -23,6 +23,9 @@ Lancer Python avec `-I` quand le script lit des fichiers téléchargés.
 | `fusion.py <lot>.json...` | Fusionne des lots bruts de `data/brut/` dans `data/fiches.json`, `docs/fiches.json`, `data/fiches.csv` et `docs/data/fiches.csv`, sans renuméroter ; calcule la valeur patrimoniale et harmonise la sortie avec `harmoniser.py` |
 | `harmoniser.py [--controle]` | Ramène `mode_sortie` et `periode_sortie` à des listes fermées (texte d'origine dans `mode_sortie_detail`, base de la période dans `periode_sortie_base`). Les cas particuliers sont listés dans le script avec leur raison. `--controle` vérifie sans écrire |
 | `histoires.py` | Régénère `docs/histoires.html`, `docs/ar/histoires.html` et `docs/en/histoires.html` ; le texte français des histoires (établi, discuté, hypothèse) est dans le script, les traductions dans `data/histoires_ar.json` et `data/histoires_en.json` |
+| `entetes.py` | Écrit l'en-tête commun de chaque page (description, aperçu de partage, adresse canonique, icône, polices du site), le lien « Aller au contenu » et `docs/sitemap.xml`. Relancé par `histoires.py`, `accueil_ar.py` et `contribuer_ar.py` ; à lancer après toute nouvelle page (l'ajouter à sa liste `PAGES`) |
+| `polices.py` | Télécharge une fois les polices (Google Fonts, licence OFL) dans `docs/polices/` pour les servir depuis le site |
+| `images_partage.js` | Produit l'image d'aperçu de partage (FR et AR) et les icônes PNG à partir de `docs/favicon.svg`. Même serveur local que `verifier_site.js` |
 | `doublons.py` | Liste les doublons probables (même numéro d'inventaire, titres très proches), sans rien modifier |
 | `verifier_site.js` | Contrôle toutes les pages à 390 et 1280 px : erreurs JavaScript, contenu présent, pas de débordement horizontal. Lancer d'abord `(cd docs && python3 -m http.server 8765 &)` |
 
