@@ -19,14 +19,14 @@ h1{line-height:1.35}h1 em{font-style:normal}
 .card{border-left:1px solid var(--rule);border-right:4px solid var(--c)}
 .sommaire{border-left:0;border-right:2px solid var(--rule);padding-left:0;padding-right:14px}
 @media (max-width:760px){.langs{right:auto;left:16px}.site .nom{padding-right:0;padding-left:150px}}'''
-COMMUNS = ['site.css', 'site.js', 'config.js', 'fiches.json', 'histoires.json', 'presse.json', 'wikipedia.json', 'missions.json', 'termes.json']
 
 def chemins(t):
-    """Les fichiers communs restent à la racine de docs/ : ../site.css, ../fiches.json, ../data/…"""
-    for f in COMMUNS:
-        t = re.sub(r'((?:href|src)=")%s"' % re.escape(f), r'\1../%s"' % f, t)
-        t = t.replace('fetch("%s"' % f, 'fetch("../%s"' % f)
-    return re.sub(r'((?:href|src)=")data/', r'\1../data/', t)
+    """Les fichiers communs restent à la racine de docs/ : ../site.css, ../fiches.json, ../data/…
+    Tout lien relatif href/src qui ne vise pas une page .html est préfixé par ../ ; de même pour fetch("x.json")."""
+    t = re.sub(r'((?:href|src)=")(?!https?:|#|\.\./|/|mailto:|data:|\$\{)([^"]+)"',
+               lambda m: m.group(0) if re.match(r'[^"?#]*\.html([?#].*)?$', m.group(2)) or m.group(2).startswith('?') else '%s../%s"' % (m.group(1), m.group(2)), t)
+    t = re.sub(r'fetch\("(?!https?:|\.\./)([^"]+\.json)"', r'fetch("../\1"', t)
+    return t.replace('.map(u=>fetch(u,', '.map(u=>fetch("../"+u,')
 
 def generer(page, lang, souple):
     src = R + 'traduction/chaines/%s.%s.json' % (page[:-5], lang)

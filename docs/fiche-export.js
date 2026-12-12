@@ -6,8 +6,15 @@
 //   sinon les cartes affichées.
 (function(){
   const liste=document.getElementById("list");if(!liste)return;
+  // Boutons et messages dans la langue de la page (docs/ar/, docs/en/) ; la fiche imprimée reste en français, langue des notices.
+  const L={fr:{grp:"Préparer un dossier",csv:"Exporter la sélection (CSV)",imp:"Imprimer les fiches affichées",vide:"Aucune fiche à exporter.",ok:n=>`${n} fiche${n>1?"s":""} exportée${n>1?"s":""}.`,err:"L'export a échoué. Rechargez la page.",pdf:"Imprimer / PDF",pdfl:id=>"Imprimer la fiche "+id+" ou l'enregistrer en PDF"},
+    en:{grp:"Prepare a file",csv:"Export the selection (CSV)",imp:"Print the records shown",vide:"No records to export.",ok:n=>`${n} record${n>1?"s":""} exported.`,err:"The export failed. Please reload the page.",pdf:"Print / PDF",pdfl:id=>"Print record "+id+" or save it as a PDF"},
+    ar:{grp:"إعداد ملفّ",csv:"تصدير الاختيار (CSV)",imp:"طباعة البطاقات المعروضة",vide:"لا توجد بطاقة للتصدير.",ok:n=>`صُدّرت ${n} بطاقة.`,err:"فشل التصدير. أعد تحميل الصفحة.",pdf:"طباعة / PDF",pdfl:id=>"طباعة البطاقة "+id+" أو حفظها بصيغة PDF"}}[document.documentElement.lang]||null;
+  const T=L||{};const tr=(k,fr)=>T[k]||fr;
+  // fiches.json est à la racine du site, à côté de ce script (les pages traduites sont dans ar/ et en/)
+  const JSON_FICHES=new URL("fiches.json",document.currentScript?document.currentScript.src:location.href).href;
   let FICHES=null;
-  const charger=()=>FICHES?Promise.resolve(FICHES):fetch("fiches.json").then(r=>r.json()).then(d=>(FICHES=d));
+  const charger=()=>FICHES?Promise.resolve(FICHES):fetch(JSON_FICHES).then(r=>r.json()).then(d=>(FICHES=d));
 
   // Niveaux de preuve, repris de la page « Nos sources »
   const PREUVE={A:"origine tunisienne et mode de sortie attestés par la notice du musée ou une archive",
@@ -20,9 +27,9 @@
   const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
 
   // ---- Barre d'outils au-dessus de la liste
-  const barre=el("div","outils-dossier");barre.setAttribute("role","group");barre.setAttribute("aria-label","Préparer un dossier");
-  const bCsv=el("button","btn-dossier","Exporter la sélection (CSV)");bCsv.type="button";
-  const bImp=el("button","btn-dossier","Imprimer les fiches affichées");bImp.type="button";
+  const barre=el("div","outils-dossier");barre.setAttribute("role","group");barre.setAttribute("aria-label",tr("grp","Préparer un dossier"));
+  const bCsv=el("button","btn-dossier",tr("csv","Exporter la sélection (CSV)"));bCsv.type="button";
+  const bImp=el("button","btn-dossier",tr("imp","Imprimer les fiches affichées"));bImp.type="button";
   const info=el("span","outils-info");info.setAttribute("aria-live","polite");
   barre.append(bCsv,bImp,info);liste.parentNode.insertBefore(barre,liste);
 
@@ -41,15 +48,15 @@
   function exporter(){
     bCsv.disabled=true;
     selection().then(rows=>{
-      if(!rows.length){info.textContent="Aucune fiche à exporter.";return}
+      if(!rows.length){info.textContent=tr("vide","Aucune fiche à exporter.");return}
       const cols=COLONNES.concat(["page_fiche"]);
       const lignes=[cols.join(",")].concat(rows.map(r=>cols.map(c=>cellule(c==="page_fiche"?pageFiche(r.id):r[c])).join(",")));
       const blob=new Blob(["﻿"+lignes.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"});
       const a=el("a");a.href=URL.createObjectURL(blob);
       a.download=`patrimoine-tunisien_${new Date().toISOString().slice(0,10)}_${rows.length}-fiches.csv`;
       document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
-      info.textContent=`${rows.length} fiche${rows.length>1?"s":""} exportée${rows.length>1?"s":""}.`;
-    }).catch(()=>{info.textContent="L'export a échoué. Rechargez la page."}).finally(()=>{bCsv.disabled=false});
+      info.textContent=T.ok?T.ok(rows.length):`${rows.length} fiche${rows.length>1?"s":""} exportée${rows.length>1?"s":""}.`;
+    }).catch(()=>{info.textContent=tr("err","L'export a échoué. Rechargez la page.")}).finally(()=>{bCsv.disabled=false});
   }
   bCsv.addEventListener("click",exporter);
 
@@ -96,8 +103,8 @@
       src.appendChild(ul);corps.appendChild(src);
     }
     const liens=carte.querySelector(".links")||corps;
-    const b=el("button","btn-impr","Imprimer / PDF");b.type="button";
-    b.setAttribute("aria-label","Imprimer la fiche "+id+" ou l'enregistrer en PDF");
+    const b=el("button","btn-impr",tr("pdf","Imprimer / PDF"));b.type="button";
+    b.setAttribute("aria-label",T.pdfl?T.pdfl(id):"Imprimer la fiche "+id+" ou l'enregistrer en PDF");
     b.addEventListener("click",()=>imprimer(h));
     liens.appendChild(b);
   }
