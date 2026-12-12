@@ -57,7 +57,7 @@ Les lettres complètes et les procédures (délais, recours) sont dans `prive/co
 - [ ] Carte : ajouter « Carte » au menu de toutes les pages (penser aux remplacements de `scripts/accueil_ar.py`, `scripts/contribuer_ar.py` et `scripts/histoires.py`) et une version arabe.
 - [ ] Champ « qui a fait sortir l'objet, à quel titre ».
 - [ ] Export Wikidata.
-- [ ] Choisir une licence (proposé : CC BY 4.0 pour les données, MIT pour le code).
+- [x] Licence : CC BY 4.0 pour les données et les textes (`LICENCE-DONNEES.md`), MIT pour le code (`LICENSE`). Reste à la mentionner dans le pied de page du site.
 
 - [x] Relevé du JORT 1940-1943 (édition arabe) : 16 textes visant les Juifs dans `data/brut/jort_1940_1943_juifs.csv` (note : `jort_1940_1943_juifs_LISEZMOI.md`).
 - [ ] ~~Vérification et compléments du relevé JORT~~ : hors périmètre. Le projet porte sur le patrimoine national, pas sur les biens des particuliers (décision du 27/11/2026). Le relevé reste en contexte.

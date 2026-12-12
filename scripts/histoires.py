@@ -190,9 +190,9 @@ NAV_AR=[("index.html","الرئيسية",''),("../inventaire.html","الجرد",
 ENTETE_AR=('<div class="tess"></div>\n<header class="site"><div class="in"><a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب">'
  +''.join('<a href="%s"%s%s>%s</a>'%(h,' aria-current="page"' if h=='histoires.html' else '',' title="بالفرنسية"' if f else '',n) for h,n,f in NAV_AR)
  +'</nav><div class="langs" aria-label="اللغة"><a href="../histoires.html" lang="fr" hreflang="fr">FR</a><a href="histoires.html" aria-current="true" lang="ar">عربي</a><span aria-disabled="true" lang="en" title="English version in preparation">EN</span></div></div></header>\n')
-hd=head.replace('<html lang="fr">','<html lang="ar" dir="rtl">').replace('family=Spectral','family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral')
+hd=head.replace('<html lang="fr">','<html lang="ar" dir="rtl">')
 hd=hd.replace("<title>Récits de départ · Patrimoine tunisien à l'étranger</title>",'<title>قصص الخروج · التراث التونسي في الخارج</title>')
-assert 'dir="rtl"' in hd and 'Noto+Naskh' in hd and 'قصص الخروج' in hd
+assert 'dir="rtl"' in hd and 'قصص الخروج' in hd
 css_ar=css.replace('border-left:4px solid var(--tyr)','border-right:4px solid var(--tyr)')
 rtl='''<style>
 body,h1,h2,h3,h4,.site .nom,.story .kicker,.tag,.sommaire b{font-family:"Noto Naskh Arabic","IBM Plex Sans",serif}
@@ -230,3 +230,5 @@ open('docs/ar/histoires.html','w',encoding='utf-8').write('\n'.join(o))
 # Tient à jour la liste des termes à traduire (docs/termes.json)
 import subprocess as _sp, sys as _sys, os as _os
 _sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)
+# En-têtes communs (partage, icône, polices) et sitemap
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "entetes.py")], check=True)

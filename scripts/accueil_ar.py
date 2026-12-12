@@ -7,7 +7,6 @@ T = [
  ('<html lang="fr">', '<html lang="ar" dir="rtl">'),
  ("<title>Patrimoine tunisien à l'étranger</title>", "<title>التراث التونسي في الخارج</title>"),
  ('content="Inventaire sourcé des biens culturels sortis de Tunisie et conservés dans les musées étrangers."', 'content="جرد موثّق بالمصادر للممتلكات الثقافية التي خرجت من تونس وتحتفظ بها متاحف أجنبية."'),
- ('family=Spectral', 'family=Noto+Naskh+Arabic:wght@400;600;700&family=Spectral'),
  ('href="site.css"', 'href="../site.css"'),
  ('''<a class="nom" href="index.html">Patrimoine tunisien à l'étranger</a><nav aria-label="Rubriques"><a href="index.html" aria-current="page">Accueil</a><a href="inventaire.html">Inventaire</a><a href="histoires.html">Récits de départ</a><a href="textes.html">Le droit</a><a href="presse.html">On en parle</a><a href="methode.html">Nos sources</a><a href="contribuer.html">Participer</a></nav>''',
   '''<a class="nom" href="index.html">التراث التونسي في الخارج</a><nav aria-label="الأبواب"><a href="index.html" aria-current="page">الرئيسية</a><a href="../inventaire.html" lang="fr" title="بالفرنسية">الجرد</a><a href="histoires.html">قصص الخروج</a><a href="../textes.html" title="بالفرنسية">القانون</a><a href="../presse.html" title="بالفرنسية">في الإعلام</a><a href="../methode.html" title="بالفرنسية">مصادرنا</a><a href="contribuer.html">شارك</a></nav>'''),
@@ -86,3 +85,5 @@ print('docs/ar/index.html écrit')
 # Tient à jour la liste des termes à traduire (docs/termes.json)
 import subprocess as _sp, sys as _sys, os as _os
 _sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "termes.py")], check=True)
+# En-têtes communs (partage, icône, polices) et sitemap
+_sp.run([_sys.executable, "-I", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "entetes.py")], check=True)

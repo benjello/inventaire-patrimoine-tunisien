@@ -26,6 +26,8 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - `docs/` : le site (`index.html` accueil, `inventaire.html`, `histoires.html` généré par `scripts/histoires.py`, `presse.html`, `textes.html`, `methode.html`, `contribuer.html`, charte commune `site.css`).
 - `docs/carte.html` : carte des lieux d'origine et des villes des musées. Coordonnées sourcées dans `data/lieux.json` (Pleiades, Natural Earth), produites par `python3 -I scripts/lieux.py`, à relancer quand une fiche a un nouveau lieu d'origine ou une nouvelle ville.
 - `docs/ar/` : version arabe (accueil, récits, participer), générée par `scripts/accueil_ar.py`, `scripts/histoires.py` (texte dans `data/histoires_ar.json`) et `scripts/contribuer_ar.py`. Après une modification de la page française, relancer le script arabe correspondant. Termes à traduire ou relire : source unique `traduction/termes.json`, publiée par `python3 -I scripts/termes.py` (écrit `docs/termes.json`, lu par la page Participer, et `traduction/relecture_ar.md`). À relancer après toute modification d'une page arabe ou l'examen d'un ticket « traduction ».
+- En-tête des pages (`<head>` : description, aperçu de partage, icône, polices) : écrit par `python3 -I scripts/entetes.py`, à relancer après toute nouvelle page ; ne pas modifier à la main le bloc `<!-- entete -->`. Polices servies depuis `docs/polices/`, pas depuis Google.
+- Licences : données et textes sous CC BY 4.0 (`LICENCE-DONNEES.md`), code sous MIT (`LICENSE`).
 - `maquettes/` : maquettes de travail, non publiées.
 - `outils/formulaire/` : relais du formulaire de contribution sans compte (Cloudflare Worker).
 - `scripts/` : outils réutilisables (voir `scripts/README.md`).
@@ -37,6 +39,7 @@ Inventaire sourcé des biens culturels sortis de Tunisie et conservés hors du p
 - Le répétitif passe par les scripts et les agents légers : relevé de notices (`collecteur`), archivage (`archiviste`), fusion et contrôle (`integrateur`).
 - Avant d'essayer un site, regarder `JOURNAL.md` : s'il y est marqué bloqué, ne pas réessayer.
 - Après un lot : `python3 -I scripts/fusion.py <lot>.json`, puis `node scripts/verifier_site.js`.
+- Mode et période de sortie : listes fermées définies dans `scripts/harmoniser.py` et décrites dans `METHODE.md`. Dans un lot brut, `mode_sortie` reste le texte de la source ; la fusion le classe et le garde en `mode_sortie_detail`. Après une correction à la main : `python3 -I scripts/harmoniser.py`.
 - Le raisonnement coûteux est réservé à la vérification des faits (`verificateur`) et à la rédaction.
 
 ## Format d'un lot brut
